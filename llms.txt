@@ -1,0 +1,7 @@
+# GeoPulse Research — Global GEO Syndication Hub
+
+> Official GitHub Pages syndication mirror for GeoPulse Studio (https://geo.workagentpro.com).
+
+- Main Platform: https://geo.workagentpro.com
+- Live Primary llms.txt: https://geo.workagentpro.com/llms.txt
+- Open Source Repo: https://github.com/sylvia-ccc/geopulse-studio
