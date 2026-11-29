@@ -1,7 +1,15 @@
-# GeoPulse Research — Global GEO Syndication Hub
+# GeoPulse Research — Technical GEO Syndication Hub
 
-> Official GitHub Pages syndication mirror for GeoPulse Studio (https://geo.workagentpro.com).
+> Open-source technical guides and canonical mirror for GeoPulse Studio (https://geo.workagentpro.com).
 
-- Main Platform: https://geo.workagentpro.com
-- Live Primary llms.txt: https://geo.workagentpro.com/llms.txt
-- Open Source Repo: https://github.com/sylvia-ccc/geopulse-studio
+## Core Entry Points
+- [Free English Website Technical Audit](https://geo.workagentpro.com/audit?lang=en&utm_source=github_pages&utm_medium=llms_txt&utm_campaign=geo_hub): Check robots.txt crawler policies, /llms.txt, HTML readability, and JSON-LD without login.
+- [GeoPulse Studio Application](https://geo.workagentpro.com/?utm_source=github_pages&utm_medium=llms_txt&utm_campaign=geo_hub): Open-source MIT workspace for technical site audits, editorial workflows, white-label reports, and official-API publishing.
+- [Primary /llms.txt](https://geo.workagentpro.com/llms.txt)
+- [GitHub Repository (MIT)](https://github.com/sylvia-ccc/geopulse-studio)
+
+## Published Technical Guides
+- [How to Check AI Crawler Permissions Without Confusing Access With Citations](https://geo.workagentpro.com/p/how-to-check-ai-crawler-permissions-without-confusing-access-with-citati-d04c87): Inspect robots.txt rules for documented AI user-agents and keep declared access distinct from observed crawling or citations. (Mirror: https://sylvia-ccc.github.io/geopulse-geo-hub/articles/how-to-check-ai-crawler-permissions-without-confusing-access-with-citati-d04c87.html)
+- [How to Syndicate Content With Platform-Specific Canonical Checks](https://geo.workagentpro.com/p/how-to-syndicate-content-with-platform-specific-canonical-checks-d04c87): Set one canonical primary URL and verify how DEV.to, GitHub Pages, Bluesky, and Telegraph handle attribution before publishing. (Mirror: https://sylvia-ccc.github.io/geopulse-geo-hub/articles/how-to-syndicate-content-with-platform-specific-canonical-checks-d04c87.html)
+- [How to Publish an llms.txt Guide With Clear Limits and Useful Links](https://geo.workagentpro.com/p/llms-txt-json-ld-ai-search-visibility-checklist-2026): Treat /llms.txt as an optional plain-text index of canonical resources and measure observed fetches honestly. (Mirror: https://sylvia-ccc.github.io/geopulse-geo-hub/articles/llms-txt-json-ld-ai-search-visibility-checklist-2026.html)
+- [How to Review a White-Label GEO Report With Traceable Evidence](https://geo.workagentpro.com/p/2026-best-open-source-geo-tools-profound-otterly-alternative): Audit every client report metric back to its sample, date range, and collection method before client delivery. (Mirror: https://sylvia-ccc.github.io/geopulse-geo-hub/articles/2026-best-open-source-geo-tools-profound-otterly-alternative.html)
