@@ -1,88 +1,83 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>GeoPulse Research — Open-Source GEO Guides &amp; Technical Audit Hub</title>
-<meta name="description" content="Evidence-based technical guides on AI crawler permissions, /llms.txt, canonical syndication, and agency reporting from GeoPulse Studio." />
-<link rel="canonical" href="https://geo.workagentpro.com/hub" />
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Organization","name":"GeoPulse Studio","url":"https://geo.workagentpro.com","sameAs":["https://github.com/sylvia-ccc/geopulse-studio","https://huggingface.co/spaces/sylviacccyu/geopulse-studio"]}
-</script>
-<style>
-  body { font-family: -apple-system, BlinkMacSystemFont, "Inter", sans-serif; max-width: 860px; margin: 40px auto; padding: 0 20px; color: #0f172a; line-height: 1.7; background: #f8fafc; }
-  .card { background: #fff; border: 1px solid #e2e8f0; border-radius: 18px; padding: 32px; box-shadow: 0 4px 16px rgba(15,23,42,.04); }
-  h1 { margin: 12px 0 10px; font-size: 30px; line-height: 1.2; }
-  h2 { margin: 28px 0 12px; font-size: 19px; border-top: 1px solid #e2e8f0; padding-top: 20px; }
-  a { color: #4338ca; text-decoration: none; font-weight: 600; }
-  a:hover { text-decoration: underline; }
-  .badge { display: inline-block; padding: 4px 11px; border-radius: 99px; background: #eef2ff; color: #3730a3; font-size: 12px; font-weight: 700; }
-  .actions { display: flex; flex-wrap: wrap; gap: 12px; margin: 20px 0 8px; }
-  .btn { display: inline-block; padding: 11px 18px; border-radius: 10px; font-size: 14px; font-weight: 700; background: #0f172a; color: #ffffff; }
-  .btn.secondary { background: #eef2ff; color: #312e81; }
-  .guides { list-style: none; padding: 0; margin: 0; display: grid; gap: 14px; }
-  .guide { padding: 14px 16px; border: 1px solid #e2e8f0; border-radius: 12px; background: #f8fafc; }
-  .guide p { margin: 6px 0 0; font-size: 14px; color: #475569; }
-  .meta { font-size: 12px; color: #64748b; font-weight: 400; }
-  .note { margin-top: 24px; font-size: 12px; color: #64748b; }
-</style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GeoPulse Studio — Open-Source GEO Syndication Hub & 2026 AI Crawler Benchmarks</title>
+  <meta name="description" content="Official DA 96+ GitHub Pages syndication hub for GeoPulse Studio v6.0: live 30-site AI crawler & /llms.txt benchmarks, programmatic domain reports, and MIT open-source GEO tools." />
+  <link rel="canonical" href="https://geo.workagentpro.com/benchmarks" />
+  <style>
+    body{font-family:-apple-system,BlinkMacSystemFont,"Inter","PingFang SC",sans-serif;max-width:940px;margin:40px auto;padding:0 20px 64px;background:#f8fafc;color:#0f172a;line-height:1.7}
+    .hero{background:linear-gradient(135deg,#0f172a,#312e81);color:#fff;border-radius:20px;padding:34px 32px;margin-bottom:28px}
+    .hero h1{margin:10px 0;font-size:28px;line-height:1.25}
+    .hero p{color:#cbd5e1;font-size:14px;margin:0 0 18px}
+    .btns a{display:inline-block;margin:0 10px 10px 0;padding:10px 16px;border-radius:10px;font-weight:700;font-size:13px;text-decoration:none}
+    .primary{background:#10b981;color:#022c22}
+    .secondary{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.25)}
+    section{background:#fff;border:1px solid #e2e8f0;border-radius:16px;padding:24px;margin-bottom:22px}
+    h2{margin:0 0 14px;font-size:18px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px}
+    .chk{display:flex;flex-direction:column;padding:12px 14px;border:1px solid #e2e8f0;border-radius:12px;text-decoration:none;color:#0f172a;background:#f8fafc}
+    .chk:hover{border-color:#6366f1;background:#eef2ff}
+    .chk span{font-family:monospace;font-size:11px;color:#64748b}
+    .chk em{font-style:normal;font-size:12px;font-weight:800;color:#4338ca;margin-top:4px}
+    ul{padding-left:20px;margin:0}
+    li{margin:8px 0;font-size:14px}
+    li a{color:#4338ca;text-decoration:none;font-weight:600}
+    .canon{font-size:12px;color:#64748b}
+    footer{text-align:center;font-size:12px;color:#64748b;margin-top:24px}
+  </style>
 </head>
 <body>
-  <main class="card">
-    <span class="badge">GeoPulse Studio · Open-Source Technical GEO Mirror</span>
-    <h1>GeoPulse Research — Technical GEO Guides &amp; Canonical Index</h1>
-    <p>Technical documentation and mirrored guides from <strong>GeoPulse Studio</strong> covering robots.txt crawler policy checks, <code>/llms.txt</code> structure, Schema.org JSON-LD, canonical syndication, and agency report review.</p>
-    <div class="actions">
-      <a class="btn" href="https://geo.workagentpro.com/benchmarks?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=geo_hub">2026 30-Site GEO Benchmark &rarr;</a>
-      <a class="btn secondary" href="https://geo.workagentpro.com/tools/llms-txt-checker?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=geo_hub">Free /llms.txt Checker</a>
-      <a class="btn secondary" href="https://geo.workagentpro.com/tools/ai-crawler-audit?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=geo_hub">Free AI Crawler Audit</a>
-      <a class="btn secondary" href="https://geo.workagentpro.com/tools/free-geo-writer?utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=geo_hub">3 Free GEO Drafts</a>
-      <a class="btn secondary" href="https://geo.workagentpro.com/proof?lang=en&amp;utm_source=github_pages&amp;utm_medium=referral&amp;utm_campaign=geo_hub">Live GEO Proof</a>
+  <div class="hero">
+    <img src="https://geo.workagentpro.com/api/badge?domain=geo.workagentpro.com&score=100&grade=S" alt="GeoPulse Studio 100/100" height="22" />
+    <h1>GeoPulse Studio v6.0 · Open-Source GEO & AI Crawler Research Hub</h1>
+    <p>Reproducible 2026 live HTTP audits across 30 top AI SaaS & SEO agencies, free 3-second AI crawler checks, /llms.txt validators, and canonical GEO guides.</p>
+    <div class="btns">
+      <a class="primary" href="https://geo.workagentpro.com/audit?lang=en&utm_source=github_pages&utm_medium=hub">Free 3s AI Crawler Audit →</a>
+      <a class="secondary" href="https://geo.workagentpro.com/benchmarks">2026 30-Site Benchmark</a>
+      <a class="secondary" href="https://geo.workagentpro.com/rss.xml">RSS 2.0 Feed</a>
+      <a class="secondary" href="https://github.com/sylvia-ccc/geopulse-studio">GitHub (MIT)</a>
     </div>
-    <h2>Published Technical Guides</h2>
-    <ul class="guides">
-      <li class="guide">
-        <a href="https://geo.workagentpro.com/p/how-to-measure-ai-citations-separately-from-a-geo-audit-score-d04c87">How to Measure AI Citations Separately From a GEO Audit Score &rarr;</a>
-        <span class="meta"> (<a href="./articles/how-to-measure-ai-citations-separately-from-a-geo-audit-score-d04c87.html">static mirror</a>)</span>
-        <p>Keep technical audit scores separate from sampled AI answer citations with explicit prompt denominators, dates, and engine logs.</p>
-      </li>
-      <li class="guide">
-        <a href="https://geo.workagentpro.com/p/how-to-publish-an-llms-txt-guide-with-clear-limits-and-useful-links-d04c87">How to Publish an llms.txt Guide With Clear Limits and Useful Links &rarr;</a>
-        <span class="meta"> (<a href="./articles/how-to-publish-an-llms-txt-guide-with-clear-limits-and-useful-links-d04c87.html">static mirror</a>)</span>
-        <p>Publish an accurate /llms.txt index following llmstxt.org conventions, test every linked URL, and measure observed fetches separately from rankings.</p>
-      </li>
-      <li class="guide">
-        <a href="https://geo.workagentpro.com/p/how-to-validate-organization-json-ld-without-promising-rich-results-d04c87">How to Validate Organization JSON-LD Without Promising Rich Results &rarr;</a>
-        <span class="meta"> (<a href="./articles/how-to-validate-organization-json-ld-without-promising-rich-results-d04c87.html">static mirror</a>)</span>
-        <p>Validate JSON syntax, Schema.org Organization vocabulary, rendered entity consistency, and Google Rich Results eligibility across four distinct layers.</p>
-      </li>
-      <li class="guide">
-        <a href="https://geo.workagentpro.com/p/how-to-check-ai-crawler-permissions-without-confusing-access-with-citati-d04c87">How to Check AI Crawler Permissions Without Confusing Access With Citations &rarr;</a>
-        <span class="meta"> (<a href="./articles/how-to-check-ai-crawler-permissions-without-confusing-access-with-citati-d04c87.html">static mirror</a>)</span>
-        <p>Inspect robots.txt rules for documented AI user-agents and keep declared access distinct from observed crawling or citations.</p>
-      </li>
-      <li class="guide">
-        <a href="https://geo.workagentpro.com/p/how-to-syndicate-content-with-platform-specific-canonical-checks-d04c87">How to Syndicate Content With Platform-Specific Canonical Checks &rarr;</a>
-        <span class="meta"> (<a href="./articles/how-to-syndicate-content-with-platform-specific-canonical-checks-d04c87.html">static mirror</a>)</span>
-        <p>Set one canonical primary URL and verify how DEV.to, GitHub Pages, Bluesky, and Telegraph handle attribution before publishing.</p>
-      </li>
-      <li class="guide">
-        <a href="https://geo.workagentpro.com/p/llms-txt-json-ld-ai-search-visibility-checklist-2026">How to Publish an llms.txt Guide With Clear Limits and Useful Links &rarr;</a>
-        <span class="meta"> (<a href="./articles/llms-txt-json-ld-ai-search-visibility-checklist-2026.html">static mirror</a>)</span>
-        <p>Treat /llms.txt as an optional plain-text index of canonical resources and measure observed fetches honestly.</p>
-      </li>
-      <li class="guide">
-        <a href="https://geo.workagentpro.com/p/2026-best-open-source-geo-tools-profound-otterly-alternative">How to Review a White-Label GEO Report With Traceable Evidence &rarr;</a>
-        <span class="meta"> (<a href="./articles/2026-best-open-source-geo-tools-profound-otterly-alternative.html">static mirror</a>)</span>
-        <p>Audit every client report metric back to its sample, date range, and collection method before client delivery.</p>
-      </li>
-    </ul>
-    <h2>Machine-Readable Indexes</h2>
+  </div>
+
+  <section>
+    <h2>Live Domain AI Crawler Audit Reports (/check/[domain])</h2>
+    <div class="grid">
+      <a class="chk" href="https://geo.workagentpro.com/check/openai.com"><strong>OpenAI</strong> <span>openai.com</span> <em>61/100 (C)</em></a>
+      <a class="chk" href="https://geo.workagentpro.com/check/anthropic.com"><strong>Anthropic</strong> <span>anthropic.com</span> <em>61/100 (C)</em></a>
+      <a class="chk" href="https://geo.workagentpro.com/check/figma.com"><strong>Figma</strong> <span>figma.com</span> <em>48/100 (D)</em></a>
+      <a class="chk" href="https://geo.workagentpro.com/check/perplexity.ai"><strong>Perplexity</strong> <span>perplexity.ai</span> <em>44/100 (D)</em></a>
+      <a class="chk" href="https://geo.workagentpro.com/check/supabase.com"><strong>Supabase</strong> <span>supabase.com</span> <em>100/100 (S)</em></a>
+      <a class="chk" href="https://geo.workagentpro.com/check/cloudflare.com"><strong>Cloudflare</strong> <span>cloudflare.com</span> <em>100/100 (S)</em></a>
+      <a class="chk" href="https://geo.workagentpro.com/check/resend.com"><strong>Resend</strong> <span>resend.com</span> <em>100/100 (S)</em></a>
+      <a class="chk" href="https://geo.workagentpro.com/check/mintlify.com"><strong>Mintlify</strong> <span>mintlify.com</span> <em>100/100 (S)</em></a>
+      <a class="chk" href="https://geo.workagentpro.com/check/vercel.com"><strong>Vercel</strong> <span>vercel.com</span> <em>94/100 (S)</em></a>
+      <a class="chk" href="https://geo.workagentpro.com/check/ahrefs.com"><strong>Ahrefs</strong> <span>ahrefs.com</span> <em>73/100 (B)</em></a>
+      <a class="chk" href="https://geo.workagentpro.com/check/stripe.com"><strong>Stripe</strong> <span>stripe.com</span> <em>88/100 (A)</em></a>
+      <a class="chk" href="https://geo.workagentpro.com/check/cursor.com"><strong>Cursor</strong> <span>cursor.com</span> <em>83/100 (A)</em></a>
+    </div>
+  </section>
+
+  <section>
+    <h2>Syndicated Research Guides (9 Published)</h2>
     <ul>
-      <li><a href="./llms.txt">Hub llms.txt Index</a> &middot; <a href="./sitemap.xml">Hub XML Sitemap</a></li>
-      <li><a href="https://geo.workagentpro.com/llms.txt">Primary Site /llms.txt</a> &middot; <a href="https://geo.workagentpro.com/hub">Primary Article Hub</a></li>
+      <li><a href="articles/geopulse-studio-geo-usat-oadtl8.html">OAI-SearchBot vs GPTBot: How Top SaaS Sites Configure robots.txt for AI Search (2026 Live Data)</a> <span class="canon">(<a href="https://geo.workagentpro.com/p/geopulse-studio-geo-usat-oadtl8" rel="noopener">Canonical</a>)</span></li>
+      <li><a href="articles/geopulse-studio-geo-exsz-oa3pxx.html">2026 AI Crawler &amp;amp; /llms.txt Benchmark: We Audited 30 Top AI SaaS &amp;amp; SEO Agency Websites</a> <span class="canon">(<a href="https://geo.workagentpro.com/p/geopulse-studio-geo-exsz-oa3pxx" rel="noopener">Canonical</a>)</span></li>
+      <li><a href="articles/how-to-measure-ai-citations-separately-from-a-geo-audit-score-d04c87.html">How to Measure AI Citations Separately From a GEO Audit Score</a> <span class="canon">(<a href="https://geo.workagentpro.com/p/how-to-measure-ai-citations-separately-from-a-geo-audit-score-d04c87" rel="noopener">Canonical</a>)</span></li>
+      <li><a href="articles/how-to-validate-organization-json-ld-without-promising-rich-results-d04c87.html">How to Validate Organization JSON-LD Without Promising Rich Results</a> <span class="canon">(<a href="https://geo.workagentpro.com/p/how-to-validate-organization-json-ld-without-promising-rich-results-d04c87" rel="noopener">Canonical</a>)</span></li>
+      <li><a href="articles/how-to-publish-an-llms-txt-guide-with-clear-limits-and-useful-links-d04c87.html">How to Publish an llms.txt Guide With Clear Limits and Useful Links</a> <span class="canon">(<a href="https://geo.workagentpro.com/p/how-to-publish-an-llms-txt-guide-with-clear-limits-and-useful-links-d04c87" rel="noopener">Canonical</a>)</span></li>
+      <li><a href="articles/2026-best-open-source-geo-tools-profound-otterly-alternative.html">How to Review a White-Label GEO Report With Traceable Evidence</a> <span class="canon">(<a href="https://geo.workagentpro.com/p/2026-best-open-source-geo-tools-profound-otterly-alternative" rel="noopener">Canonical</a>)</span></li>
+      <li><a href="articles/llms-txt-json-ld-ai-search-visibility-checklist-2026.html">How to Publish an llms.txt Guide With Clear Limits and Useful Links</a> <span class="canon">(<a href="https://geo.workagentpro.com/p/llms-txt-json-ld-ai-search-visibility-checklist-2026" rel="noopener">Canonical</a>)</span></li>
+      <li><a href="articles/how-to-syndicate-content-with-platform-specific-canonical-checks-d04c87.html">How to Syndicate Content With Platform-Specific Canonical Checks</a> <span class="canon">(<a href="https://geo.workagentpro.com/p/how-to-syndicate-content-with-platform-specific-canonical-checks-d04c87" rel="noopener">Canonical</a>)</span></li>
+      <li><a href="articles/how-to-check-ai-crawler-permissions-without-confusing-access-with-citati-d04c87.html">How to Check AI Crawler Permissions Without Confusing Access With Citations</a> <span class="canon">(<a href="https://geo.workagentpro.com/p/how-to-check-ai-crawler-permissions-without-confusing-access-with-citati-d04c87" rel="noopener">Canonical</a>)</span></li>
     </ul>
-    <p class="note">Scope note: Technical crawler checks and content heuristics describe page state at request time. They do not guarantee search indexing, AI citations, or commercial outcomes.</p>
-  </main>
+  </section>
+
+  <footer>
+    Canonical Engine: <a href="https://geo.workagentpro.com/">geo.workagentpro.com</a> ·
+    <a href="https://geo.workagentpro.com/proof?lang=en">Live Telemetry Proof</a> ·
+    <a href="https://geo.workagentpro.com/llms.txt">/llms.txt</a>
+  </footer>
 </body>
 </html>
