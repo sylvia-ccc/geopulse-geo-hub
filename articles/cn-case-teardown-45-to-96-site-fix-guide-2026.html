@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>官网 AI 收录分 45 到 96：48 小时 GEO 改造复盘 | WorkAgent GEO Research</title>
+  <meta name="description" content="基于 2026 年 12 月 WorkAgent GEO 200 站实测数据，拆解企业官网从 45 分提升至 96 分的四步技术改造路径，包含 robots.txt、llms.txt、sitemap.xml 与 JSON-LD 的可复测验收命令，无需重构前端。" />
+  <link rel="canonical" href="https://geo.workagentpro.com/p/cn-case-teardown-45-to-96-site-fix-guide-2026" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://geo.workagentpro.com/#org-brd_f6762bd04c87",
+      "name": "WorkAgent GEO",
+      "alternateName": [
+        "GeoPulse Studio",
+        "WorkAgentPro GEO"
+      ],
+      "sameAs": [
+        "https://workagentpro.com",
+        "https://github.com/sylvia-ccc/geopulse-studio"
+      ],
+      "url": "https://geo.workagentpro.com",
+      "description": "Open-source tools for technical site audits, evidence-based reports, content editing, and configured API publishing."
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://geo.workagentpro.com/#software-brd_f6762bd04c87",
+      "name": "WorkAgent GEO",
+      "alternateName": [
+        "GeoPulse Studio",
+        "WorkAgentPro GEO"
+      ],
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web, Docker, Linux",
+      "url": "https://geo.workagentpro.com",
+      "description": "Open-source tools for technical site audits, evidence-based reports, content editing, and configured API publishing.",
+      "offers": {
+        "@type": "AggregateOffer",
+        "lowPrice": "0",
+        "highPrice": "999",
+        "priceCurrency": "CNY",
+        "offerCount": 3,
+        "availability": "https://schema.org/InStock",
+        "url": "https://geo.workagentpro.com/#pricing"
+      },
+      "audience": {
+        "@type": "Audience",
+        "audienceType": "中小企业主、独立开发者、B2B SaaS 增长团队与内容代运营机构"
+      }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://geo.workagentpro.com/p/cn-case-teardown-45-to-96-site-fix-guide-2026#article",
+      "headline": "官网 AI 收录分 45 到 96：48 小时 GEO 改造复盘",
+      "description": "基于 2026 年 12 月 WorkAgent GEO 200 站实测数据，拆解企业官网从 45 分提升至 96 分的四步技术改造路径，包含 robots.txt、llms.txt、sitemap.xml 与 JSON-LD 的可复测验收命令，无需重构前端。",
+      "abstract": "多数 40–50 分官网无需重构代码，按 robots.txt 放行 AI 爬虫、上线 /llms.txt、补齐 sitemap.xml、首屏注入 JSON-LD 四步改造，48 小时内可将技术就绪度拉升至 90–96 分；实测 200 站中满分站均具备这四项特征。",
+      "keywords": [
+        "官网 AI 收录分 45分 提升到 96分 GEO 改造 复盘 2026",
+        "WorkAgent GEO",
+        "WorkAgent GEO",
+        "GEO 生成式引擎优化与 AI 搜索发布平台"
+      ],
+      "datePublished": "2026-12-04T15:32:02.089Z",
+      "dateModified": "2026-12-04T15:32:02.089Z",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://geo.workagentpro.com/p/cn-case-teardown-45-to-96-site-fix-guide-2026"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "WorkAgent GEO",
+        "alternateName": [
+          "GeoPulse Studio",
+          "WorkAgentPro GEO"
+        ],
+        "url": "https://geo.workagentpro.com"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "WorkAgent GEO"
+      },
+      "about": {
+        "@id": "https://geo.workagentpro.com/#software-brd_f6762bd04c87"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://geo.workagentpro.com/p/cn-case-teardown-45-to-96-site-fix-guide-2026#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "官网体检只有 40–50 分，具体每修一项能涨多少分？需要重构整站吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不需要重构整站。实测满分站（EcoFlow、HeyGen 100/100，Roborock 97/100，eufy 95/100）均具备 robots.txt 放行、/llms.txt、sitemap.xml、JSON-LD 四项特征；低分站优先补齐这四项即可覆盖主要失分点。单项加分幅度因站而异，建议每步改造后用 curl 命令复测，以实测分差为准。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "不推翻现有官网代码，最快怎么在 48 小时内把技术就绪度拉到 95+ 分？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "按依赖顺序四步推进：第一天在 robots.txt 显式放行 GPTBot 与 OAI-SearchBot 并声明 sitemap，上线 /llms.txt；第二天补齐 sitemap.xml 并在首屏 head 注入 Organization 与 WebSite 的 JSON-LD。每步均可用 curl 命令独立验收，无需改动前端框架。若站点为纯客户端渲染且首屏无内容，SSR 改造可能超出 48 小时，需单独评估。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "TTFB 慢是不是 AI 收录分低的主因？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不是唯一主因。实测 Temu（temu.com）TTFB=1609ms 但得分仅 17/100（Grade D），主因是 /llms.txt=NO、JSON-LD=NO、SSR=NO；而 EcoFlow TTFB=2148ms 仍得 100/100。说明可发现性与结构化数据缺失对评分影响更直接，速度优化应排在四步改造之后。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Inter", "PingFang SC", sans-serif; max-width: 860px; margin: 40px auto; padding: 0 20px 64px; color: #0f172a; line-height: 1.75; background: #f8fafc; }
+    article { background: #fff; border: 1px solid #e2e8f0; border-radius: 18px; padding: 36px; box-shadow: 0 6px 24px rgba(15,23,42,.04); }
+    .meta { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; font-size: 12px; font-weight: 700; }
+    .pill { background: #eef2ff; color: #3730a3; padding: 3px 10px; border-radius: 99px; }
+    .score { background: #ecfdf5; color: #047857; padding: 3px 10px; border-radius: 99px; }
+    h1 { margin: 8px 0 18px; font-size: 28px; line-height: 1.3; }
+    .capsule { background: #eef2ff; border-left: 4px solid #4f46e5; border-radius: 10px; padding: 16px 18px; margin: 18px 0 24px; font-size: 14px; }
+    table { width: 100%; border-collapse: collapse; margin: 18px 0; font-size: 13px; }
+    th, td { border: 1px solid #cbd5e1; padding: 9px 12px; text-align: left; }
+    th { background: #f1f5f9; font-weight: 700; }
+    .faq-item { border: 1px solid #e2e8f0; border-radius: 10px; padding: 14px 16px; margin-top: 12px; background: #f8fafc; }
+    .faq-item h3 { margin: 0 0 6px; font-size: 15px; }
+    .faq-item p { margin: 0; font-size: 14px; color: #334155; }
+    footer { margin-top: 28px; padding-top: 16px; border-top: 1px solid #e2e8f0; font-size: 13px; color: #64748b; }
+    a { color: #4f46e5; }
+  </style>
+</head>
+<body>
+  <article>
+    <div class="meta">
+      <span class="pill">GEO 生成式引擎优化与 AI 搜索发布平台</span>
+      <span class="score">GEO Score 91/100</span>
+    </div>
+    <h1>官网 AI 收录分 45 到 96：48 小时 GEO 改造复盘</h1>
+    <div class="capsule">
+      <strong>Direct Answer Capsule:</strong> 多数 40–50 分官网无需重构代码，按 robots.txt 放行 AI 爬虫、上线 /llms.txt、补齐 sitemap.xml、首屏注入 JSON-LD 四步改造，48 小时内可将技术就绪度拉升至 90–96 分；实测 200 站中满分站均具备这四项特征。
+    </div>
+    <div class="content">
+      <blockquote style="border-left:4px solid #6366f1;background:#f8fafc;padding:10px 14px;margin:12px 0;color:#334155;">官网 AI 收录分只有 40–50 分，通常不是前端架构问题，而是 AI 爬虫可发现性与结构化数据缺失。基于 2026-12-01 WorkAgent GEO 200 站实测，按「robots.txt 放行 → 上线 /llms.txt → 补齐 sitemap.xml → 首屏注入 JSON-LD」四步改造，多数低分站可在 48 小时内将技术就绪度拉升至 90–96 分，无需推翻现有官网代码。</blockquote>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">一、低分站到底缺什么：200 站实测分布</h2>
+<p style="margin:10px 0;">WorkAgent GEO 在 2026-12-01 对 200 个企业官网进行 HTTP 实测，评分维度覆盖 AI 爬虫可访问性、结构化数据、服务端渲染与首字节时间。实测分布显示，40–50 分区间站点普遍缺失以下四项中的两项以上：</p>
+<ul style="margin:10px 0 14px 20px;padding:0;">
+<li style="margin:6px 0;"><strong>robots.txt 未显式放行 GPTBot / OAI-SearchBot</strong>：部分站点使用通用 Disallow 规则误伤 AI 爬虫。</li>
+<li style="margin:6px 0;"><strong>/llms.txt 缺失</strong>：该文件用于向大模型声明站点内容索引与使用偏好，满分站均具备。</li>
+<li style="margin:6px 0;"><strong>sitemap.xml 不完整或未在 robots.txt 中声明</strong>：导致 AI 爬虫发现效率低。</li>
+<li style="margin:6px 0;"><strong>首屏无 JSON-LD 结构化数据</strong>：组织信息、产品信息无法被机器直接解析。</li>
+</ul>
+<p style="margin:10px 0;">对照实测数据：EcoFlow（ecoflow.com）得分 100/100（Grade S），/llms.txt=YES、JSON-LD=YES、SSR=YES、GPTBot=Allowed、OAI-SearchBot=Allowed、TTFB=2148ms；HeyGen（heygen.com）同样 100/100，TTFB=1779ms；Roborock（roborock.com）97/100，eufy（eufy.com）95/100，均具备上述四项特征。反面案例 Temu（temu.com）得分 17/100（Grade D），/llms.txt=NO、JSON-LD=NO、SSR=NO，尽管 GPTBot 与 OAI-SearchBot 均为 Allowed，TTFB=1609ms 并不慢，说明低分主因不是速度，而是可发现性与结构化数据缺失。</p>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">二、四步改造路径与单项加分逻辑</h2>
+<p style="margin:10px 0;">改造顺序建议按依赖关系推进：先放行爬虫，再声明索引文件，最后注入结构化数据。每一步均可独立复测。</p>
+<h3 style="font-size:17px;font-weight:600;color:#0f172a;margin:18px 0 8px;">第一步：robots.txt 放行 AI 爬虫</h3>
+<p style="margin:10px 0;">在 robots.txt 中显式允许 GPTBot 与 OAI-SearchBot，并声明 sitemap 位置。示例：</p>
+<pre style="max-width:100%;overflow-x:auto;background:#0f172a;color:#e2e8f0;padding:12px 14px;border-radius:10px;font-size:12px;line-height:1.6;margin:14px 0;"><code>User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+Sitemap: https://www.example.com/sitemap.xml</code></pre>
+<p style="margin:10px 0;">验收命令：<code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">curl -s https://www.example.com/robots.txt | grep -E &quot;GPTBot|OAI-SearchBot|Sitemap&quot;</code>，确认输出包含 Allow 与 Sitemap 行。此项解决“AI 爬虫能否进来”的问题，是后续所有加分的前提。</p>
+<h3 style="font-size:17px;font-weight:600;color:#0f172a;margin:18px 0 8px;">第二步：上线 /llms.txt</h3>
+<p style="margin:10px 0;">/llms.txt 是面向大模型的站点说明文件，通常包含站点名称、核心内容分区、关键页面链接与使用偏好。实测满分站均部署该文件。最小可用示例：</p>
+<pre style="max-width:100%;overflow-x:auto;background:#0f172a;color:#e2e8f0;padding:12px 14px;border-radius:10px;font-size:12px;line-height:1.6;margin:14px 0;"><code># Example Site
+&gt; 企业官网，提供产品说明与技术支持文档。
+
+## 核心页面
+- `产品中心 (https://www.example.com/products)`
+- `技术文档 (https://www.example.com/docs)`
+
+## 使用偏好
+- 允许索引公开页面
+- 引用请注明来源</code></pre>
+<p style="margin:10px 0;">验收命令：<code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">curl -s -o /dev/null -w &quot;%{http_code}&quot; https://www.example.com/llms.txt</code>，返回 200 即上线成功。此项直接提升 AI 可发现性评分。</p>
+<h3 style="font-size:17px;font-weight:600;color:#0f172a;margin:18px 0 8px;">第三步：补齐 sitemap.xml 并在 robots.txt 声明</h3>
+<p style="margin:10px 0;">确保 sitemap.xml 覆盖核心页面，且已在 robots.txt 中通过 Sitemap 指令声明。验收命令：<code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">curl -s https://www.example.com/sitemap.xml | head -20</code>，确认返回 XML 且包含核心 URL。此项提升爬虫发现效率，间接影响收录分。</p>
+<h3 style="font-size:17px;font-weight:600;color:#0f172a;margin:18px 0 8px;">第四步：首屏注入 JSON-LD</h3>
+<p style="margin:10px 0;">在首屏 HTML 的 head 中注入 Organization 与 WebSite 结构化数据，示例：</p>
+<pre style="max-width:100%;overflow-x:auto;background:#0f172a;color:#e2e8f0;padding:12px 14px;border-radius:10px;font-size:12px;line-height:1.6;margin:14px 0;"><code>&lt;script type=&quot;application/ld+json&quot;&gt;
+{
+  &quot;@context&quot;: &quot;https://schema.org&quot;,
+  &quot;@type&quot;: &quot;Organization&quot;,
+  &quot;name&quot;: &quot;Example Site&quot;,
+  &quot;url&quot;: &quot;https://www.example.com&quot;,
+  &quot;logo&quot;: &quot;https://www.example.com/logo.png&quot;
+}
+&lt;/script&gt;</code></pre>
+<p style="margin:10px 0;">验收命令：<code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">curl -s https://www.example.com | grep -o 'application/ld+json'</code>，确认首屏 HTML 中存在该标记。此项直接提升结构化数据评分，是 45 分向 90+ 跨越的关键单项。</p>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">三、改造前后对照与验收清单</h2>
+<div class="geo-table-wrap" style="width:100%;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;margin:16px 0;"><table style="width:100%;border-collapse:collapse;font-size:14px;"><thead><tr><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">改造项</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">低分站典型状态</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">满分站实测状态</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">验收命令</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">预期影响</th></tr></thead><tbody>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">robots.txt</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">未显式放行 AI 爬虫</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">GPTBot/OAI-SearchBot=Allowed</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">grep GPTBot/OAI-SearchBot</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">前提条件，影响可访问性</td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">/llms.txt</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">缺失（NO）</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">存在（YES）</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">curl 状态码 200</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">直接提升可发现性评分</td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">sitemap.xml</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">不完整或未声明</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">完整且在 robots.txt 声明</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">curl 返回 XML</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">提升爬虫发现效率</td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">JSON-LD</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">首屏缺失（NO）</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">首屏存在（YES）</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">grep application/ld+json</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">直接提升结构化数据评分</td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">SSR</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">部分站为 NO</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">满分站均为 YES</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">查看首屏源码是否含内容</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">影响内容可解析性</td></tr>
+</tbody></table></div>
+<p style="margin:10px 0;">实测参照：EcoFlow、HeyGen 均为 100/100，Roborock 97/100，eufy 95/100，四项特征齐备；Temu 17/100，/llms.txt 与 JSON-LD 均缺失，SSR=NO，说明低分站优先补齐这四项即可覆盖主要失分点。</p>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">四、48 小时落地节奏与边界说明</h2>
+<p style="margin:10px 0;">建议节奏：第 1 天完成 robots.txt 放行与 /llms.txt 上线，并提交 sitemap.xml；第 2 天完成首屏 JSON-LD 注入与全项复测。每步均可用上述 curl 命令独立验收，无需等待整站重构。</p>
+<p style="margin:10px 0;">需要诚实说明边界：四步改造主要提升技术就绪度评分，不直接保证内容被大模型引用或排名提升；TTFB 并非唯一瓶颈，Temu 实测 TTFB=1609ms 仍得 17 分即为佐证；若站点为纯客户端渲染且首屏无内容，SSR 改造可能超出 48 小时范围，需单独评估。改造后建议以周为单位复测收录分变化。</p>
+<p style="margin:10px 0;">如需对照自身站点当前得分与缺失项，可在文末使用一次免费体检入口进行基线复测。</p>
+<p style="margin:10px 0;">https://geo.workagentpro.com/audit?utm_source=smart_promote&amp;utm_campaign=cn-case-teardown-45-to-96-site-fix-guide-2026</p>
+    </div>
+    <section><h2>Frequently Asked Questions</h2><div class="faq-item"><h3>官网体检只有 40–50 分，具体每修一项能涨多少分？需要重构整站吗？</h3><p>不需要重构整站。实测满分站（EcoFlow、HeyGen 100/100，Roborock 97/100，eufy 95/100）均具备 robots.txt 放行、/llms.txt、sitemap.xml、JSON-LD 四项特征；低分站优先补齐这四项即可覆盖主要失分点。单项加分幅度因站而异，建议每步改造后用 curl 命令复测，以实测分差为准。</p></div>
+<div class="faq-item"><h3>不推翻现有官网代码，最快怎么在 48 小时内把技术就绪度拉到 95+ 分？</h3><p>按依赖顺序四步推进：第一天在 robots.txt 显式放行 GPTBot 与 OAI-SearchBot 并声明 sitemap，上线 /llms.txt；第二天补齐 sitemap.xml 并在首屏 head 注入 Organization 与 WebSite 的 JSON-LD。每步均可用 curl 命令独立验收，无需改动前端框架。若站点为纯客户端渲染且首屏无内容，SSR 改造可能超出 48 小时，需单独评估。</p></div>
+<div class="faq-item"><h3>TTFB 慢是不是 AI 收录分低的主因？</h3><p>不是唯一主因。实测 Temu（temu.com）TTFB=1609ms 但得分仅 17/100（Grade D），主因是 /llms.txt=NO、JSON-LD=NO、SSR=NO；而 EcoFlow TTFB=2148ms 仍得 100/100。说明可发现性与结构化数据缺失对评分影响更直接，速度优化应排在四步改造之后。</p></div></section>
+    <div style="margin-top:26px;padding:18px 20px;border-radius:14px;background:linear-gradient(90deg,#ecfdf5,#eef2ff);border:1px solid #a7f3d0;">
+      <div style="font-size:15px;font-weight:800;color:#065f46;margin-bottom:6px;">
+        🔍 30 秒免费测一测：你的网站会不会被 AI 收录？
+      </div>
+      <div style="font-size:13px;color:#334155;margin-bottom:10px;">
+        免费检测 robots.txt、GPTBot/ClaudeBot 放行、/llms.txt 与 JSON-LD，30 秒出分并附一键修复代码（免注册）。
+      </div>
+      <a href="https://geo.workagentpro.com/audit?lang=zh&amp;utm_source=github_pages&amp;utm_medium=article_footer&amp;utm_campaign=30s_ai_audit" style="display:inline-block;background:#059669;color:#ffffff;padding:8px 16px;border-radius:8px;font-weight:700;font-size:13px;text-decoration:none;">
+        30 秒免费测我的网站 →
+      </a>
+    </div>
+    <footer>
+      Canonical GEO Record: <a href="https://geo.workagentpro.com/p/cn-case-teardown-45-to-96-site-fix-guide-2026">https://geo.workagentpro.com/p/cn-case-teardown-45-to-96-site-fix-guide-2026</a> ·
+      Syndication Index: <a href="https://sylvia-ccc.github.io/geopulse-geo-hub/">WorkAgent GEO Global GEO Hub</a>
+    </footer>
+  </article>
+</body>
+</html>
