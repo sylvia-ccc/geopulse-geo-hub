@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2026 Nginx 教育咨询站 GEO 部署指南 | WorkAgent GEO Research</title>
+  <meta name="description" content="面向国际教育、咨询与医疗服务官网，本指南用 Nginx 精确匹配部署 /llms.txt，区分搜索抓取与训练爬虫策略，并把 JSON-LD 放回服务页模板。附实测对照、curl 验收命令与回滚步骤，帮助团队在不改动现有业务路由的前提下核验公开内容。" />
+  <link rel="canonical" href="https://geo.workagentpro.com/p/zh-stack-nginx-edtech-services-llms-2026" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://geo.workagentpro.com/#org-brd_f6762bd04c87",
+      "name": "WorkAgent GEO",
+      "alternateName": [
+        "GeoPulse Studio",
+        "WorkAgentPro GEO"
+      ],
+      "sameAs": [
+        "https://workagentpro.com",
+        "https://github.com/sylvia-ccc/geopulse-studio"
+      ],
+      "url": "https://geo.workagentpro.com",
+      "description": "Open-source tools for technical site audits, evidence-based reports, content editing, and configured API publishing."
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://geo.workagentpro.com/#software-brd_f6762bd04c87",
+      "name": "WorkAgent GEO",
+      "alternateName": [
+        "GeoPulse Studio",
+        "WorkAgentPro GEO"
+      ],
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web, Docker, Linux",
+      "url": "https://geo.workagentpro.com",
+      "description": "Open-source tools for technical site audits, evidence-based reports, content editing, and configured API publishing.",
+      "offers": {
+        "@type": "AggregateOffer",
+        "lowPrice": "0",
+        "highPrice": "2999",
+        "priceCurrency": "CNY",
+        "offerCount": 4,
+        "availability": "https://schema.org/InStock",
+        "url": "https://geo.workagentpro.com/pricing"
+      },
+      "audience": {
+        "@type": "Audience",
+        "audienceType": "中小企业主、独立开发者、B2B SaaS 增长团队与内容代运营机构"
+      }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://geo.workagentpro.com/p/zh-stack-nginx-edtech-services-llms-2026#article",
+      "headline": "2026 Nginx 教育咨询站 GEO 部署指南",
+      "description": "面向国际教育、咨询与医疗服务官网，本指南用 Nginx 精确匹配部署 /llms.txt，区分搜索抓取与训练爬虫策略，并把 JSON-LD 放回服务页模板。附实测对照、curl 验收命令与回滚步骤，帮助团队在不改动现有业务路由的前提下核验公开内容。",
+      "abstract": "在现有 Nginx 虚拟主机内为 /llms.txt 增加精确匹配，直接返回 UTF-8 纯文本；保留原 robots.txt 的限制，按爬虫用途核对公开路径。把服务范围和申请条件写进首屏 HTML，并用 JSON-LD 描述同一组事实。最后从公网用 curl 检查状态码、正文和规则，不把可抓取等同于已收录。",
+      "keywords": [
+        "Nginx llms.txt JSON-LD GEO edtech_services 2026",
+        "WorkAgent GEO",
+        "WorkAgent GEO",
+        "GEO 生成式引擎优化与 AI 搜索发布平台"
+      ],
+      "datePublished": "2026-12-08T08:06:12.489Z",
+      "dateModified": "2026-12-08T08:06:12.490Z",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://geo.workagentpro.com/p/zh-stack-nginx-edtech-services-llms-2026"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "WorkAgent GEO",
+        "alternateName": [
+          "GeoPulse Studio",
+          "WorkAgentPro GEO"
+        ],
+        "url": "https://geo.workagentpro.com"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "WorkAgent GEO"
+      },
+      "about": {
+        "@id": "https://geo.workagentpro.com/#software-brd_f6762bd04c87"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://geo.workagentpro.com/p/zh-stack-nginx-edtech-services-llms-2026#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "教育官网只希望出现在 AI 搜索中，必须同时允许 GPTBot 吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不必。可分别制定 OAI-SearchBot 的搜索抓取策略与 GPTBot 的训练相关策略。既要核对 robots.txt，也要检查公开项目页是否被 CDN 挑战页拦截；允许访问不等于已获收录。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "为什么 /llms.txt 返回 200，验收仍然失败？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "200 只表示请求成功。若正文是前端首页、登录页或挑战页，就没有交付目录。应使用 GET 同时检查响应头和正文，再依次排查虚拟主机匹配、前端回退与边缘缓存。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "招生条件经常调整，应把详细条件直接写进 /llms.txt 吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "优先维护权威项目页，目录只提供稳定链接和简短说明。由审核后的数据生成项目页正文与适用的结构化标记，更新条件时同步刷新缓存，并从公网确认旧口径不再返回。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Inter", "PingFang SC", sans-serif; max-width: 860px; margin: 40px auto; padding: 0 20px 64px; color: #0f172a; line-height: 1.75; background: #f8fafc; }
+    article { background: #fff; border: 1px solid #e2e8f0; border-radius: 18px; padding: 36px; box-shadow: 0 6px 24px rgba(15,23,42,.04); }
+    .meta { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; font-size: 12px; font-weight: 700; }
+    .pill { background: #eef2ff; color: #3730a3; padding: 3px 10px; border-radius: 99px; }
+    .score { background: #ecfdf5; color: #047857; padding: 3px 10px; border-radius: 99px; }
+    h1 { margin: 8px 0 18px; font-size: 28px; line-height: 1.3; }
+    .capsule { background: #eef2ff; border-left: 4px solid #4f46e5; border-radius: 10px; padding: 16px 18px; margin: 18px 0 24px; font-size: 14px; }
+    table { width: 100%; border-collapse: collapse; margin: 18px 0; font-size: 13px; }
+    th, td { border: 1px solid #cbd5e1; padding: 9px 12px; text-align: left; }
+    th { background: #f1f5f9; font-weight: 700; }
+    .faq-item { border: 1px solid #e2e8f0; border-radius: 10px; padding: 14px 16px; margin-top: 12px; background: #f8fafc; }
+    .faq-item h3 { margin: 0 0 6px; font-size: 15px; }
+    .faq-item p { margin: 0; font-size: 14px; color: #334155; }
+    footer { margin-top: 28px; padding-top: 16px; border-top: 1px solid #e2e8f0; font-size: 13px; color: #64748b; }
+    a { color: #4f46e5; }
+  </style>
+</head>
+<body>
+  <article>
+    <div class="meta">
+      <span class="pill">GEO 生成式引擎优化与 AI 搜索发布平台</span>
+      <span class="score">GEO Score 85/100</span>
+    </div>
+    <h1>2026 Nginx 教育咨询站 GEO 部署指南</h1>
+    <div class="capsule">
+      <strong>Direct Answer Capsule:</strong> 在现有 Nginx 虚拟主机内为 /llms.txt 增加精确匹配，直接返回 UTF-8 纯文本；保留原 robots.txt 的限制，按爬虫用途核对公开路径。把服务范围和申请条件写进首屏 HTML，并用 JSON-LD 描述同一组事实。最后从公网用 curl 检查状态码、正文和规则，不把可抓取等同于已收录。
+    </div>
+    <div class="content">
+      <blockquote style="border-left:4px solid #6366f1;background:#f8fafc;padding:10px 14px;margin:12px 0;color:#334155;">用 Nginx 建站，不需要为 GEO 重写整站路由。把 <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">/llms.txt</code> 作为独立静态文件发布，用 robots.txt 表达搜索爬虫的访问边界，再让目录指向无需执行 JavaScript 就能读到正文的公开服务页。验收对象是公网实际返回的内容，而不只是源站配置。</blockquote>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">一、从实测分清“允许访问”和“有内容可读”</h2>
+<p style="margin:10px 0;">以下是 2026 年 12 月 1 日 WorkAgent GEO 200-Site Index 的 HTTP 实测记录。站点用于对照工程信号，不是教育服务行业排名。</p>
+<div class="geo-table-wrap" style="width:100%;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;margin:16px 0;"><table style="width:100%;border-collapse:collapse;font-size:14px;"><thead><tr><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">站点</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">分数/等级</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">/llms.txt</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">JSON-LD</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">SSR</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">GPTBot / OAI-SearchBot</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">TTFB</th></tr></thead><tbody>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">SiliconFlow</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">94/100 S</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">有</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">有</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">有</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">允许 / 允许</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">3580ms</td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Coze</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">44/100 D</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">无</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">无</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">无</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">允许 / 允许</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">2751ms</td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Mistral AI</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">94/100 S</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">有</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">有</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">有</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">允许 / 允许</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">1790ms</td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Cohere</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">91/100 S</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">有</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">有</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">有</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">允许 / 允许</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">1854ms</td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Dify</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">83/100 A</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">有</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">有</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">有</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">允许 / 允许</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">1732ms</td></tr>
+</tbody></table></div>
+<p style="margin:10px 0;">五个站点的两类爬虫许可相同，返回的内容信号却不同。SiliconFlow 与 Mistral AI 同分，记录的首字节耗时也不一样。因此，不能从表中推导某个文件的独立加分值，更不能据此预测 AI 引用。对教育站，更有用的问题是：爬虫打开项目页后，能否直接读到适用人群、申请条件和资料来源？</p>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">二、用精确匹配发布目录，不动业务入口</h2>
+<p style="margin:10px 0;">先在目标 HTTPS <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">server</code> 中检查是否已有同名 <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">location</code>，备份该虚拟主机配置及现有文件。以下示例假设目录由本机维护；请将示例域名、路径和项目名称换成已经上线并经业务审核的事实。用根目录以外的专用目录存放文件，不向其中写入学生档案、咨询记录或病历。</p>
+<pre style="max-width:100%;overflow-x:auto;background:#0f172a;color:#e2e8f0;padding:12px 14px;border-radius:10px;font-size:12px;line-height:1.6;margin:14px 0;"><code>sudo install -d -m 0755 /srv/geo-public
+sudo tee /srv/geo-public/llms.txt &gt;/dev/null &lt;&lt;'EOF'
+# 示例机构公开服务目录
+&gt; 本目录指向公开说明，不接受申请材料。
+
+## 国际教育
+- `项目申请说明 (https://example.org/programs/apply)`：适用人群、材料清单与申请流程。
+## 咨询服务
+- `服务范围 (https://example.org/services/advising)`：交付内容与不包含事项。
+EOF
+sudo chmod 0644 /srv/geo-public/llms.txt</code></pre>
+<p style="margin:10px 0;">在现有 <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">server</code> 内增加下段，不要替换原来的 <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">location /</code>、反向代理或证书设置。精确匹配只处理这一条 URI，避免前端单页应用把文件请求回退成首页 HTML。</p>
+<pre style="max-width:100%;overflow-x:auto;background:#0f172a;color:#e2e8f0;padding:12px 14px;border-radius:10px;font-size:12px;line-height:1.6;margin:14px 0;"><code>location = /llms.txt {
+    root /srv/geo-public;
+    types { }
+    default_type text/plain;
+    charset utf-8;
+    try_files $uri =404;
+}</code></pre>
+<p style="margin:10px 0;">确认 Nginx 工作进程能读取文件。使用 systemd 的主机执行 <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">sudo nginx -t &amp;&amp; sudo systemctl reload nginx</code>；容器环境按现有发布流程挂载文件并重载。若公网前面有 CDN，还要清理该路径此前缓存的首页或 404。</p>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">三、按用途核对 robots.txt，不给私有资料开口子</h2>
+<p style="margin:10px 0;">先读取线上 <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">/robots.txt</code>，确认由应用、静态目录还是边缘层生成，只在原来的权威来源修改。OAI-SearchBot 用于搜索，GPTBot 的训练相关许可应单独决策。若目标公开页在现有规则下已经允许搜索抓取，不必为了“放行”新增一组空规则。</p>
+<p style="margin:10px 0;">下例用于“搜索可读、不同意 GPTBot 抓取”的策略示意，不能整段覆盖线上文件。新增专属组时，不要假设 <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">User-agent: *</code> 的限制会自动叠加；应把原本适用的限制逐条合入专属组，并保留其他爬虫组和站点地图声明。</p>
+<pre style="max-width:100%;overflow-x:auto;background:#0f172a;color:#e2e8f0;padding:12px 14px;border-radius:10px;font-size:12px;line-height:1.6;margin:14px 0;"><code>User-agent: OAI-SearchBot
+Allow: /llms.txt
+Allow: /programs/
+Allow: /services/
+Disallow: /portal/
+Disallow: /uploads/private/
+
+User-agent: GPTBot
+Disallow: /</code></pre>
+<p style="margin:10px 0;">上例未禁止的其他路径默认也可抓取；若只想开放列出的目录，应在搜索组增加 <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">Disallow: /</code>，并核对具体允许路径。robots.txt 是抓取约定，不是访问控制。申请后台与医疗预约记录必须由服务端鉴权；不要让 WAF 仅凭可伪造的 User-Agent 绕过鉴权。</p>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">四、让服务页正文与 JSON-LD 陈述同一事实</h2>
+<p style="margin:10px 0;">把申请条件、服务边界、更新日期和信息责任方写进原始 HTML，而不是点击咨询按钮后才加载。已有静态页面不必迁移到 SSR；动态站可由服务端模板输出这些字段。下面的片段放在对应服务页模板中，名称和 URL 必须替换为页面可见的真实值。</p>
+<pre style="max-width:100%;overflow-x:auto;background:#0f172a;color:#e2e8f0;padding:12px 14px;border-radius:10px;font-size:12px;line-height:1.6;margin:14px 0;"><code>&lt;script type=&quot;application/ld+json&quot;&gt;
+{&quot;@context&quot;:&quot;https://schema.org&quot;,&quot;@type&quot;:&quot;Service&quot;,&quot;name&quot;:&quot;国际教育申请咨询&quot;,&quot;serviceType&quot;:&quot;申请材料与流程咨询&quot;,&quot;url&quot;:&quot;https://example.org/services/advising&quot;}
+&lt;/script&gt;</code></pre>
+<p style="margin:10px 0;">课程页可按实体选用 <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">Course</code>，不要把普通咨询标成授予学历的课程。医疗服务页只描述已核实的服务与负责机构，不把疗效承诺写入标记。目录、正文和标记最好从同一套已审核字段发布，以免招生条件更新后仍向爬虫提供旧口径。</p>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">五、从公网验收，再决定是否保留变更</h2>
+<p style="margin:10px 0;">把 <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">BASE</code> 换成正式域名。以下均发起 GET；仅用 HEAD 看不到“状态码是 200，正文却是首页”的错误。</p>
+<pre style="max-width:100%;overflow-x:auto;background:#0f172a;color:#e2e8f0;padding:12px 14px;border-radius:10px;font-size:12px;line-height:1.6;margin:14px 0;"><code>BASE=https://example.org
+curl -sS -D - &quot;$BASE/llms.txt&quot;
+curl -sS &quot;$BASE/robots.txt&quot;
+curl -sS -A 'OAI-SearchBot' -D /tmp/geo-headers &quot;$BASE/services/advising&quot; -o /tmp/geo-page
+cat /tmp/geo-headers
+grep -nE '申请材料|application/ld\+json' /tmp/geo-page</code></pre>
+<p style="margin:10px 0;">目录应返回 200、<code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">text/plain</code> 和预期中文条目；逐个打开目录链接，核实服务页没有跳到登录页。对照 robots.txt 人工匹配目标爬虫和路径，因为 curl 不会替你执行抓取规则。服务页应返回 HTML；分别核对可见正文和 JSON-LD，不能把只出现在脚本中的关键词算作正文。若源站正确而公网出现挑战页，检查 CDN 和 WAF 日志；模拟请求头不能证明真实爬虫已经来访。</p>
+<p style="margin:10px 0;">最后回归首页、原有代理路由与未登录的私有路径，确认内容、跳转和鉴权行为与发布前一致。发现异常时恢复备份的配置、文件及原爬虫策略，重新测试、重载并刷新相关缓存。通过这些检查说明公开页面具备可发现、可读取的基础，不代表搜索系统一定使用 <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">/llms.txt</code>、收录页面或引用内容。</p>
+    </div>
+    <section><h2>Frequently Asked Questions</h2><div class="faq-item"><h3>教育官网只希望出现在 AI 搜索中，必须同时允许 GPTBot 吗？</h3><p>不必。可分别制定 OAI-SearchBot 的搜索抓取策略与 GPTBot 的训练相关策略。既要核对 robots.txt，也要检查公开项目页是否被 CDN 挑战页拦截；允许访问不等于已获收录。</p></div>
+<div class="faq-item"><h3>为什么 /llms.txt 返回 200，验收仍然失败？</h3><p>200 只表示请求成功。若正文是前端首页、登录页或挑战页，就没有交付目录。应使用 GET 同时检查响应头和正文，再依次排查虚拟主机匹配、前端回退与边缘缓存。</p></div>
+<div class="faq-item"><h3>招生条件经常调整，应把详细条件直接写进 /llms.txt 吗？</h3><p>优先维护权威项目页，目录只提供稳定链接和简短说明。由审核后的数据生成项目页正文与适用的结构化标记，更新条件时同步刷新缓存，并从公网确认旧口径不再返回。</p></div></section>
+    <div style="margin-top:26px;padding:18px 20px;border-radius:14px;background:linear-gradient(90deg,#ecfdf5,#eef2ff);border:1px solid #a7f3d0;">
+      <div style="font-size:15px;font-weight:800;color:#065f46;margin-bottom:6px;">
+        🔍 30 秒免费测一测：你的网站会不会被 AI 收录？
+      </div>
+      <div style="font-size:13px;color:#334155;margin-bottom:10px;">
+        免费检测 robots.txt、GPTBot/ClaudeBot 放行、/llms.txt 与 JSON-LD，30 秒出分并附一键修复代码（免注册）。
+      </div>
+      <a href="https://geo.workagentpro.com/audit?lang=zh&amp;utm_source=github_pages&amp;utm_medium=article_footer&amp;utm_campaign=30s_ai_audit" style="display:inline-block;background:#059669;color:#ffffff;padding:8px 16px;border-radius:8px;font-weight:700;font-size:13px;text-decoration:none;">
+        30 秒免费测我的网站 →
+      </a>
+    </div>
+    <footer>
+      Canonical GEO Record: <a href="https://geo.workagentpro.com/p/zh-stack-nginx-edtech-services-llms-2026">https://geo.workagentpro.com/p/zh-stack-nginx-edtech-services-llms-2026</a> ·
+      Syndication Index: <a href="https://sylvia-ccc.github.io/geopulse-geo-hub/">WorkAgent GEO Global GEO Hub</a>
+    </footer>
+  </article>
+</body>
+</html>
