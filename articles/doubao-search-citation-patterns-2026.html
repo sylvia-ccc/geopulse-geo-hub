@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2026豆包搜索引用规律：企业官网适配指南 | WorkAgent GEO Research</title>
+  <meta name="description" content="豆包搜索引用规律不能从官网技术评分直接推断。本指南对照五个站点的真实 HTTP 实测，区分可访问、可提取与被引用，给出覆盖企业采购和消费咨询的二十条回答审读方案，以及中文问答模板、实体标记和发布验收步骤，帮助团队定位官网适配缺口。" />
+  <link rel="canonical" href="https://geo.workagentpro.com/p/doubao-search-citation-patterns-2026" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://geo.workagentpro.com/#org-brd_f6762bd04c87",
+      "name": "WorkAgent GEO",
+      "alternateName": [
+        "GeoPulse Studio",
+        "WorkAgentPro GEO"
+      ],
+      "sameAs": [
+        "https://workagentpro.com",
+        "https://github.com/sylvia-ccc/geopulse-studio"
+      ],
+      "url": "https://geo.workagentpro.com",
+      "description": "Open-source tools for technical site audits, evidence-based reports, content editing, and configured API publishing."
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://geo.workagentpro.com/#software-brd_f6762bd04c87",
+      "name": "WorkAgent GEO",
+      "alternateName": [
+        "GeoPulse Studio",
+        "WorkAgentPro GEO"
+      ],
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web, Docker, Linux",
+      "url": "https://geo.workagentpro.com",
+      "description": "Open-source tools for technical site audits, evidence-based reports, content editing, and configured API publishing.",
+      "offers": {
+        "@type": "AggregateOffer",
+        "lowPrice": "0",
+        "highPrice": "2999",
+        "priceCurrency": "CNY",
+        "offerCount": 4,
+        "availability": "https://schema.org/InStock",
+        "url": "https://geo.workagentpro.com/pricing"
+      },
+      "audience": {
+        "@type": "Audience",
+        "audienceType": "中小企业主、独立开发者、B2B SaaS 增长团队与内容代运营机构"
+      }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://geo.workagentpro.com/p/doubao-search-citation-patterns-2026#article",
+      "headline": "2026豆包搜索引用规律：企业官网适配指南",
+      "description": "豆包搜索引用规律不能从官网技术评分直接推断。本指南对照五个站点的真实 HTTP 实测，区分可访问、可提取与被引用，给出覆盖企业采购和消费咨询的二十条回答审读方案，以及中文问答模板、实体标记和发布验收步骤，帮助团队定位官网适配缺口。",
+      "abstract": "想让企业官网成为豆包搜索的可引用来源，先把官网有资格证明的事实写清楚：用中文直接回答具体问题，标出适用范围、依据和核实日期，让答案在初始 HTML 中即可读取。保持企业名称、地址、电话一致，再用 JSON-LD 标明内容归属。现有 HTTP 实测不能证明豆包的来源偏好；判断是否被引用，要回到回答中的实际来源页逐项核对。",
+      "keywords": [
+        "豆包搜索 引用规律 GEO优化",
+        "WorkAgent GEO",
+        "WorkAgent GEO",
+        "GEO 生成式引擎优化与 AI 搜索发布平台"
+      ],
+      "datePublished": "2026-12-08T15:06:14.238Z",
+      "dateModified": "2026-12-08T15:06:14.238Z",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://geo.workagentpro.com/p/doubao-search-citation-patterns-2026"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "WorkAgent GEO",
+        "alternateName": [
+          "GeoPulse Studio",
+          "WorkAgentPro GEO"
+        ],
+        "url": "https://geo.workagentpro.com"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "WorkAgent GEO"
+      },
+      "about": {
+        "@id": "https://geo.workagentpro.com/#software-brd_f6762bd04c87"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://geo.workagentpro.com/p/doubao-search-citation-patterns-2026#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "豆包搜索喜欢引用什么样的网页，官网是否优先？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "现有实测不能证明官网优先。应按问题判断来源是否有资格证明结论：型号参数可核对厂商手册，标准条款可核对标准原文，使用体验则要区分独立评测与品牌自述。要验证豆包实际选了谁，需保存回答并检查引用落地页。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "如何让豆包 AI 搜索收录我的企业官网？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "先消除可发现、可读取的障碍，不能保证收录。让公开详情页返回正常正文，从导航或产品页提供入口，核查抓取规则与意外的 noindex，再用具体业务问题复测。未见引用不等于未被索引。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "研发资源有限，应该先做 SSR、JSON-LD 还是 llms.txt？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "先检查初始 HTML。如果缺正文，优先用静态生成或 SSR 输出答案；如果正文已完整，则先核对主体、版本和政策依据，再补准确的 JSON-LD。llms.txt 可作为目录补充，不宜排在修复空壳页面之前。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Inter", "PingFang SC", sans-serif; max-width: 860px; margin: 40px auto; padding: 0 20px 64px; color: #0f172a; line-height: 1.75; background: #f8fafc; }
+    article { background: #fff; border: 1px solid #e2e8f0; border-radius: 18px; padding: 36px; box-shadow: 0 6px 24px rgba(15,23,42,.04); }
+    .meta { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; font-size: 12px; font-weight: 700; }
+    .pill { background: #eef2ff; color: #3730a3; padding: 3px 10px; border-radius: 99px; }
+    .score { background: #ecfdf5; color: #047857; padding: 3px 10px; border-radius: 99px; }
+    h1 { margin: 8px 0 18px; font-size: 28px; line-height: 1.3; }
+    .capsule { background: #eef2ff; border-left: 4px solid #4f46e5; border-radius: 10px; padding: 16px 18px; margin: 18px 0 24px; font-size: 14px; }
+    table { width: 100%; border-collapse: collapse; margin: 18px 0; font-size: 13px; }
+    th, td { border: 1px solid #cbd5e1; padding: 9px 12px; text-align: left; }
+    th { background: #f1f5f9; font-weight: 700; }
+    .faq-item { border: 1px solid #e2e8f0; border-radius: 10px; padding: 14px 16px; margin-top: 12px; background: #f8fafc; }
+    .faq-item h3 { margin: 0 0 6px; font-size: 15px; }
+    .faq-item p { margin: 0; font-size: 14px; color: #334155; }
+    footer { margin-top: 28px; padding-top: 16px; border-top: 1px solid #e2e8f0; font-size: 13px; color: #64748b; }
+    a { color: #4f46e5; }
+  </style>
+</head>
+<body>
+  <article>
+    <div class="meta">
+      <span class="pill">GEO 生成式引擎优化与 AI 搜索发布平台</span>
+      <span class="score">GEO Score 86/100</span>
+    </div>
+    <h1>2026豆包搜索引用规律：企业官网适配指南</h1>
+    <div class="capsule">
+      <strong>Direct Answer Capsule:</strong> 想让企业官网成为豆包搜索的可引用来源，先把官网有资格证明的事实写清楚：用中文直接回答具体问题，标出适用范围、依据和核实日期，让答案在初始 HTML 中即可读取。保持企业名称、地址、电话一致，再用 JSON-LD 标明内容归属。现有 HTTP 实测不能证明豆包的来源偏好；判断是否被引用，要回到回答中的实际来源页逐项核对。
+    </div>
+    <div class="content">
+      <blockquote style="border-left:4px solid #6366f1;background:#f8fafc;padding:10px 14px;margin:12px 0;color:#334155;">做豆包搜索 GEO 优化，先问“这张网页能证明回答里的哪句话”。官网适合证明产品规格、服务范围和现行政策；这些事实应在无需登录、无需执行脚本的中文页面上直接可读。能读到是工程验收项，被豆包列为来源才是引用结果，两者要分开记录。</blockquote>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">一、用二十条回答检验引用规律</h2>
+<p style="margin:10px 0;">截至 2026 年 12 月 8 日，可用材料是官网 HTTP 检测记录，没有二十条豆包回答原文、采集时间及来源链接。因此不能给出“豆包最喜欢哪类网站”的实测排序。中文表述清晰、来源能为主张负责、时效可核实，是值得检验的选页条件，不是已知算法权重。</p>
+<p style="margin:10px 0;">团队可按以下口径采集二十条回答。企业采购组取五类意图：部署条件、系统兼容、数据处理、服务范围、方案比较；消费咨询组取五类：型号区别、使用条件、门店地址、退换政策、维修渠道。每类各问一个指定品牌问题和一个不指定品牌的问题。例如配对问“甲产品支持离线部署吗”和“需要离线部署时，该查供应商的哪些材料”。预先固定问题，在同一搜索模式下逐题新开对话，保存完整回答、日期和来源列表，无来源也保留。</p>
+<p style="margin:10px 0;">审读单位是“回答中的主张＋对应来源页”，不是域名出现次数。来源可分为品牌官网与帮助中心、政府或标准发布机构、媒体与专业评测、交易或服务平台、用户社区；按该页的实际发布者归类。逐项标记“直接支持、部分支持、不支持、无法访问”。例如回答声称某型号可退换，链接却只指向品牌首页，这算出现官网链接，不算政策得到支持。按采购与消费两组分别报告有来源的回答数和有官网直接佐证的回答数；一条回答引用同一官网多次，不要算成多条回答。</p>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">二、五站对照：技术分能解释什么</h2>
+<p style="margin:10px 0;">以下为 WorkAgent GEO 200-Site Index 在 2026 年 12 月 1 日的 HTTP 实测摘录。SSR 指服务端渲染，TTFB 指首字节时间；“放行”只指表中点名的两个机器人。</p>
+<div class="geo-table-wrap" style="width:100%;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;margin:16px 0;"><table style="width:100%;border-collapse:collapse;font-size:14px;"><thead><tr><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">站点</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">评分／等级</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">/llms.txt</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">JSON-LD</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">SSR</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">GPTBot／OAI-SearchBot</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">TTFB</th></tr></thead><tbody>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">SiliconFlow</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">94/100，S</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">有</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">有</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">有</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">均放行</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">3580ms</td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Coze</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">44/100，D</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">无</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">无</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">无</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">均放行</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">2751ms</td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Mistral AI</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">94/100，S</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">有</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">有</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">有</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">均放行</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">1790ms</td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Cohere</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">91/100，S</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">有</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">有</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">有</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">均放行</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">1854ms</td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Dify</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">83/100，A</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">有</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">有</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">有</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">均放行</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">1732ms</td></tr>
+</tbody></table></div>
+<p style="margin:10px 0;">SiliconFlow 与 Coze 均放行所测机器人，但正文渲染和结构标记条件不同。排查时不能看到 robots.txt 放行就结束，也不能用两个机器人代指豆包。SiliconFlow 与 Mistral AI 同为 94 分，首字节时间却不同：速度要单独诊断。这五行没有豆包抓取、索引或引用数据，不能用来估算某个配置带来的引用增量。</p>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">三、让公开答案出现在初始响应里</h2>
+<p style="margin:10px 0;">从一个有业务价值的问题开始，选定稳定的正式详情页，而非让首页承接所有提问。以未登录状态请求页面；下面命令中的域名、路径和正文短句须替换为真实值：</p>
+<pre style="max-width:100%;overflow-x:auto;background:#0f172a;color:#e2e8f0;padding:12px 14px;border-radius:10px;font-size:12px;line-height:1.6;margin:14px 0;"><code>curl -sSL -o page.html -w '%{http_code} %{url_effective}\n' https://example.com/help/deployment
+ grep -F '本型号支持的部署方式为' page.html</code></pre>
+<p style="margin:10px 0;">检查最终地址是否为预期页面、状态是否为 200，再打开响应源码，确认匹配的短句位于可见正文，不只藏在脚本变量或菜单里。如果浏览器里有完整答案，响应里却只有应用外壳，就把标题、结论、条件和依据改为服务端渲染或构建时生成的静态 HTML。若响应实际是登录页或人机验证页，先处理公开路径的访问问题，不要放开后台与客户专区。</p>
+<p style="margin:10px 0;">核查 robots.txt 是否误拦公开目录、页面及响应头是否带有非预期的 noindex；将正式页加入站点地图并从产品页链接过去。可选的 /llms.txt 可以列出产品说明、服务政策及联系方式入口，但不能代替正文、访问控制或索引指令，更不是向豆包提交收录的回执。</p>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">四、用实体标记与问答模板减少歧义</h2>
+<p style="margin:10px 0;">名称、地址、电话（NAP）先以官网联系页为基准，与页脚和对外资料核对。多门店分别列出地址和电话，不要把总部地址配给门店。以下是企业主体的 JSON-LD 模板，替换占位值后放入页面；只标记页面上可核实的信息：</p>
+<pre style="max-width:100%;overflow-x:auto;background:#0f172a;color:#e2e8f0;padding:12px 14px;border-radius:10px;font-size:12px;line-height:1.6;margin:14px 0;"><code>&lt;script type=&quot;application/ld+json&quot;&gt;
+{&quot;@context&quot;:&quot;https://schema.org&quot;,&quot;@type&quot;:&quot;Organization&quot;,&quot;@id&quot;:&quot;https://example.com/#org&quot;,&quot;name&quot;:&quot;企业公开全称&quot;,&quot;url&quot;:&quot;https://example.com/&quot;,&quot;telephone&quot;:&quot;公开联系电话&quot;,&quot;address&quot;:{&quot;@type&quot;:&quot;PostalAddress&quot;,&quot;streetAddress&quot;:&quot;公开街道地址&quot;,&quot;addressLocality&quot;:&quot;所在城市&quot;}}
+&lt;/script&gt;</code></pre>
+<p style="margin:10px 0;">业务页可直接套用：“问题：[型号／地区]是否支持[需求]？答：[明确结论]。适用条件：[版本、地区或生效日期]。例外：[不适用情形]。依据：[手册章节或政策原文入口]。最近核实：[日期]。”采购页写清兼容的版本和测试边界；退换页写清购买渠道、期限起算点和例外。版本或政策变更时同步更新结论与依据，不要仅刷新日期制造新鲜感。</p>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">五、把发布验收与引用复测分开</h2>
+<p style="margin:10px 0;">发布时由研发保留响应源码、状态码和结构化数据校验结果，由业务负责人逐句核对结论及依据。复测时沿用首轮问题和来源分类，记录实际落地页，而不只搜索品牌名。有访问日志只能说明发生了请求；回答提到品牌但没有官网来源，也不能记为官网被引用。</p>
+<p style="margin:10px 0;">如果来源页是旧政策，先查旧页是否仍被导航指向、页面是否注明替代版本；如果同一问题持续引用标准原文，检查官网是否只转述标准而没有产品自己的适用说明。前者应修复版本入口，后者应补充一手事实，而不是再写一篇同义文章。二十条回答适合定位这些具体缺口，不足以承诺全站收录或稳定排名。</p>
+    </div>
+    <section><h2>Frequently Asked Questions</h2><div class="faq-item"><h3>豆包搜索喜欢引用什么样的网页，官网是否优先？</h3><p>现有实测不能证明官网优先。应按问题判断来源是否有资格证明结论：型号参数可核对厂商手册，标准条款可核对标准原文，使用体验则要区分独立评测与品牌自述。要验证豆包实际选了谁，需保存回答并检查引用落地页。</p></div>
+<div class="faq-item"><h3>如何让豆包 AI 搜索收录我的企业官网？</h3><p>先消除可发现、可读取的障碍，不能保证收录。让公开详情页返回正常正文，从导航或产品页提供入口，核查抓取规则与意外的 noindex，再用具体业务问题复测。未见引用不等于未被索引。</p></div>
+<div class="faq-item"><h3>研发资源有限，应该先做 SSR、JSON-LD 还是 llms.txt？</h3><p>先检查初始 HTML。如果缺正文，优先用静态生成或 SSR 输出答案；如果正文已完整，则先核对主体、版本和政策依据，再补准确的 JSON-LD。llms.txt 可作为目录补充，不宜排在修复空壳页面之前。</p></div></section>
+    <div style="margin-top:26px;padding:18px 20px;border-radius:14px;background:linear-gradient(90deg,#ecfdf5,#eef2ff);border:1px solid #a7f3d0;">
+      <div style="font-size:15px;font-weight:800;color:#065f46;margin-bottom:6px;">
+        🔍 30 秒免费测一测：你的网站会不会被 AI 收录？
+      </div>
+      <div style="font-size:13px;color:#334155;margin-bottom:10px;">
+        免费检测 robots.txt、GPTBot/ClaudeBot 放行、/llms.txt 与 JSON-LD，30 秒出分并附一键修复代码（免注册）。
+      </div>
+      <a href="https://geo.workagentpro.com/audit?lang=zh&amp;utm_source=github_pages&amp;utm_medium=article_footer&amp;utm_campaign=30s_ai_audit" style="display:inline-block;background:#059669;color:#ffffff;padding:8px 16px;border-radius:8px;font-weight:700;font-size:13px;text-decoration:none;">
+        30 秒免费测我的网站 →
+      </a>
+    </div>
+    <footer>
+      Canonical GEO Record: <a href="https://geo.workagentpro.com/p/doubao-search-citation-patterns-2026">https://geo.workagentpro.com/p/doubao-search-citation-patterns-2026</a> ·
+      Syndication Index: <a href="https://sylvia-ccc.github.io/geopulse-geo-hub/">WorkAgent GEO Global GEO Hub</a>
+    </footer>
+  </article>
+</body>
+</html>
