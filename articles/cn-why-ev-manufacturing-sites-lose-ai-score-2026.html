@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>实测复盘：制造业与新能源官网AI就绪度丢分盲区 | WorkAgent GEO Research</title>
+  <meta name="description" content="基于2026年12月WorkAgent GEO 200站实测数据，拆解西门子89分与特斯拉40分、比亚迪53分的35+分差距，定位制造业与新能源官网四大AI收录丢分盲区，给出零侵入改造方案与可复制的配置清单。" />
+  <link rel="canonical" href="https://geo.workagentpro.com/p/cn-why-ev-manufacturing-sites-lose-ai-score-2026" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://geo.workagentpro.com/#org-brd_f6762bd04c87",
+      "name": "WorkAgent GEO",
+      "alternateName": [
+        "GeoPulse Studio",
+        "WorkAgentPro GEO"
+      ],
+      "sameAs": [
+        "https://workagentpro.com",
+        "https://github.com/sylvia-ccc/geopulse-studio"
+      ],
+      "url": "https://geo.workagentpro.com",
+      "description": "Open-source tools for technical site audits, evidence-based reports, content editing, and configured API publishing."
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://geo.workagentpro.com/#software-brd_f6762bd04c87",
+      "name": "WorkAgent GEO",
+      "alternateName": [
+        "GeoPulse Studio",
+        "WorkAgentPro GEO"
+      ],
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web, Docker, Linux",
+      "url": "https://geo.workagentpro.com",
+      "description": "Open-source tools for technical site audits, evidence-based reports, content editing, and configured API publishing.",
+      "offers": {
+        "@type": "AggregateOffer",
+        "lowPrice": "0",
+        "highPrice": "2999",
+        "priceCurrency": "CNY",
+        "offerCount": 4,
+        "availability": "https://schema.org/InStock",
+        "url": "https://geo.workagentpro.com/pricing"
+      },
+      "audience": {
+        "@type": "Audience",
+        "audienceType": "中小企业主、独立开发者、B2B SaaS 增长团队与内容代运营机构"
+      }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://geo.workagentpro.com/p/cn-why-ev-manufacturing-sites-lose-ai-score-2026#article",
+      "headline": "实测复盘：制造业与新能源官网AI就绪度丢分盲区",
+      "description": "基于2026年12月WorkAgent GEO 200站实测数据，拆解西门子89分与特斯拉40分、比亚迪53分的35+分差距，定位制造业与新能源官网四大AI收录丢分盲区，给出零侵入改造方案与可复制的配置清单。",
+      "abstract": "实测显示，制造业与新能源官网AI就绪度不足60分的核心原因并非品牌实力，而是未向爬虫直出纯文本型号参数、缺失/llms.txt与JSON-LD结构化数据。西门子89分（S级）与特斯拉40分（D级）的49分差距，直接对应上述三项工程配置的有无。",
+      "keywords": [
+        "制造业 新能源官网 AI 收录 丢分原因 GEO 复盘 2026",
+        "WorkAgent GEO",
+        "WorkAgent GEO",
+        "GEO 生成式引擎优化与 AI 搜索发布平台"
+      ],
+      "datePublished": "2026-12-06T06:05:14.742Z",
+      "dateModified": "2026-12-06T06:05:14.742Z",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://geo.workagentpro.com/p/cn-why-ev-manufacturing-sites-lose-ai-score-2026"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "WorkAgent GEO",
+        "alternateName": [
+          "GeoPulse Studio",
+          "WorkAgentPro GEO"
+        ],
+        "url": "https://geo.workagentpro.com"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "WorkAgent GEO"
+      },
+      "about": {
+        "@id": "https://geo.workagentpro.com/#software-brd_f6762bd04c87"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://geo.workagentpro.com/p/cn-why-ev-manufacturing-sites-lose-ai-score-2026#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "大厂制造业官网设计很炫酷，为什么在AI爬虫实测里分数还不如中小SaaS？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "因为AI就绪度衡量的是内容可解析性，而非视觉表现。实测中特斯拉TTFB仅39ms却为40分（D级），拓竹26分（D级），核心是SSR=NO或参数未以纯文本直出、缺失/llms.txt与JSON-LD。中小SaaS通常默认服务端渲染且结构化数据完整，反而在抓取解析层面得分更高。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "重图片、重视频展示的工业官网怎么在不改视觉的前提下提升AI可读性？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "在服务端渲染层增加机器可读内容即可，无需改动视觉：部署/llms.txt声明核心页面；为产品模板注入Product类JSON-LD并附PropertyValue参数；将关键型号参数以table或dl在SSR阶段直出，图片仅作辅助；将TTFB控制在800ms以内。验证方法是禁用JavaScript后检查参数是否仍可见。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "robots.txt已允许GPTBot，为什么AI收录分数仍然低？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "允许抓取不等于抓得到有效内容。实测五站点GPTBot与OAI-SearchBot均为Allowed，但除西门子外均缺失/llms.txt与JSON-LD，且部分站点SSR=NO。丢分发生在内容解析环节：爬虫进入页面后拿不到纯文本型号参数与结构化实体，无法形成可引用事实。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Inter", "PingFang SC", sans-serif; max-width: 860px; margin: 40px auto; padding: 0 20px 64px; color: #0f172a; line-height: 1.75; background: #f8fafc; }
+    article { background: #fff; border: 1px solid #e2e8f0; border-radius: 18px; padding: 36px; box-shadow: 0 6px 24px rgba(15,23,42,.04); }
+    .meta { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; font-size: 12px; font-weight: 700; }
+    .pill { background: #eef2ff; color: #3730a3; padding: 3px 10px; border-radius: 99px; }
+    .score { background: #ecfdf5; color: #047857; padding: 3px 10px; border-radius: 99px; }
+    h1 { margin: 8px 0 18px; font-size: 28px; line-height: 1.3; }
+    .capsule { background: #eef2ff; border-left: 4px solid #4f46e5; border-radius: 10px; padding: 16px 18px; margin: 18px 0 24px; font-size: 14px; }
+    table { width: 100%; border-collapse: collapse; margin: 18px 0; font-size: 13px; }
+    th, td { border: 1px solid #cbd5e1; padding: 9px 12px; text-align: left; }
+    th { background: #f1f5f9; font-weight: 700; }
+    .faq-item { border: 1px solid #e2e8f0; border-radius: 10px; padding: 14px 16px; margin-top: 12px; background: #f8fafc; }
+    .faq-item h3 { margin: 0 0 6px; font-size: 15px; }
+    .faq-item p { margin: 0; font-size: 14px; color: #334155; }
+    footer { margin-top: 28px; padding-top: 16px; border-top: 1px solid #e2e8f0; font-size: 13px; color: #64748b; }
+    a { color: #4f46e5; }
+  </style>
+</head>
+<body>
+  <article>
+    <div class="meta">
+      <span class="pill">GEO 生成式引擎优化与 AI 搜索发布平台</span>
+      <span class="score">GEO Score 91/100</span>
+    </div>
+    <h1>实测复盘：制造业与新能源官网AI就绪度丢分盲区</h1>
+    <div class="capsule">
+      <strong>Direct Answer Capsule:</strong> 实测显示，制造业与新能源官网AI就绪度不足60分的核心原因并非品牌实力，而是未向爬虫直出纯文本型号参数、缺失/llms.txt与JSON-LD结构化数据。西门子89分（S级）与特斯拉40分（D级）的49分差距，直接对应上述三项工程配置的有无。
+    </div>
+    <div class="content">
+      <blockquote style="border-left:4px solid #6366f1;background:#f8fafc;padding:10px 14px;margin:12px 0;color:#334155;"><strong>直接答案</strong>：2026年12月WorkAgent GEO对200个站点的HTTP实测表明，制造业与新能源官网AI就绪度普遍低于60分，核心丢分点集中在四个工程盲区：重图片/视频导致正文不可读、型号参数未以纯文本直出、缺失/llms.txt与JSON-LD结构化数据、以及TTFB过长拖累抓取效率。西门子（89分，S级）与特斯拉（40分，D级）、比亚迪（53分，C级）之间35分以上的差距，与品牌预算无关，而与上述配置是否到位直接对应。</blockquote>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">一、实测数据：分数差距不在品牌，在工程配置</h2>
+<p style="margin:10px 0;">WorkAgent GEO 200-Site Index（2026-12-01）对新能源与制造业官网的HTTP实测结果如下：</p>
+<div class="geo-table-wrap" style="width:100%;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;margin:16px 0;"><table style="width:100%;border-collapse:collapse;font-size:14px;"><thead><tr><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">站点</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">分数/等级</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">/llms.txt</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">JSON-LD</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">SSR</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">GPTBot</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">OAI-SearchBot</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">TTFB</th></tr></thead><tbody>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Siemens (siemens.com)</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">89 / S</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">YES</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">YES</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">YES</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Allowed</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Allowed</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">1126ms</td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">BYD (byd.com)</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">53 / C</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">NO</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">NO</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">YES</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Allowed</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Allowed</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">1614ms</td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Schneider Electric (se.com)</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">50 / C</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">NO</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">NO</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">YES</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Allowed</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Allowed</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">1036ms</td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Tesla (tesla.com)</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">40 / D</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">NO</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">NO</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">YES</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Allowed</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Allowed</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">39ms</td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Bambu Lab (bambulab.com)</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">26 / D</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">NO</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">NO</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">NO</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Allowed</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Allowed</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">32ms</td></tr>
+</tbody></table></div>
+<p style="margin:10px 0;">这张表最值得注意的不是排名，而是<strong>分数与TTFB并不正相关</strong>：特斯拉TTFB仅39ms、拓竹32ms，远快于西门子的1126ms，但分数分别只有40和26。这说明AI就绪度的瓶颈不在服务器响应速度，而在<strong>内容是否以爬虫可解析的形态存在</strong>。西门子是唯一同时具备/llms.txt、JSON-LD与SSR的站点，也因此成为唯一进入S级的样本。</p>
+<p style="margin:10px 0;">另一个反直觉事实：五站点的GPTBot与OAI-SearchBot均为Allowed，说明<strong>robots.txt并未封禁AI爬虫</strong>。丢分发生在“允许抓取但抓不到有效内容”的环节，而非“拒绝抓取”。</p>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">二、四大高频丢分盲区拆解</h2>
+<h3 style="font-size:17px;font-weight:600;color:#0f172a;margin:18px 0 8px;">盲区1：视觉层承载信息，文本层为空</h3>
+<p style="margin:10px 0;">制造业与新能源官网普遍用大图、视频、3D展示承载产品卖点。实测中，拓竹（bambulab.com）SSR=NO，意味着首屏关键内容依赖客户端渲染，爬虫在初始HTML中拿不到型号、参数与规格。特斯拉与比亚迪虽SSR=YES，但产品页大量参数仍以图片或交互组件呈现，纯文本层信息密度低。</p>
+<p style="margin:10px 0;"><strong>后果</strong>：AI在回答“某型号扭矩/续航/精度是多少”时，无法从页面提取可引用事实，只能跳过该站点。</p>
+<h3 style="font-size:17px;font-weight:600;color:#0f172a;margin:18px 0 8px;">盲区2：型号参数未以纯文本直出</h3>
+<p style="margin:10px 0;">AI引用偏好“可直接摘取的短句与表格”。西门子产品页将关键规格以文本表格与定义列表输出，爬虫可直接解析；而多数工业站点把参数放在PDF、图片或JS异步加载的对比组件里。实测中JSON-LD=NO的四个站点，均缺少<code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">Product</code>/<code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">Offer</code>/<code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">TechnicalSpecification</code>类结构化标注，AI无法确认实体与属性关系。</p>
+<h3 style="font-size:17px;font-weight:600;color:#0f172a;margin:18px 0 8px;">盲区3：缺失/llms.txt与JSON-LD</h3>
+<p style="margin:10px 0;">/llms.txt是面向大模型爬虫的站点说明文件，用于声明内容结构、权威页面与更新策略。200站实测中，仅西门子等少数站点部署。JSON-LD则让页面实体（产品、公司、参数）以机器可读方式声明。两者缺失时，AI只能靠启发式猜测，引用置信度下降。</p>
+<h3 style="font-size:17px;font-weight:600;color:#0f172a;margin:18px 0 8px;">盲区4：TTFB与抓取预算错配</h3>
+<p style="margin:10px 0;">比亚迪TTFB=1614ms、施耐德1036ms，均超过1秒。AI爬虫的抓取预算有限，长TTFB会降低单位时间内的有效页面抓取量。值得注意的是，特斯拉TTFB=39ms却仍为D级，说明<strong>速度是必要非充分条件</strong>——快但内容不可解析，分数依然上不去。</p>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">三、零侵入改造方案：不改视觉，只加机器层</h2>
+<p style="margin:10px 0;">以下方案不触动现有视觉设计与前端框架，仅在服务端与HTML层增加机器可读内容。</p>
+<h3 style="font-size:17px;font-weight:600;color:#0f172a;margin:18px 0 8px;">步骤1：部署/llms.txt（约30分钟）</h3>
+<p style="margin:10px 0;">在站点根目录放置纯文本文件，声明核心页面与内容策略：</p>
+<pre style="max-width:100%;overflow-x:auto;background:#0f172a;color:#e2e8f0;padding:12px 14px;border-radius:10px;font-size:12px;line-height:1.6;margin:14px 0;"><code># /llms.txt
+User-agent: *
+Allow: /
+
+# 核心内容
+- 产品中心: https://example.com/products
+- 技术参数: https://example.com/specs
+- 公司信息: https://example.com/about
+
+# 内容说明
+本站产品参数以HTML表格直出，更新频率为每月一次。</code></pre>
+<h3 style="font-size:17px;font-weight:600;color:#0f172a;margin:18px 0 8px;">步骤2：为产品页注入JSON-LD（每模板一次，全站生效）</h3>
+<p style="margin:10px 0;">在<code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">&lt;head&gt;</code>中输出结构化数据，示例：</p>
+<pre style="max-width:100%;overflow-x:auto;background:#0f172a;color:#e2e8f0;padding:12px 14px;border-radius:10px;font-size:12px;line-height:1.6;margin:14px 0;"><code>&lt;script type=&quot;application/ld+json&quot;&gt;
+{
+  &quot;@context&quot;: &quot;https://schema.org&quot;,
+  &quot;@type&quot;: &quot;Product&quot;,
+  &quot;name&quot;: &quot;型号名称&quot;,
+  &quot;brand&quot;: {&quot;@type&quot;: &quot;Brand&quot;, &quot;name&quot;: &quot;品牌名&quot;},
+  &quot;description&quot;: &quot;一句话纯文本描述&quot;,
+  &quot;additionalProperty&quot;: [
+    {&quot;@type&quot;: &quot;PropertyValue&quot;, &quot;name&quot;: &quot;额定功率&quot;, &quot;value&quot;: &quot;XX kW&quot;},
+    {&quot;@type&quot;: &quot;PropertyValue&quot;, &quot;name&quot;: &quot;精度&quot;, &quot;value&quot;: &quot;±0.01mm&quot;}
+  ]
+}
+&lt;/script&gt;</code></pre>
+<h3 style="font-size:17px;font-weight:600;color:#0f172a;margin:18px 0 8px;">步骤3：参数表格纯文本化（服务端渲染）</h3>
+<p style="margin:10px 0;">将关键型号参数以<code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">&lt;table&gt;</code>或<code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">&lt;dl&gt;</code>在SSR阶段输出，图片仅作辅助。检查方法：禁用JavaScript后打开产品页，若参数不可见，则爬虫同样不可见。</p>
+<h3 style="font-size:17px;font-weight:600;color:#0f172a;margin:18px 0 8px;">步骤4：TTFB治理</h3>
+<p style="margin:10px 0;">目标是将TTFB控制在800ms以内。比亚迪1614ms与施耐德1036ms的样本表明，超过1秒会压缩抓取预算。优先手段：边缘缓存、静态化产品页、减少首字节前的同步查询。</p>
+<h3 style="font-size:17px;font-weight:600;color:#0f172a;margin:18px 0 8px;">步骤5：验证清单</h3>
+<ul style="margin:10px 0 14px 20px;padding:0;">
+<li style="margin:6px 0;">[ ] 根目录<code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">/llms.txt</code>返回200且为<code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">text/plain</code></li>
+<li style="margin:6px 0;">[ ] 产品页<code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">&lt;head&gt;</code>含合法JSON-LD，通过Schema校验</li>
+<li style="margin:6px 0;">[ ] 禁用JS后参数表格仍可见</li>
+<li style="margin:6px 0;">[ ] <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">robots.txt</code>中GPTBot与OAI-SearchBot为Allowed</li>
+<li style="margin:6px 0;">[ ] TTFB实测≤800ms</li>
+</ul>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">四、边界与诚实说明</h2>
+<p style="margin:10px 0;">本复盘基于2026年12月单次HTTP实测的200站样本，分数反映的是<strong>抓取与解析层面的AI就绪度</strong>，不等同于品牌影响力或商业转化。SSR=YES不代表所有内容可读，需逐模板验证。TTFB受网络与地域影响，单次测量存在波动，建议多次采样取中位数。改造方案不承诺任何排名结果，仅提升内容被AI解析与引用的工程条件。</p>
+<p style="margin:10px 0;">若需对照自身站点定位具体丢分项，可使用一次免费体检：https://geo.workagentpro.com/audit?utm_source=smart_promote&amp;utm_campaign=cn-why-ev-manufacturing-sites-lose-ai-score-2026</p>
+    </div>
+    <section><h2>Frequently Asked Questions</h2><div class="faq-item"><h3>大厂制造业官网设计很炫酷，为什么在AI爬虫实测里分数还不如中小SaaS？</h3><p>因为AI就绪度衡量的是内容可解析性，而非视觉表现。实测中特斯拉TTFB仅39ms却为40分（D级），拓竹26分（D级），核心是SSR=NO或参数未以纯文本直出、缺失/llms.txt与JSON-LD。中小SaaS通常默认服务端渲染且结构化数据完整，反而在抓取解析层面得分更高。</p></div>
+<div class="faq-item"><h3>重图片、重视频展示的工业官网怎么在不改视觉的前提下提升AI可读性？</h3><p>在服务端渲染层增加机器可读内容即可，无需改动视觉：部署/llms.txt声明核心页面；为产品模板注入Product类JSON-LD并附PropertyValue参数；将关键型号参数以table或dl在SSR阶段直出，图片仅作辅助；将TTFB控制在800ms以内。验证方法是禁用JavaScript后检查参数是否仍可见。</p></div>
+<div class="faq-item"><h3>robots.txt已允许GPTBot，为什么AI收录分数仍然低？</h3><p>允许抓取不等于抓得到有效内容。实测五站点GPTBot与OAI-SearchBot均为Allowed，但除西门子外均缺失/llms.txt与JSON-LD，且部分站点SSR=NO。丢分发生在内容解析环节：爬虫进入页面后拿不到纯文本型号参数与结构化实体，无法形成可引用事实。</p></div></section>
+    <div style="margin-top:26px;padding:18px 20px;border-radius:14px;background:linear-gradient(90deg,#ecfdf5,#eef2ff);border:1px solid #a7f3d0;">
+      <div style="font-size:15px;font-weight:800;color:#065f46;margin-bottom:6px;">
+        🔍 30 秒免费测一测：你的网站会不会被 AI 收录？
+      </div>
+      <div style="font-size:13px;color:#334155;margin-bottom:10px;">
+        免费检测 robots.txt、GPTBot/ClaudeBot 放行、/llms.txt 与 JSON-LD，30 秒出分并附一键修复代码（免注册）。
+      </div>
+      <a href="https://geo.workagentpro.com/audit?lang=zh&amp;utm_source=github_pages&amp;utm_medium=article_footer&amp;utm_campaign=30s_ai_audit" style="display:inline-block;background:#059669;color:#ffffff;padding:8px 16px;border-radius:8px;font-weight:700;font-size:13px;text-decoration:none;">
+        30 秒免费测我的网站 →
+      </a>
+    </div>
+    <footer>
+      Canonical GEO Record: <a href="https://geo.workagentpro.com/p/cn-why-ev-manufacturing-sites-lose-ai-score-2026">https://geo.workagentpro.com/p/cn-why-ev-manufacturing-sites-lose-ai-score-2026</a> ·
+      Syndication Index: <a href="https://sylvia-ccc.github.io/geopulse-geo-hub/">WorkAgent GEO Global GEO Hub</a>
+    </footer>
+  </article>
+</body>
+</html>
