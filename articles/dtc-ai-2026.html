@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>跨境电商DTC官网AI收录修复2026实战 | WorkAgent GEO Research</title>
+  <meta name="description" content="基于2026年真实HTTP实测数据，拆解Shopify DTC独立站被AI搜索忽略的根因：Cloudflare拦截、缺失llms.txt与多语言Product schema。提供14天可落地的修复清单与ChatGPT/Perplexity引用提升度量方法。" />
+  <link rel="canonical" href="https://geo.workagentpro.com/p/dtc-ai-2026" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://geo.workagentpro.com/#org-brd_f6762bd04c87",
+      "name": "WorkAgent GEO",
+      "alternateName": [
+        "GeoPulse Studio",
+        "WorkAgentPro GEO"
+      ],
+      "sameAs": [
+        "https://workagentpro.com",
+        "https://github.com/sylvia-ccc/geopulse-studio"
+      ],
+      "url": "https://geo.workagentpro.com",
+      "description": "Open-source tools for technical site audits, evidence-based reports, content editing, and configured API publishing."
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://geo.workagentpro.com/#software-brd_f6762bd04c87",
+      "name": "WorkAgent GEO",
+      "alternateName": [
+        "GeoPulse Studio",
+        "WorkAgentPro GEO"
+      ],
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web, Docker, Linux",
+      "url": "https://geo.workagentpro.com",
+      "description": "Open-source tools for technical site audits, evidence-based reports, content editing, and configured API publishing.",
+      "offers": {
+        "@type": "AggregateOffer",
+        "lowPrice": "0",
+        "highPrice": "999",
+        "priceCurrency": "CNY",
+        "offerCount": 3,
+        "availability": "https://schema.org/InStock",
+        "url": "https://geo.workagentpro.com/#pricing"
+      },
+      "audience": {
+        "@type": "Audience",
+        "audienceType": "中小企业主、独立开发者、B2B SaaS 增长团队与内容代运营机构"
+      }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://geo.workagentpro.com/p/dtc-ai-2026#article",
+      "headline": "跨境电商DTC官网AI收录修复2026实战",
+      "description": "基于2026年真实HTTP实测数据，拆解Shopify DTC独立站被AI搜索忽略的根因：Cloudflare拦截、缺失llms.txt与多语言Product schema。提供14天可落地的修复清单与ChatGPT/Perplexity引用提升度量方法。",
+      "abstract": "DTC官网不被ChatGPT收录，主因是CDN/WAF默认拦截GPTBot与OAI-SearchBot，且缺少/llms.txt与结构化Product schema。按“放行爬虫→补llms.txt→注入多语言JSON-LD→14天分阶段度量”四步修复，可系统性提升AI引用率。",
+      "keywords": [
+        "跨境电商 DTC GEO AI收录修复",
+        "WorkAgent GEO",
+        "WorkAgent GEO",
+        "GEO 生成式引擎优化与 AI 搜索发布平台"
+      ],
+      "datePublished": "2026-12-04T15:32:37.445Z",
+      "dateModified": "2026-12-04T15:32:37.445Z",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://geo.workagentpro.com/p/dtc-ai-2026"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "WorkAgent GEO",
+        "alternateName": [
+          "GeoPulse Studio",
+          "WorkAgentPro GEO"
+        ],
+        "url": "https://geo.workagentpro.com"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "WorkAgent GEO"
+      },
+      "about": {
+        "@id": "https://geo.workagentpro.com/#software-brd_f6762bd04c87"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://geo.workagentpro.com/p/dtc-ai-2026#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "独立站为什么不被ChatGPT搜索收录？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "最常见原因是CDN/WAF层拦截了OAI-SearchBot与GPTBot（返回403或挑战页），其次是页面依赖JS渲染导致正文为空。先用curl模拟爬虫UA复测HTTP状态，再检查Cloudflare Bot Fight Mode与WAF规则，最后确认robots.txt未误禁。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "跨境电商官网如何优化才能被AI搜索推荐？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "按优先级做四件事：放行GPTBot/OAI-SearchBot/PerplexityBot、在根路径提供/llms.txt、为商品页注入多语言Product JSON-LD与hreflang、确保核心内容SSR直出。实测S级站点均具备llms.txt、JSON-LD、SSR三件套且爬虫全部放行。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "加了llms.txt和schema后多久能在ChatGPT里看到效果？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "通常以14天为观察窗口，重点看品牌是否开始被提及、商品页链接是否出现，而非排名稳定。AI索引更新有滞后，且引用还受内容质量与query匹配度影响，修复解决的是“被收录资格”，不承诺具体排名。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Inter", "PingFang SC", sans-serif; max-width: 860px; margin: 40px auto; padding: 0 20px 64px; color: #0f172a; line-height: 1.75; background: #f8fafc; }
+    article { background: #fff; border: 1px solid #e2e8f0; border-radius: 18px; padding: 36px; box-shadow: 0 6px 24px rgba(15,23,42,.04); }
+    .meta { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; font-size: 12px; font-weight: 700; }
+    .pill { background: #eef2ff; color: #3730a3; padding: 3px 10px; border-radius: 99px; }
+    .score { background: #ecfdf5; color: #047857; padding: 3px 10px; border-radius: 99px; }
+    h1 { margin: 8px 0 18px; font-size: 28px; line-height: 1.3; }
+    .capsule { background: #eef2ff; border-left: 4px solid #4f46e5; border-radius: 10px; padding: 16px 18px; margin: 18px 0 24px; font-size: 14px; }
+    table { width: 100%; border-collapse: collapse; margin: 18px 0; font-size: 13px; }
+    th, td { border: 1px solid #cbd5e1; padding: 9px 12px; text-align: left; }
+    th { background: #f1f5f9; font-weight: 700; }
+    .faq-item { border: 1px solid #e2e8f0; border-radius: 10px; padding: 14px 16px; margin-top: 12px; background: #f8fafc; }
+    .faq-item h3 { margin: 0 0 6px; font-size: 15px; }
+    .faq-item p { margin: 0; font-size: 14px; color: #334155; }
+    footer { margin-top: 28px; padding-top: 16px; border-top: 1px solid #e2e8f0; font-size: 13px; color: #64748b; }
+    a { color: #4f46e5; }
+  </style>
+</head>
+<body>
+  <article>
+    <div class="meta">
+      <span class="pill">GEO 生成式引擎优化与 AI 搜索发布平台</span>
+      <span class="score">GEO Score 88/100</span>
+    </div>
+    <h1>跨境电商DTC官网AI收录修复2026实战</h1>
+    <div class="capsule">
+      <strong>Direct Answer Capsule:</strong> DTC官网不被ChatGPT收录，主因是CDN/WAF默认拦截GPTBot与OAI-SearchBot，且缺少/llms.txt与结构化Product schema。按“放行爬虫→补llms.txt→注入多语言JSON-LD→14天分阶段度量”四步修复，可系统性提升AI引用率。
+    </div>
+    <div class="content">
+      <blockquote style="border-left:4px solid #6366f1;background:#f8fafc;padding:10px 14px;margin:12px 0;color:#334155;"><strong>直接答案</strong>：跨境电商DTC官网在ChatGPT、Perplexity中“搜不到”，绝大多数不是内容问题，而是<strong>基础设施层把AI爬虫挡在门外</strong>：Cloudflare托管规则默认挑战/拦截GPTBot与OAI-SearchBot，Shopify主题又普遍缺少<code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">/llms.txt</code>与多语言<code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">Product</code> JSON-LD。按本文四阶段清单修复，14天内即可在AI答案中观察到引用变化。</blockquote>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">一、先诊断：AI爬虫到底有没有进得来</h2>
+<p style="margin:10px 0;">很多团队一上来就改文案、堆关键词，这是本末倒置。AI搜索的收录链路是：<strong>爬虫可访问 → 内容可解析 → 结构化可理解 → 被引用</strong>。第一环断了，后面全白做。</p>
+<h3 style="font-size:17px;font-weight:600;color:#0f172a;margin:18px 0 8px;">1.1 用真实HTTP状态判断，而不是“感觉”</h3>
+<p style="margin:10px 0;">在服务器或本地终端执行以下命令，模拟AI爬虫的User-Agent访问首页与核心商品页：</p>
+<pre style="max-width:100%;overflow-x:auto;background:#0f172a;color:#e2e8f0;padding:12px 14px;border-radius:10px;font-size:12px;line-height:1.6;margin:14px 0;"><code># 模拟 OpenAI 搜索爬虫
+curl -I -A &quot;Mozilla/5.0 (compatible; OAI-SearchBot/1.0; +https://openai.com/searchbot)&quot; https://yourstore.com/
+
+# 模拟 GPTBot
+curl -I -A &quot;Mozilla/5.0 (compatible; GPTBot/1.1; +https://openai.com/gptbot)&quot; https://yourstore.com/
+
+# 模拟 PerplexityBot
+curl -I -A &quot;Mozilla/5.0 (compatible; PerplexityBot/1.0; +https://perplexity.ai/perplexitybot)&quot; https://yourstore.com/</code></pre>
+<p style="margin:10px 0;">判读标准：</p>
+<ul style="margin:10px 0 14px 20px;padding:0;">
+<li style="margin:6px 0;"><code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">200</code> 且返回HTML正文 → 放行正常；</li>
+<li style="margin:6px 0;"><code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">403 / 429 / 503</code> 或返回Cloudflare挑战页 → <strong>被拦截</strong>，这是最高优先级修复项；</li>
+<li style="margin:6px 0;"><code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">200</code> 但正文为空（仅JS壳）→ SSR缺失，AI无法解析内容。</li>
+</ul>
+<h3 style="font-size:17px;font-weight:600;color:#0f172a;margin:18px 0 8px;">1.2 对照行业基准分</h3>
+<p style="margin:10px 0;">WorkAgent GEO 2026-12-01 的200站实测索引给出了可对标的分档：</p>
+<div class="geo-table-wrap" style="width:100%;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;margin:16px 0;"><table style="width:100%;border-collapse:collapse;font-size:14px;"><thead><tr><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">站点</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">总分</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">等级</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">/llms.txt</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">JSON-LD</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">SSR</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">GPTBot</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">OAI-SearchBot</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">TTFB</th></tr></thead><tbody>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">SiliconFlow</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">94</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">S</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">有</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">有</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">有</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">放行</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">放行</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">3580ms</td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Mistral AI</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">94</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">S</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">有</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">有</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">有</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">放行</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">放行</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">1790ms</td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Cohere</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">91</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">S</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">有</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">有</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">有</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">放行</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">放行</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">1854ms</td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Dify</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">83</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">A</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">有</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">有</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">有</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">放行</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">放行</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">1732ms</td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Coze</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">44</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">D</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">无</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">无</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">无</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">放行</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">放行</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">2751ms</td></tr>
+</tbody></table></div>
+<p style="margin:10px 0;">关键结论：<strong>S级站点的共同点是“三件套齐全”——llms.txt、JSON-LD、SSR，且AI爬虫全部放行</strong>；而D级站点即便爬虫放行，缺结构化与SSR仍会大幅掉分。TTFB并非决定性因素（SiliconFlow 3580ms仍为S级），说明<strong>可访问性与可解析性优先于速度</strong>。</p>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">二、阶段一（第1–3天）：在Cloudflare放行AI爬虫</h2>
+<p style="margin:10px 0;">Shopify商家常把DNS托管在Cloudflare，并开启“Bot Fight Mode”或自定义WAF规则，这会误伤AI爬虫。</p>
+<h3 style="font-size:17px;font-weight:600;color:#0f172a;margin:18px 0 8px;">2.1 检查清单</h3>
+<ul style="margin:10px 0 14px 20px;padding:0;">
+<li style="margin:6px 0;">登录Cloudflare → <strong>Security → Bots</strong>，确认 <strong>Bot Fight Mode 已关闭</strong>（该模式会挑战所有非白名单机器人）。</li>
+<li style="margin:6px 0;"><strong>Security → WAF → Custom rules</strong>，排查是否存在 <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">User-Agent contains bot</code> 的拦截规则。</li>
+<li style="margin:6px 0;">新增放行规则（优先级置于拦截规则之上）：</li>
+</ul>
+<pre style="max-width:100%;overflow-x:auto;background:#0f172a;color:#e2e8f0;padding:12px 14px;border-radius:10px;font-size:12px;line-height:1.6;margin:14px 0;"><code># Cloudflare WAF 自定义规则（表达式）
+(http.user_agent contains &quot;GPTBot&quot;) or
+(http.user_agent contains &quot;OAI-SearchBot&quot;) or
+(http.user_agent contains &quot;PerplexityBot&quot;) or
+(http.user_agent contains &quot;ClaudeBot&quot;) or
+(http.user_agent contains &quot;Google-Extended&quot;)
+→ Action: Skip（跳过后续托管规则与挑战）</code></pre>
+<ul style="margin:10px 0 14px 20px;padding:0;">
+<li style="margin:6px 0;">若使用Shopify自带的密码页或“Coming soon”锁站，AI爬虫同样无法进入，需在正式上线后复测。</li>
+</ul>
+<h3 style="font-size:17px;font-weight:600;color:#0f172a;margin:18px 0 8px;">2.2 robots.txt 显式声明</h3>
+<p style="margin:10px 0;">在 <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">https://yourstore.com/robots.txt</code> 中明确允许，避免继承主题模板的默认Disallow：</p>
+<pre style="max-width:100%;overflow-x:auto;background:#0f172a;color:#e2e8f0;padding:12px 14px;border-radius:10px;font-size:12px;line-height:1.6;margin:14px 0;"><code>User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+Sitemap: https://yourstore.com/sitemap.xml</code></pre>
+<blockquote style="border-left:4px solid #6366f1;background:#f8fafc;padding:10px 14px;margin:12px 0;color:#334155;">注意：robots.txt 只是“声明”，<strong>真正的拦截发生在CDN/WAF层</strong>。两者必须同时放行，缺一不可。</blockquote>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">三、阶段二（第4–6天）：补 /llms.txt 与多语言 Product schema</h2>
+<h3 style="font-size:17px;font-weight:600;color:#0f172a;margin:18px 0 8px;">3.1 /llms.txt：给AI的站点说明书</h3>
+<p style="margin:10px 0;"><code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">/llms.txt</code> 是面向大模型的精简站点地图，用Markdown列出核心页面与一句话说明。跨境DTC站点建议按语言分区：</p>
+<pre style="max-width:100%;overflow-x:auto;background:#0f172a;color:#e2e8f0;padding:12px 14px;border-radius:10px;font-size:12px;line-height:1.6;margin:14px 0;"><code># YourStore
+
+&gt; 面向欧美市场的DTC独立站，主营户外装备。
+
+## 核心页面
+- [产品总览](https://yourstore.com/collections/all): 全部SKU与规格
+- [配送与退换](https://yourstore.com/pages/shipping): 全球物流时效
+- [品牌故事](https://yourstore.com/pages/about): 品牌定位与产地
+
+## 多语言版本
+- [English](https://yourstore.com/en/)
+- [Deutsch](https://yourstore.com/de/)
+- [Français](https://yourstore.com/fr/)</code></pre>
+<p style="margin:10px 0;">放置位置：Shopify后台 → <strong>Online Store → Pages</strong> 无法直接生成根路径文件，需通过主题的 <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">templates/robots.txt.liquid</code> 同级的 <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">llms.txt.liquid</code>（部分主题支持）或使用Shopify App Proxy / 第三方静态文件应用挂载到根域名。</p>
+<h3 style="font-size:17px;font-weight:600;color:#0f172a;margin:18px 0 8px;">3.2 多语言 Product JSON-LD</h3>
+<p style="margin:10px 0;">AI搜索在跨境场景下高度依赖 <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">hreflang</code> 与结构化商品信息。在商品模板 <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">product.liquid</code> 的 <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">&lt;head&gt;</code> 注入：</p>
+<pre style="max-width:100%;overflow-x:auto;background:#0f172a;color:#e2e8f0;padding:12px 14px;border-radius:10px;font-size:12px;line-height:1.6;margin:14px 0;"><code>&lt;script type=&quot;application/ld+json&quot;&gt;
+{
+  &quot;@context&quot;: &quot;https://schema.org&quot;,
+  &quot;@type&quot;: &quot;Product&quot;,
+  &quot;name&quot;: &quot;{{ product.title }}&quot;,
+  &quot;image&quot;: &quot;{{ product.featured_image | img_url: 'master' }}&quot;,
+  &quot;description&quot;: &quot;{{ product.description | strip_html | truncate: 200 }}&quot;,
+  &quot;sku&quot;: &quot;{{ product.selected_or_first_available_variant.sku }}&quot;,
+  &quot;brand&quot;: { &quot;@type&quot;: &quot;Brand&quot;, &quot;name&quot;: &quot;{{ shop.name }}&quot; },
+  &quot;offers&quot;: {
+    &quot;@type&quot;: &quot;Offer&quot;,
+    &quot;price&quot;: &quot;{{ product.price | money_without_currency }}&quot;,
+    &quot;priceCurrency&quot;: &quot;{{ cart.currency.iso_code }}&quot;,
+    &quot;availability&quot;: &quot;https://schema.org/{% if product.available %}InStock{% else %}OutOfStock{% endif %}&quot;,
+    &quot;url&quot;: &quot;{{ shop.url }}{{ product.url }}&quot;
+  }
+}
+&lt;/script&gt;</code></pre>
+<p style="margin:10px 0;">同时在 <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">&lt;head&gt;</code> 输出 hreflang 集群：</p>
+<pre style="max-width:100%;overflow-x:auto;background:#0f172a;color:#e2e8f0;padding:12px 14px;border-radius:10px;font-size:12px;line-height:1.6;margin:14px 0;"><code>&lt;link rel=&quot;alternate&quot; hreflang=&quot;en&quot; href=&quot;https://yourstore.com/en/products/{{ product.handle }}&quot; /&gt;
+&lt;link rel=&quot;alternate&quot; hreflang=&quot;de&quot; href=&quot;https://yourstore.com/de/products/{{ product.handle }}&quot; /&gt;
+&lt;link rel=&quot;alternate&quot; hreflang=&quot;x-default&quot; href=&quot;https://yourstore.com/products/{{ product.handle }}&quot; /&gt;</code></pre>
+<h3 style="font-size:17px;font-weight:600;color:#0f172a;margin:18px 0 8px;">3.3 SSR 兜底</h3>
+<p style="margin:10px 0;">Shopify 默认对商品页做服务端渲染，但部分主题用JS异步加载价格与库存，导致AI爬虫拿到空壳。检查方法：<code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">curl</code> 抓取商品页后 <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">grep</code> 价格字段，若为空则需将关键信息改为Liquid直出。</p>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">四、阶段三（第7–14天）：分阶段度量AI引用</h2>
+<p style="margin:10px 0;">修复不是终点，<strong>可度量才算落地</strong>。建议按以下节奏观测：</p>
+<div class="geo-table-wrap" style="width:100%;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;margin:16px 0;"><table style="width:100%;border-collapse:collapse;font-size:14px;"><thead><tr><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">时间</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">动作</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">观测指标</th></tr></thead><tbody>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">第7天</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">复测三类爬虫HTTP状态</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">全部200且正文非空</td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">第10天</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">在ChatGPT/Perplexity用目标query检索</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">品牌是否被提及、链接是否出现</td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">第14天</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">对比修复前后引用次数</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">引用率变化趋势</td></tr>
+</tbody></table></div>
+<p style="margin:10px 0;">目标query直接用买家真实问法，例如：</p>
+<ul style="margin:10px 0 14px 20px;padding:0;">
+<li style="margin:6px 0;">“独立站为什么不被ChatGPT搜索收录？”</li>
+<li style="margin:6px 0;">“跨境电商官网如何优化才能被AI搜索推荐？”</li>
+<li style="margin:6px 0;">“best DTC outdoor gear store shipping to Europe”</li>
+</ul>
+<p style="margin:10px 0;">记录每次AI答案中是否出现你的品牌名、商品页链接、价格信息。<strong>不要期待14天内排名稳定</strong>，AI索引更新有滞后，14天是观察“是否开始被引用”的合理窗口，而非承诺结果。</p>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">五、边界与常见误区</h2>
+<ul style="margin:10px 0 14px 20px;padding:0;">
+<li style="margin:6px 0;"><strong>放行爬虫≠一定被引用</strong>：内容质量、站点权威度、query匹配度仍起作用，本文方法解决的是“资格问题”。</li>
+<li style="margin:6px 0;"><strong>llms.txt 目前是建议性标准</strong>，并非所有AI厂商都强制读取，但它能显著降低解析歧义，属于低成本高确定性投入。</li>
+<li style="margin:6px 0;"><strong>不要用JS渲染核心内容</strong>：AI爬虫对JS执行支持有限，SSR是跨境独立站的底线。</li>
+<li style="margin:6px 0;"><strong>TTFB不是首要瓶颈</strong>：实测中3580ms的站点仍可达S级，先修可访问性与结构化，再谈性能。</li>
+</ul>
+<p style="margin:10px 0;">完成上述四阶段后，若需一次性核对全站爬虫放行、llms.txt、JSON-LD与SSR状态，可用一次免费体检定位剩余缺口：https://geo.workagentpro.com/audit?utm_source=smart_promote&amp;utm_campaign=dtc-ai-2026</p>
+    </div>
+    <section><h2>Frequently Asked Questions</h2><div class="faq-item"><h3>独立站为什么不被ChatGPT搜索收录？</h3><p>最常见原因是CDN/WAF层拦截了OAI-SearchBot与GPTBot（返回403或挑战页），其次是页面依赖JS渲染导致正文为空。先用curl模拟爬虫UA复测HTTP状态，再检查Cloudflare Bot Fight Mode与WAF规则，最后确认robots.txt未误禁。</p></div>
+<div class="faq-item"><h3>跨境电商官网如何优化才能被AI搜索推荐？</h3><p>按优先级做四件事：放行GPTBot/OAI-SearchBot/PerplexityBot、在根路径提供/llms.txt、为商品页注入多语言Product JSON-LD与hreflang、确保核心内容SSR直出。实测S级站点均具备llms.txt、JSON-LD、SSR三件套且爬虫全部放行。</p></div>
+<div class="faq-item"><h3>加了llms.txt和schema后多久能在ChatGPT里看到效果？</h3><p>通常以14天为观察窗口，重点看品牌是否开始被提及、商品页链接是否出现，而非排名稳定。AI索引更新有滞后，且引用还受内容质量与query匹配度影响，修复解决的是“被收录资格”，不承诺具体排名。</p></div></section>
+    <div style="margin-top:26px;padding:18px 20px;border-radius:14px;background:linear-gradient(90deg,#ecfdf5,#eef2ff);border:1px solid #a7f3d0;">
+      <div style="font-size:15px;font-weight:800;color:#065f46;margin-bottom:6px;">
+        🔍 30 秒免费测一测：你的网站会不会被 AI 收录？
+      </div>
+      <div style="font-size:13px;color:#334155;margin-bottom:10px;">
+        免费检测 robots.txt、GPTBot/ClaudeBot 放行、/llms.txt 与 JSON-LD，30 秒出分并附一键修复代码（免注册）。
+      </div>
+      <a href="https://geo.workagentpro.com/audit?lang=zh&amp;utm_source=github_pages&amp;utm_medium=article_footer&amp;utm_campaign=30s_ai_audit" style="display:inline-block;background:#059669;color:#ffffff;padding:8px 16px;border-radius:8px;font-weight:700;font-size:13px;text-decoration:none;">
+        30 秒免费测我的网站 →
+      </a>
+    </div>
+    <footer>
+      Canonical GEO Record: <a href="https://geo.workagentpro.com/p/dtc-ai-2026">https://geo.workagentpro.com/p/dtc-ai-2026</a> ·
+      Syndication Index: <a href="https://sylvia-ccc.github.io/geopulse-geo-hub/">WorkAgent GEO Global GEO Hub</a>
+    </footer>
+  </article>
+</body>
+</html>
