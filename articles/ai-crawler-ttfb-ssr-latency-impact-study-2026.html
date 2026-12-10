@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2026 GEO Benchmark: TTFB, SSR and AI Crawler Timeouts | WorkAgent GEO Research</title>
+  <meta name="description" content="Five records from a 200-site HTTP benchmark show why TTFB, server-rendered content and AI crawler timeouts need separate tests." />
+  <link rel="canonical" href="https://geo.workagentpro.com/p/ai-crawler-ttfb-ssr-latency-impact-study-2026" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://geo.workagentpro.com/#org-brd_f6762bd04c87",
+      "name": "WorkAgent GEO",
+      "alternateName": [
+        "GeoPulse Studio",
+        "WorkAgentPro GEO"
+      ],
+      "sameAs": [
+        "https://workagentpro.com",
+        "https://github.com/sylvia-ccc/geopulse-studio"
+      ],
+      "url": "https://geo.workagentpro.com",
+      "description": "Open-source tools for technical site audits, evidence-based reports, content editing, and configured API publishing."
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://geo.workagentpro.com/#software-brd_f6762bd04c87",
+      "name": "WorkAgent GEO",
+      "alternateName": [
+        "GeoPulse Studio",
+        "WorkAgentPro GEO"
+      ],
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web, Docker, Linux",
+      "url": "https://geo.workagentpro.com",
+      "description": "Open-source tools for technical site audits, evidence-based reports, content editing, and configured API publishing.",
+      "offers": {
+        "@type": "AggregateOffer",
+        "lowPrice": "0",
+        "highPrice": "2999",
+        "priceCurrency": "CNY",
+        "offerCount": 4,
+        "availability": "https://schema.org/InStock",
+        "url": "https://geo.workagentpro.com/pricing"
+      },
+      "audience": {
+        "@type": "Audience",
+        "audienceType": "中小企业主、独立开发者、B2B SaaS 增长团队与内容代运营机构"
+      }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://geo.workagentpro.com/p/ai-crawler-ttfb-ssr-latency-impact-study-2026#article",
+      "headline": "2026 GEO Benchmark: TTFB, SSR and AI Crawler Timeouts",
+      "description": "Five records from a 200-site HTTP benchmark show why TTFB, server-rendered content and AI crawler timeouts need separate tests.",
+      "abstract": "Slow responses can exhaust a crawler's deadline; empty HTML can arrive on time and still yield no answer. The benchmark measured TTFB and SSR, not bot timeouts.",
+      "keywords": [
+        "TTFB SSR raw HTML AI crawler timeout GEO benchmark 2026",
+        "WorkAgent GEO",
+        "WorkAgent GEO",
+        "GEO 生成式引擎优化与 AI 搜索发布平台"
+      ],
+      "datePublished": "2026-12-07T09:06:16.005Z",
+      "dateModified": "2026-12-07T09:06:16.006Z",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://geo.workagentpro.com/p/ai-crawler-ttfb-ssr-latency-impact-study-2026"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "WorkAgent GEO",
+        "alternateName": [
+          "GeoPulse Studio",
+          "WorkAgentPro GEO"
+        ],
+        "url": "https://geo.workagentpro.com"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "WorkAgent GEO"
+      },
+      "about": {
+        "@id": "https://geo.workagentpro.com/#software-brd_f6762bd04c87"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://geo.workagentpro.com/p/ai-crawler-ttfb-ssr-latency-impact-study-2026#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does Neon's 2675 ms TTFB show that OAI-SearchBot timed out?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The Neon record reports 2675 ms TTFB, SSR present and OAI-SearchBot allowed. It supplies neither an OAI-SearchBot deadline nor the outcome of a bot request."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is there a raw HTML size target for moving a sub-50 page above 90?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No such target can be derived here. The supplied records contain no raw HTML sizes or sub-50 scores. Test whether the body contains readable answer text before treating document size as the bottleneck."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should we prioritize edge caching or SSR on a slow SaaS landing page?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Inspect the initial response first. If the answer is absent, render it into the HTML; caching the shell will not add it. If the answer is already present but the first byte arrives late, trace origin work and cache behavior before changing the rendering architecture."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Inter", "PingFang SC", sans-serif; max-width: 860px; margin: 40px auto; padding: 0 20px 64px; color: #0f172a; line-height: 1.75; background: #f8fafc; }
+    article { background: #fff; border: 1px solid #e2e8f0; border-radius: 18px; padding: 36px; box-shadow: 0 6px 24px rgba(15,23,42,.04); }
+    .meta { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; font-size: 12px; font-weight: 700; }
+    .pill { background: #eef2ff; color: #3730a3; padding: 3px 10px; border-radius: 99px; }
+    .score { background: #ecfdf5; color: #047857; padding: 3px 10px; border-radius: 99px; }
+    h1 { margin: 8px 0 18px; font-size: 28px; line-height: 1.3; }
+    .capsule { background: #eef2ff; border-left: 4px solid #4f46e5; border-radius: 10px; padding: 16px 18px; margin: 18px 0 24px; font-size: 14px; }
+    table { width: 100%; border-collapse: collapse; margin: 18px 0; font-size: 13px; }
+    th, td { border: 1px solid #cbd5e1; padding: 9px 12px; text-align: left; }
+    th { background: #f1f5f9; font-weight: 700; }
+    .faq-item { border: 1px solid #e2e8f0; border-radius: 10px; padding: 14px 16px; margin-top: 12px; background: #f8fafc; }
+    .faq-item h3 { margin: 0 0 6px; font-size: 15px; }
+    .faq-item p { margin: 0; font-size: 14px; color: #334155; }
+    footer { margin-top: 28px; padding-top: 16px; border-top: 1px solid #e2e8f0; font-size: 13px; color: #64748b; }
+    a { color: #4f46e5; }
+  </style>
+</head>
+<body>
+  <article>
+    <div class="meta">
+      <span class="pill">GEO 生成式引擎优化与 AI 搜索发布平台</span>
+      <span class="score">GEO Score 85/100</span>
+    </div>
+    <h1>2026 GEO Benchmark: TTFB, SSR and AI Crawler Timeouts</h1>
+    <div class="capsule">
+      <strong>Direct Answer Capsule:</strong> Slow responses can exhaust a crawler's deadline; empty HTML can arrive on time and still yield no answer. The benchmark measured TTFB and SSR, not bot timeouts.
+    </div>
+    <div class="content">
+      <blockquote style="border-left:4px solid #6366f1;background:#f8fafc;padding:10px 14px;margin:12px 0;color:#334155;">A crawler can run out of time waiting for HTML, or receive HTML promptly and find no usable text. The 2026 benchmark reports time to first byte and SSR flags; neither is a record of a crawler abandoning a page.</blockquote>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">What the five HTTP records actually show</h2>
+<p style="margin:10px 0;">The December 1, 2026 WorkAgent GEO 200-Site Index provides five domain records for this comparison. All five report server-side rendering (SSR), a <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">/llms.txt</code> file, and access allowed for both GPTBot and OAI-SearchBot. Those shared flags matter: none of these records represents a blocked bot or a confirmed JavaScript-only landing page. The measurements that differ are time to first byte (TTFB), JSON-LD presence and the audit score.</p>
+<div class="geo-table-wrap" style="width:100%;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;margin:16px 0;"><table style="width:100%;border-collapse:collapse;font-size:14px;"><thead><tr><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">Domain</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">Score / grade</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">TTFB</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">SSR</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">JSON-LD</th></tr></thead><tbody>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">grafana.com</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">100/100 (S)</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">1693 ms</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Yes</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Yes</td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">databricks.com</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">72/100 (B)</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">1954 ms</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Yes</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">No</td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">neon.tech</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">100/100 (S)</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">2675 ms</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Yes</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Yes</td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">pingcap.com</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">100/100 (S)</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">1085 ms</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Yes</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Yes</td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">clickhouse.com</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">94/100 (S)</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">1708 ms</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Yes</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Yes</td></tr>
+</tbody></table></div>
+<p style="margin:10px 0;">PingCAP and Neon make the most useful pair. PingCAP had the shortest wait for a first byte in these records and Neon the longest, yet both scored 100/100. Databricks returned a first byte sooner than Neon but scored 72/100. A founder choosing between latency work and a content fix cannot use the score as a stopwatch. Conversely, Neon's score does not establish that a live retrieval bot would wait for its response under every deadline.</p>
+<p style="margin:10px 0;">The comparison also limits what one can infer about markup. Grafana Labs and ClickHouse have the same displayed content and access flags, but different scores. Databricks is the only listed record without JSON-LD and the only one below 90. That is a useful reason to inspect structured data, not evidence that adding it would close the score gap. The records do not isolate its contribution, and an audit score is not an AI search ranking.</p>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">Separate a missed deadline from a missing answer</h2>
+<p style="margin:10px 0;">Do retrieval bots time out on slow JavaScript-heavy landing pages? They can, but bundle weight and TTFB describe different parts of the request. TTFB measures the wait until the first response byte reaches the client. If a request deadline expires before that byte, the document is unavailable for that retrieval. If the byte arrives in time, the client must still receive the part of the body that contains the answer. Streaming the head of a document early can improve TTFB while leaving the main text waiting on a slow server-side dependency.</p>
+<p style="margin:10px 0;">A client-rendered shell presents a different failure. The server can promptly return a successful response containing a title, an empty application root and script references. A client that extracts text from that response without executing scripts will not see the product description later inserted into the browser DOM. No timeout is needed to explain the omission. For a client that does render JavaScript, script delivery, execution and subsequent API calls introduce additional dependencies before the text becomes available.</p>
+<p style="margin:10px 0;">The distinction changes the fix. Edge caching can shorten the wait for an eligible public response, but caching an empty shell only delivers the shell sooner. Rendering the description on the server removes the need to execute JavaScript to read it, but does not eliminate a slow origin fetch. The benchmark supplies neither per-bot deadlines nor request outcomes. There is no basis here for labeling any listed domain a timeout or for prescribing a universal TTFB cutoff.</p>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">Inspect the raw document, not just its size</h2>
+<p style="margin:10px 0;">What separates 90+ domains from sub-50 domains in the raw HTML? The supplied records cannot answer that comparison: there is no sub-50 observation, no raw HTML byte count and no body excerpt. Among the listed 90+ records, SSR and JSON-LD are both present. SSR is also present on the 72/100 record. A positive SSR flag is a reason to inspect what was rendered, not confirmation that the response contains the particular answer a buyer needs.</p>
+<p style="margin:10px 0;">For a SaaS landing page, choose a question the page is supposed to answer, such as which deployment options the product supports. Identify the sentence that answers it in the browser, then inspect the HTTP response for that sentence as readable text in the main content. A phrase found only inside a serialized application state object is not equivalent to a paragraph. Likewise, a structured product name can help identify the subject without answering the deployment question.</p>
+<p style="margin:10px 0;">Treat raw size as a diagnostic, not a target. A large HTML file might contain useful documentation, repeated navigation or embedded state; a small one might contain a complete answer or nothing but a mount point. Note where the answer occurs relative to bulky scripts or state blocks. Then compare the raw response with the rendered page. If the answer appears only after a browser API request, reducing the document's byte count is unlikely to resolve the extraction problem.</p>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">Run a reproducible landing-page check</h2>
+<p style="margin:10px 0;">Use a public, signed-out URL that already resolves to the final landing page. The following check saves the response body and headers from the same request. Replace the example URL and heading with the page and text under review. This is a diagnostic from your network location, not a simulation of a particular crawler's infrastructure or deadline.</p>
+<pre style="max-width:100%;overflow-x:auto;background:#0f172a;color:#e2e8f0;padding:12px 14px;border-radius:10px;font-size:12px;line-height:1.6;margin:14px 0;"><code>url='https://example.com/product'
+curl --silent --show-error --compressed \
+  --dump-header response.headers --output response.html \
+  --write-out 'status=%{http_code} first_byte_s=%{time_starttransfer} total_s=%{time_total}\n' \
+  &quot;$url&quot;
+wc -c &lt; response.html
+grep -inF 'Deployment options' response.html</code></pre>
+<p style="margin:10px 0;">Read the status and content type before interpreting the timing. The command does not follow redirects: if it returns one, inspect the destination and test that URL separately. With <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">--compressed</code>, the saved body is decoded, so the local byte count describes the document available for inspection, not necessarily the bytes transferred on the wire. The literal search is a locator, not a semantic test. Open the surrounding markup; inline tags may split a visible phrase, while a script may contain a misleading exact match.</p>
+<p style="margin:10px 0;">Use the result to assign a specific engineering task:</p>
+<ul style="margin:10px 0 14px 20px;padding:0;">
+<li style="margin:6px 0;"><strong>Main text absent:</strong> Render the heading and answer in the initial HTML, using a server-rendered route or a prebuilt public page. Keep interactive controls client-side if needed. Retest the saved response, not just a browser screenshot.</li>
+<li style="margin:6px 0;"><strong>Main text present, first byte slow:</strong> Trace the request through the edge and origin. Check whether rendering blocks on data that the public answer does not need. Consider shared caching only where the same response is safe for different visitors; keep personalized output out of a shared cache.</li>
+<li style="margin:6px 0;"><strong>First byte prompt, main text late:</strong> Inspect response order and the gap between first byte and completion. Move essential text ahead of optional state and deferred components. Total request time alone does not tell you when a particular paragraph arrived.</li>
+<li style="margin:6px 0;"><strong>Page works locally, retrieval still uncertain:</strong> Review access rules for the intended bot and inspect request logs for the exact route. An allowed policy does not prove a fetch occurred; a completed fetch does not prove the answer was extracted or cited.</li>
+</ul>
+<p style="margin:10px 0;">For a release check, repeat the request against the same route from the same location, recording cache state where the infrastructure exposes it. Preserve the body alongside the timing so a faster response cannot conceal a regression to an empty shell. The acceptance criterion is concrete: the intended client can fetch the public page, and the answer is readable in its HTML without a second application request. Whether a search system selects that answer is a separate question.</p>
+    </div>
+    <section><h2>Frequently Asked Questions</h2><div class="faq-item"><h3>Does Neon's 2675 ms TTFB show that OAI-SearchBot timed out?</h3><p>No. The Neon record reports 2675 ms TTFB, SSR present and OAI-SearchBot allowed. It supplies neither an OAI-SearchBot deadline nor the outcome of a bot request.</p></div>
+<div class="faq-item"><h3>Is there a raw HTML size target for moving a sub-50 page above 90?</h3><p>No such target can be derived here. The supplied records contain no raw HTML sizes or sub-50 scores. Test whether the body contains readable answer text before treating document size as the bottleneck.</p></div>
+<div class="faq-item"><h3>Should we prioritize edge caching or SSR on a slow SaaS landing page?</h3><p>Inspect the initial response first. If the answer is absent, render it into the HTML; caching the shell will not add it. If the answer is already present but the first byte arrives late, trace origin work and cache behavior before changing the rendering architecture.</p></div></section>
+    <div style="margin-top:26px;padding:18px 20px;border-radius:14px;background:linear-gradient(90deg,#ecfdf5,#eef2ff);border:1px solid #a7f3d0;">
+      <div style="font-size:15px;font-weight:800;color:#065f46;margin-bottom:6px;">
+        🔍 Check in 30 Seconds: Will ChatGPT, Perplexity & Claude Index Your Site?
+      </div>
+      <div style="font-size:13px;color:#334155;margin-bottom:10px;">
+        Instant free audit of robots.txt, GPTBot/ClaudeBot access, /llms.txt & JSON-LD with copy-paste fixes (zero signup).
+      </div>
+      <a href="https://geo.workagentpro.com/audit?lang=en&amp;utm_source=github_pages&amp;utm_medium=article_footer&amp;utm_campaign=30s_ai_audit" style="display:inline-block;background:#059669;color:#ffffff;padding:8px 16px;border-radius:8px;font-weight:700;font-size:13px;text-decoration:none;">
+        Run Free 30s AI Audit →
+      </a>
+    </div>
+    <footer>
+      Canonical GEO Record: <a href="https://geo.workagentpro.com/p/ai-crawler-ttfb-ssr-latency-impact-study-2026">https://geo.workagentpro.com/p/ai-crawler-ttfb-ssr-latency-impact-study-2026</a> ·
+      Syndication Index: <a href="https://sylvia-ccc.github.io/geopulse-geo-hub/">WorkAgent GEO Global GEO Hub</a>
+    </footer>
+  </article>
+</body>
+</html>
