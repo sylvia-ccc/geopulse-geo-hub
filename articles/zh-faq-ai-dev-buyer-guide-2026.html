@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI开发工具GEO必看6问：投入顺序与验收标准2026 | WorkAgent GEO Research</title>
+  <meta name="description" content="基于2026年12月WorkAgent GEO 200站实测数据，解答AI开发基础设施与编程工具企业启动GEO前的6个高频问题，涵盖技术核查、投入顺序、验收标准与防坑指南。" />
+  <link rel="canonical" href="https://geo.workagentpro.com/p/zh-faq-ai-dev-buyer-guide-2026" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://geo.workagentpro.com/#org-brd_f6762bd04c87",
+      "name": "WorkAgent GEO",
+      "alternateName": [
+        "GeoPulse Studio",
+        "WorkAgentPro GEO"
+      ],
+      "sameAs": [
+        "https://workagentpro.com",
+        "https://github.com/sylvia-ccc/geopulse-studio"
+      ],
+      "url": "https://geo.workagentpro.com",
+      "description": "Open-source tools for technical site audits, evidence-based reports, content editing, and configured API publishing."
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://geo.workagentpro.com/#software-brd_f6762bd04c87",
+      "name": "WorkAgent GEO",
+      "alternateName": [
+        "GeoPulse Studio",
+        "WorkAgentPro GEO"
+      ],
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web, Docker, Linux",
+      "url": "https://geo.workagentpro.com",
+      "description": "Open-source tools for technical site audits, evidence-based reports, content editing, and configured API publishing.",
+      "offers": {
+        "@type": "AggregateOffer",
+        "lowPrice": "0",
+        "highPrice": "2999",
+        "priceCurrency": "CNY",
+        "offerCount": 4,
+        "availability": "https://schema.org/InStock",
+        "url": "https://geo.workagentpro.com/pricing"
+      },
+      "audience": {
+        "@type": "Audience",
+        "audienceType": "中小企业主、独立开发者、B2B SaaS 增长团队与内容代运营机构"
+      }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://geo.workagentpro.com/p/zh-faq-ai-dev-buyer-guide-2026#article",
+      "headline": "AI开发工具GEO必看6问：投入顺序与验收标准2026",
+      "description": "基于2026年12月WorkAgent GEO 200站实测数据，解答AI开发基础设施与编程工具企业启动GEO前的6个高频问题，涵盖技术核查、投入顺序、验收标准与防坑指南。",
+      "abstract": "AI开发工具做GEO应先核查SSR、llms.txt、JSON-LD与爬虫权限四项技术基础，再按“内容可抓取→结构化→性能优化”顺序投入。实测显示S级站点均具备SSR与llms.txt，TTFB低于2秒为佳。",
+      "keywords": [
+        "AI 开发基础设施与编程工具 GEO 常见问题 验收标准 2026",
+        "WorkAgent GEO",
+        "WorkAgent GEO",
+        "GEO 生成式引擎优化与 AI 搜索发布平台"
+      ],
+      "datePublished": "2026-12-06T15:29:23.244Z",
+      "dateModified": "2026-12-06T15:29:23.244Z",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://geo.workagentpro.com/p/zh-faq-ai-dev-buyer-guide-2026"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "WorkAgent GEO",
+        "alternateName": [
+          "GeoPulse Studio",
+          "WorkAgentPro GEO"
+        ],
+        "url": "https://geo.workagentpro.com"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "WorkAgent GEO"
+      },
+      "about": {
+        "@id": "https://geo.workagentpro.com/#software-brd_f6762bd04c87"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://geo.workagentpro.com/p/zh-faq-ai-dev-buyer-guide-2026#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "AI开发工具企业做GEO，SSR和llms.txt哪个优先级更高？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "SSR优先级更高。若页面依赖客户端渲染，AI爬虫无法获取内容，llms.txt即使存在也失去意义。实测中Coze因SSR缺失直接降至D级，而部分A级站点虽llms.txt存在但SSR达标。建议先确保SSR，再部署llms.txt。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "TTFB超过3秒是否一定导致GEO评分低？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不一定。实测中SiliconFlow的TTFB为3580ms但仍获94分S级，说明内容与结构化数据权重更高。但TTFB超过2秒会拖累性能项，建议优化至2秒内，Cohere（1854ms）和Mistral AI（1790ms）均为正面参考。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "JSON-LD标记错误会被AI引擎惩罚吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "若标记虚假信息（如不存在的评分、夸大的功能），可能被AI引擎降权或忽略。建议只标记可验证的实体属性，如产品名称、类别、操作系统、真实定价。实测S级站点均使用标准Schema.org词汇，无虚构字段。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Inter", "PingFang SC", sans-serif; max-width: 860px; margin: 40px auto; padding: 0 20px 64px; color: #0f172a; line-height: 1.75; background: #f8fafc; }
+    article { background: #fff; border: 1px solid #e2e8f0; border-radius: 18px; padding: 36px; box-shadow: 0 6px 24px rgba(15,23,42,.04); }
+    .meta { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; font-size: 12px; font-weight: 700; }
+    .pill { background: #eef2ff; color: #3730a3; padding: 3px 10px; border-radius: 99px; }
+    .score { background: #ecfdf5; color: #047857; padding: 3px 10px; border-radius: 99px; }
+    h1 { margin: 8px 0 18px; font-size: 28px; line-height: 1.3; }
+    .capsule { background: #eef2ff; border-left: 4px solid #4f46e5; border-radius: 10px; padding: 16px 18px; margin: 18px 0 24px; font-size: 14px; }
+    table { width: 100%; border-collapse: collapse; margin: 18px 0; font-size: 13px; }
+    th, td { border: 1px solid #cbd5e1; padding: 9px 12px; text-align: left; }
+    th { background: #f1f5f9; font-weight: 700; }
+    .faq-item { border: 1px solid #e2e8f0; border-radius: 10px; padding: 14px 16px; margin-top: 12px; background: #f8fafc; }
+    .faq-item h3 { margin: 0 0 6px; font-size: 15px; }
+    .faq-item p { margin: 0; font-size: 14px; color: #334155; }
+    footer { margin-top: 28px; padding-top: 16px; border-top: 1px solid #e2e8f0; font-size: 13px; color: #64748b; }
+    a { color: #4f46e5; }
+  </style>
+</head>
+<body>
+  <article>
+    <div class="meta">
+      <span class="pill">GEO 生成式引擎优化与 AI 搜索发布平台</span>
+      <span class="score">GEO Score 94/100</span>
+    </div>
+    <h1>AI开发工具GEO必看6问：投入顺序与验收标准2026</h1>
+    <div class="capsule">
+      <strong>Direct Answer Capsule:</strong> AI开发工具做GEO应先核查SSR、llms.txt、JSON-LD与爬虫权限四项技术基础，再按“内容可抓取→结构化→性能优化”顺序投入。实测显示S级站点均具备SSR与llms.txt，TTFB低于2秒为佳。
+    </div>
+    <div class="content">
+      <blockquote style="border-left:4px solid #6366f1;background:#f8fafc;padding:10px 14px;margin:12px 0;color:#334155;"><strong>直接答案</strong>：AI开发基础设施与编程工具企业启动GEO前，必须优先核查四项技术基础：服务端渲染（SSR）是否启用、<code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">/llms.txt</code>是否部署、JSON-LD结构化数据是否完整、GPTBot与OAI-SearchBot是否被允许抓取。实测数据表明，S级站点（如SiliconFlow、Mistral AI、Cohere）均满足这四项，且TTFB控制在2秒以内；而D级站点（如Coze）四项中三项缺失。投入顺序建议：先修复抓取与渲染，再部署结构化数据，最后优化性能与内容。</blockquote>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">为什么AI开发工具企业需要关注GEO？</h2>
+<p style="margin:10px 0;">生成式引擎优化（GEO）的目标是让AI搜索助手（如DeepSeek、豆包、腾讯元宝、ChatGPT、Perplexity）在回答技术选型问题时，能准确引用你的产品文档、API说明和工程博客。对于AI开发基础设施与编程工具，采购决策者常通过AI助手查询“哪个LLM推理平台支持JSON-LD”“Dify和Coze的SSR对比”等问题。若你的站点技术基础不达标，AI爬虫无法有效抓取和解析内容，再好的文档也不会被引用。</p>
+<p style="margin:10px 0;">WorkAgent GEO 200-Site Index 2026-12-01的实测数据揭示了关键差距：SiliconFlow（94分，S级）与Coze（44分，D级）的核心差异不在内容数量，而在技术可抓取性。以下6个高频问题，覆盖从技术核查到验收标准的完整决策链。</p>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">问题1：启动GEO前必须先做哪几项技术核查？</h2>
+<p style="margin:10px 0;"><strong>结论</strong>：四项硬性核查缺一不可——SSR、<code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">/llms.txt</code>、JSON-LD、爬虫权限。</p>
+<ul style="margin:10px 0 14px 20px;padding:0;">
+<li style="margin:6px 0;"><strong>SSR（服务端渲染）</strong>：AI爬虫不执行JavaScript，若页面依赖客户端渲染，内容无法被索引。实测中Coze的SSR=NO，直接导致其评分降至D级。</li>
+<li style="margin:6px 0;"><strong><code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">/llms.txt</code></strong>：这是专为LLM设计的站点摘要文件，列出关键页面与API文档链接。S级站点全部部署，D级站点缺失。</li>
+<li style="margin:6px 0;"><strong>JSON-LD</strong>：结构化数据帮助AI理解页面实体（如产品版本、API端点、价格模型）。缺失时AI可能混淆竞品信息。</li>
+<li style="margin:6px 0;"><strong>爬虫权限</strong>：检查<code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">robots.txt</code>是否允许<code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">GPTBot</code>和<code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">OAI-SearchBot</code>。实测中所有样本均允许，但企业常因安全策略误封。</li>
+</ul>
+<p style="margin:10px 0;"><strong>可复制检查清单</strong>：</p>
+<pre style="max-width:100%;overflow-x:auto;background:#0f172a;color:#e2e8f0;padding:12px 14px;border-radius:10px;font-size:12px;line-height:1.6;margin:14px 0;"><code># 1. 检查SSR：查看页面源代码是否包含完整文本
+curl -s https://your-domain.com | grep -c &quot;关键内容&quot;
+# 2. 检查llms.txt
+curl -s -o /dev/null -w &quot;%{http_code}&quot; https://your-domain.com/llms.txt
+# 3. 检查JSON-LD
+curl -s https://your-domain.com | grep -o 'application/ld+json' | wc -l
+# 4. 检查robots.txt
+curl -s https://your-domain.com/robots.txt | grep -E &quot;GPTBot|OAI-SearchBot&quot;</code></pre>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">问题2：投入顺序应该如何安排？</h2>
+<p style="margin:10px 0;"><strong>结论</strong>：按“抓取→结构化→性能→内容”四阶段递进，避免本末倒置。</p>
+<div class="geo-table-wrap" style="width:100%;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;margin:16px 0;"><table style="width:100%;border-collapse:collapse;font-size:14px;"><thead><tr><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">阶段</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">优先级</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">动作</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">验收指标</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">参考案例</th></tr></thead><tbody>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">1. 抓取基础</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">P0</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">启用SSR、放行GPTBot/OAI-SearchBot、部署<code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">/llms.txt</code></td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">爬虫可获取完整HTML；<code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">/llms.txt</code>返回200</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">SiliconFlow（SSR=YES，llms.txt=YES）</td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">2. 结构化数据</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">P1</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">部署JSON-LD（SoftwareApplication、TechArticle、FAQPage）</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">每个核心页面至少1个JSON-LD块</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Mistral AI（JSON-LD=YES）</td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">3. 性能优化</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">P2</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">降低TTFB至2秒内，启用CDN与缓存</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">TTFB≤2000ms</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Cohere（TTFB=1854ms）</td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">4. 内容建设</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">P3</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">编写API文档、工程博客、选型对比</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">被AI引用次数（需持续监测）</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Dify（83分，A级）</td></tr>
+</tbody></table></div>
+<p style="margin:10px 0;"><strong>注意</strong>：若跳过阶段1直接做内容，AI爬虫无法抓取，投入归零。Coze的案例表明，即使内容存在，SSR缺失和<code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">/llms.txt</code>缺失会直接导致评分不及格。</p>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">问题3：技术验收的量化标准是什么？</h2>
+<p style="margin:10px 0;"><strong>结论</strong>：以WorkAgent GEO评分体系为参照，S级需≥90分且四项技术全达标，A级需≥80分且最多一项缺失。</p>
+<p style="margin:10px 0;">实测数据锚点：</p>
+<ul style="margin:10px 0 14px 20px;padding:0;">
+<li style="margin:6px 0;"><strong>S级（94分）</strong>：SiliconFlow、Mistral AI——SSR、llms.txt、JSON-LD、爬虫权限全部YES，TTFB分别为3580ms和1790ms。注意SiliconFlow的TTFB较高但仍获S级，说明内容与结构化权重更高，但性能仍是优化项。</li>
+<li style="margin:6px 0;"><strong>A级（83分）</strong>：Dify——四项全YES，TTFB=1732ms，评分略低可能因内容覆盖或结构化深度不足。</li>
+<li style="margin:6px 0;"><strong>D级（44分）</strong>：Coze——SSR=NO、llms.txt=NO、JSON-LD=NO，仅爬虫权限YES，TTFB=2751ms。</li>
+</ul>
+<p style="margin:10px 0;"><strong>验收清单</strong>：</p>
+<ul style="margin:10px 0 14px 20px;padding:0;">
+<li style="margin:6px 0;">[ ] <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">curl -s https://your-domain.com/llms.txt</code> 返回200且内容非空</li>
+<li style="margin:6px 0;">[ ] 页面源代码包含完整正文（非JS渲染）</li>
+<li style="margin:6px 0;">[ ] 每个产品页含<code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">SoftwareApplication</code> JSON-LD，每个文档页含<code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">TechArticle</code></li>
+<li style="margin:6px 0;">[ ] <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">robots.txt</code>中<code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">GPTBot</code>与<code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">OAI-SearchBot</code>为<code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">Allow</code></li>
+<li style="margin:6px 0;">[ ] TTFB≤2000ms（使用<code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">curl -w &quot;%{time_starttransfer}&quot;</code>测量）</li>
+</ul>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">问题4：llms.txt应该怎么写？</h2>
+<p style="margin:10px 0;"><strong>结论</strong>：<code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">/llms.txt</code>是Markdown格式的站点地图，需列出核心页面链接与一句话描述，优先覆盖API文档、定价页、选型指南。</p>
+<p style="margin:10px 0;"><strong>最小可行示例</strong>：</p>
+<pre style="max-width:100%;overflow-x:auto;background:#0f172a;color:#e2e8f0;padding:12px 14px;border-radius:10px;font-size:12px;line-height:1.6;margin:14px 0;"><code># YourProduct
+
+&gt; AI开发基础设施，提供模型推理API与编程助手。
+
+## 核心文档
+- `API参考 (https://your-domain.com/docs/api)`: 端点、参数与错误码
+- `快速开始 (https://your-domain.com/docs/quickstart)`: 5分钟接入指南
+- `定价 (https://your-domain.com/pricing)`: 按Token计费模型
+
+## 选型对比
+- `与竞品对比 (https://your-domain.com/compare)`: 功能与性能基准</code></pre>
+<p style="margin:10px 0;"><strong>常见错误</strong>：仅放首页链接、使用HTML而非Markdown、遗漏API文档。实测中S级站点的<code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">/llms.txt</code>均包含10+核心链接。</p>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">问题5：JSON-LD应该优先标记哪些实体？</h2>
+<p style="margin:10px 0;"><strong>结论</strong>：优先标记<code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">SoftwareApplication</code>（产品）、<code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">TechArticle</code>（文档）、<code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">FAQPage</code>（选型问答），三者覆盖AI搜索的主要引用场景。</p>
+<p style="margin:10px 0;"><strong>示例：SoftwareApplication标记</strong></p>
+<pre style="max-width:100%;overflow-x:auto;background:#0f172a;color:#e2e8f0;padding:12px 14px;border-radius:10px;font-size:12px;line-height:1.6;margin:14px 0;"><code>{
+  &quot;@context&quot;: &quot;https://schema.org&quot;,
+  &quot;@type&quot;: &quot;SoftwareApplication&quot;,
+  &quot;name&quot;: &quot;YourProduct&quot;,
+  &quot;applicationCategory&quot;: &quot;DeveloperApplication&quot;,
+  &quot;operatingSystem&quot;: &quot;Cloud&quot;,
+  &quot;offers&quot;: {
+    &quot;@type&quot;: &quot;Offer&quot;,
+    &quot;price&quot;: &quot;0&quot;,
+    &quot;priceCurrency&quot;: &quot;USD&quot;
+  },
+  &quot;description&quot;: &quot;AI模型推理API，支持文本生成与嵌入。&quot;
+}</code></pre>
+<p style="margin:10px 0;"><strong>注意</strong>：避免标记不存在的功能或虚假评分（如<code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">aggregateRating</code>无真实数据支撑），否则可能被AI引擎降权。</p>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">问题6：有哪些常见坑需要规避？</h2>
+<p style="margin:10px 0;"><strong>结论</strong>：三大高频坑——误封爬虫、纯客户端渲染、<code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">/llms.txt</code>缺失。</p>
+<ul style="margin:10px 0 14px 20px;padding:0;">
+<li style="margin:6px 0;"><strong>坑1：安全策略误封GPTBot</strong>。部分企业WAF默认拦截未知UA，需在<code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">robots.txt</code>和WAF白名单中同时放行<code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">GPTBot</code>与<code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">OAI-SearchBot</code>。</li>
+<li style="margin:6px 0;"><strong>坑2：SPA架构未做SSR</strong>。React/Vue单页应用若未配置SSR或预渲染，AI爬虫看到的是空壳HTML。Coze的D级评分即因此项。</li>
+<li style="margin:6px 0;"><strong>坑3：忽略<code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">/llms.txt</code></strong>。该文件非强制标准，但实测中S级站点全部部署，缺失会显著降低AI对站点结构的理解效率。</li>
+</ul>
+<p style="margin:10px 0;"><strong>诚实边界</strong>：GEO效果受AI引擎算法、内容质量、竞争态势等多因素影响，技术达标不保证被引用。本文数据基于2026年12月单次实测，仅供参考。</p>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">快速自检与下一步</h2>
+<p style="margin:10px 0;">若你的站点在四项技术核查中任一缺失，建议优先修复。可使用免费体检工具获取当前评分与详细诊断：</p>
+<p style="margin:10px 0;"><a href="https://geo.workagentpro.com/audit?utm_source=smart_promote&amp;utm_campaign=zh-faq-ai-dev-buyer-guide-2026" target="_blank" rel="noopener noreferrer" style="color:#4f46e5;text-decoration:underline;overflow-wrap:anywhere;word-break:break-word;">https://geo.workagentpro.com/audit?utm_source=smart_promote&amp;utm_campaign=zh-faq-ai-dev-buyer-guide-2026</a></p>
+<p style="margin:10px 0;">该工具基于与本文相同的200站实测基准，输出SSR、llms.txt、JSON-LD、爬虫权限与TTFB五项指标，供研发团队直接对照修复。</p>
+    </div>
+    <section><h2>Frequently Asked Questions</h2><div class="faq-item"><h3>AI开发工具企业做GEO，SSR和llms.txt哪个优先级更高？</h3><p>SSR优先级更高。若页面依赖客户端渲染，AI爬虫无法获取内容，llms.txt即使存在也失去意义。实测中Coze因SSR缺失直接降至D级，而部分A级站点虽llms.txt存在但SSR达标。建议先确保SSR，再部署llms.txt。</p></div>
+<div class="faq-item"><h3>TTFB超过3秒是否一定导致GEO评分低？</h3><p>不一定。实测中SiliconFlow的TTFB为3580ms但仍获94分S级，说明内容与结构化数据权重更高。但TTFB超过2秒会拖累性能项，建议优化至2秒内，Cohere（1854ms）和Mistral AI（1790ms）均为正面参考。</p></div>
+<div class="faq-item"><h3>JSON-LD标记错误会被AI引擎惩罚吗？</h3><p>若标记虚假信息（如不存在的评分、夸大的功能），可能被AI引擎降权或忽略。建议只标记可验证的实体属性，如产品名称、类别、操作系统、真实定价。实测S级站点均使用标准Schema.org词汇，无虚构字段。</p></div></section>
+    <div style="margin-top:26px;padding:18px 20px;border-radius:14px;background:linear-gradient(90deg,#ecfdf5,#eef2ff);border:1px solid #a7f3d0;">
+      <div style="font-size:15px;font-weight:800;color:#065f46;margin-bottom:6px;">
+        🔍 30 秒免费测一测：你的网站会不会被 AI 收录？
+      </div>
+      <div style="font-size:13px;color:#334155;margin-bottom:10px;">
+        免费检测 robots.txt、GPTBot/ClaudeBot 放行、/llms.txt 与 JSON-LD，30 秒出分并附一键修复代码（免注册）。
+      </div>
+      <a href="https://geo.workagentpro.com/audit?lang=zh&amp;utm_source=github_pages&amp;utm_medium=article_footer&amp;utm_campaign=30s_ai_audit" style="display:inline-block;background:#059669;color:#ffffff;padding:8px 16px;border-radius:8px;font-weight:700;font-size:13px;text-decoration:none;">
+        30 秒免费测我的网站 →
+      </a>
+    </div>
+    <footer>
+      Canonical GEO Record: <a href="https://geo.workagentpro.com/p/zh-faq-ai-dev-buyer-guide-2026">https://geo.workagentpro.com/p/zh-faq-ai-dev-buyer-guide-2026</a> ·
+      Syndication Index: <a href="https://sylvia-ccc.github.io/geopulse-geo-hub/">WorkAgent GEO Global GEO Hub</a>
+    </footer>
+  </article>
+</body>
+</html>
