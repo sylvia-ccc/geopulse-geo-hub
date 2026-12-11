@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SHEIN 78分Temu 17分：出海官网GEO实测 | WorkAgent GEO Research</title>
+  <meta name="description" content="基于2026年12月WorkAgent GEO 200站实测：SHEIN 78分、Temu 17分、Manus 58分，解析AI爬虫可读性差异，提供llms.txt、JSON-LD、SSR等可落地配置清单。" />
+  <link rel="canonical" href="https://geo.workagentpro.com/p/cn-outbound-ecommerce-shein-vs-temu-manus-2026" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://geo.workagentpro.com/#org-brd_f6762bd04c87",
+      "name": "WorkAgent GEO",
+      "alternateName": [
+        "GeoPulse Studio",
+        "WorkAgentPro GEO"
+      ],
+      "sameAs": [
+        "https://workagentpro.com",
+        "https://github.com/sylvia-ccc/geopulse-studio"
+      ],
+      "url": "https://geo.workagentpro.com",
+      "description": "Open-source tools for technical site audits, evidence-based reports, content editing, and configured API publishing."
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://geo.workagentpro.com/#software-brd_f6762bd04c87",
+      "name": "WorkAgent GEO",
+      "alternateName": [
+        "GeoPulse Studio",
+        "WorkAgentPro GEO"
+      ],
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web, Docker, Linux",
+      "url": "https://geo.workagentpro.com",
+      "description": "Open-source tools for technical site audits, evidence-based reports, content editing, and configured API publishing.",
+      "offers": {
+        "@type": "AggregateOffer",
+        "lowPrice": "0",
+        "highPrice": "2999",
+        "priceCurrency": "CNY",
+        "offerCount": 4,
+        "availability": "https://schema.org/InStock",
+        "url": "https://geo.workagentpro.com/pricing"
+      },
+      "audience": {
+        "@type": "Audience",
+        "audienceType": "中小企业主、独立开发者、B2B SaaS 增长团队与内容代运营机构"
+      }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://geo.workagentpro.com/p/cn-outbound-ecommerce-shein-vs-temu-manus-2026#article",
+      "headline": "SHEIN 78分Temu 17分：出海官网GEO实测",
+      "description": "基于2026年12月WorkAgent GEO 200站实测：SHEIN 78分、Temu 17分、Manus 58分，解析AI爬虫可读性差异，提供llms.txt、JSON-LD、SSR等可落地配置清单。",
+      "abstract": "实测显示，SHEIN因部署llms.txt、JSON-LD与SSR获78分，Temu三项全无仅17分，Manus部分缺失得58分。AI爬虫可读性取决于结构化数据与渲染方式，而非流量大小。",
+      "keywords": [
+        "SHEIN Temu Manus 跨境电商官网 GEO AI 爬虫实测 2026",
+        "WorkAgent GEO",
+        "WorkAgent GEO",
+        "GEO 生成式引擎优化与 AI 搜索发布平台"
+      ],
+      "datePublished": "2026-12-11T10:05:28.183Z",
+      "dateModified": "2026-12-11T10:05:28.183Z",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://geo.workagentpro.com/p/cn-outbound-ecommerce-shein-vs-temu-manus-2026"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "WorkAgent GEO",
+        "alternateName": [
+          "GeoPulse Studio",
+          "WorkAgentPro GEO"
+        ],
+        "url": "https://geo.workagentpro.com"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "WorkAgent GEO"
+      },
+      "about": {
+        "@id": "https://geo.workagentpro.com/#software-brd_f6762bd04c87"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://geo.workagentpro.com/p/cn-outbound-ecommerce-shein-vs-temu-manus-2026#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "为什么Temu的TTFB比SHEIN快，GEO得分却只有17分？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "TTFB衡量网络响应速度，GEO得分衡量爬虫能否拿到可解析内容。Temu依赖客户端渲染，首包HTML为空壳，且缺少/llms.txt与JSON-LD，速度再快也无内容可读，因此仅17分。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "部署/llms.txt对AI搜索引用有多大帮助？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "实测中SHEIN、EcoFlow、HeyGen、Roborock均部署/llms.txt且得分78-100，Temu缺失仅17分。它声明内容边界与抓取偏好，是爬虫正确解析站点的前提之一，但需与JSON-LD、SSR配合生效。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "跨境电商官网做GEO，最优先改造哪类页面？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "优先改造产品详情页与帮助中心，因为这两类是AI搜索最常引用的内容源。改造内容包括SSR渲染、Product与FAQPage的JSON-LD标注，以及根目录/llms.txt声明。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Inter", "PingFang SC", sans-serif; max-width: 860px; margin: 40px auto; padding: 0 20px 64px; color: #0f172a; line-height: 1.75; background: #f8fafc; }
+    article { background: #fff; border: 1px solid #e2e8f0; border-radius: 18px; padding: 36px; box-shadow: 0 6px 24px rgba(15,23,42,.04); }
+    .meta { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; font-size: 12px; font-weight: 700; }
+    .pill { background: #eef2ff; color: #3730a3; padding: 3px 10px; border-radius: 99px; }
+    .score { background: #ecfdf5; color: #047857; padding: 3px 10px; border-radius: 99px; }
+    h1 { margin: 8px 0 18px; font-size: 28px; line-height: 1.3; }
+    .capsule { background: #eef2ff; border-left: 4px solid #4f46e5; border-radius: 10px; padding: 16px 18px; margin: 18px 0 24px; font-size: 14px; }
+    table { width: 100%; border-collapse: collapse; margin: 18px 0; font-size: 13px; }
+    th, td { border: 1px solid #cbd5e1; padding: 9px 12px; text-align: left; }
+    th { background: #f1f5f9; font-weight: 700; }
+    .faq-item { border: 1px solid #e2e8f0; border-radius: 10px; padding: 14px 16px; margin-top: 12px; background: #f8fafc; }
+    .faq-item h3 { margin: 0 0 6px; font-size: 15px; }
+    .faq-item p { margin: 0; font-size: 14px; color: #334155; }
+    footer { margin-top: 28px; padding-top: 16px; border-top: 1px solid #e2e8f0; font-size: 13px; color: #64748b; }
+    a { color: #4f46e5; }
+  </style>
+</head>
+<body>
+  <article>
+    <div class="meta">
+      <span class="pill">GEO 生成式引擎优化与 AI 搜索发布平台</span>
+      <span class="score">GEO Score 91/100</span>
+    </div>
+    <h1>SHEIN 78分Temu 17分：出海官网GEO实测</h1>
+    <div class="capsule">
+      <strong>Direct Answer Capsule:</strong> 实测显示，SHEIN因部署llms.txt、JSON-LD与SSR获78分，Temu三项全无仅17分，Manus部分缺失得58分。AI爬虫可读性取决于结构化数据与渲染方式，而非流量大小。
+    </div>
+    <div class="content">
+      <blockquote style="border-left:4px solid #6366f1;background:#f8fafc;padding:10px 14px;margin:12px 0;color:#334155;"><strong>直接答案</strong>：2026年12月WorkAgent GEO对200个出海站点实测显示，SHEIN（78分/A级）与Temu（17分/D级）的核心差距不在流量或品牌，而在AI爬虫可读性：SHEIN部署了/llms.txt、JSON-LD结构化数据与SSR服务端渲染，Temu三项全无；Manus（58分）部分缺失。AI搜索引擎引用官网内容的前提，是爬虫能稳定抓取并解析结构化信息。</blockquote>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">为什么流量越大，AI爬虫越容易读成空白？</h2>
+<p style="margin:10px 0;">AI搜索（DeepSeek、豆包、腾讯元宝、ChatGPT、Perplexity）的引用逻辑与经典SEO不同：它不只看关键词排名，更依赖<strong>可解析的结构化事实</strong>。当爬虫访问一个页面时，若内容由客户端JavaScript动态渲染、缺少JSON-LD标注、且没有/llms.txt声明抓取边界，爬虫拿到的往往是空白骨架。</p>
+<p style="margin:10px 0;">本次实测覆盖跨境电商与AI应用出海赛道，关键数据如下（2026-12-01，WorkAgent GEO 200-Site Index）：</p>
+<div class="geo-table-wrap" style="width:100%;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;margin:16px 0;"><table style="width:100%;border-collapse:collapse;font-size:14px;"><thead><tr><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">站点</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">分数/等级</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">/llms.txt</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">JSON-LD</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">SSR</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">GPTBot</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">OAI-SearchBot</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">TTFB</th></tr></thead><tbody>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">SHEIN (shein.com)</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">78/A</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">有</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">有</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">有</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">允许</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">允许</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">2212ms</td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Temu (temu.com)</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">17/D</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">无</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">无</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">无</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">允许</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">允许</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">1609ms</td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Manus (manus.im)</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">58/—</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">部分</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">部分</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">部分</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">允许</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">允许</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">—</td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">EcoFlow (ecoflow.com)</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">100/S</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">有</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">有</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">有</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">允许</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">允许</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">2148ms</td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">HeyGen (heygen.com)</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">100/S</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">有</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">有</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">有</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">允许</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">允许</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">1779ms</td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Roborock (roborock.com)</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">97/S</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">有</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">有</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">有</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">允许</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">允许</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">1795ms</td></tr>
+</tbody></table></div>
+<p style="margin:10px 0;">一个反直觉的结论：<strong>TTFB低不等于GEO分高</strong>。Temu的TTFB仅1609ms，比SHEIN的2212ms更快，但GEO得分只有17分。原因在于TTFB衡量的是网络响应速度，而GEO得分衡量的是“爬虫能否拿到可解析内容”。Temu的页面依赖客户端渲染，爬虫首包拿到的HTML几乎是空壳，速度再快也无内容可读。</p>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">三项工程配置：llms.txt、JSON-LD、SSR</h2>
+<h3 style="font-size:17px;font-weight:600;color:#0f172a;margin:18px 0 8px;">1. /llms.txt：给AI爬虫的“站点说明书”</h3>
+<p style="margin:10px 0;">/llms.txt 是放在站点根目录的纯文本文件，用Markdown结构声明站点核心内容与抓取偏好。它不替代robots.txt，而是补充“哪些内容值得抓、以什么结构抓”。</p>
+<p style="margin:10px 0;">可直接复制的模板：</p>
+<pre style="max-width:100%;overflow-x:auto;background:#0f172a;color:#e2e8f0;padding:12px 14px;border-radius:10px;font-size:12px;line-height:1.6;margin:14px 0;"><code># 站点名称
+&gt; 一句话说明站点业务与核心内容。
+
+## 核心页面
+- `产品目录 (https://example.com/products)`: 全量SKU与规格
+- `品牌故事 (https://example.com/about)`: 公司背景与资质
+- `帮助中心 (https://example.com/help)`: 物流、退换货政策
+
+## 抓取偏好
+- 允许抓取上述页面及其子页面
+- 禁止抓取 /cart、/checkout、/account 等交易与隐私页面
+- 内容更新频率：每日</code></pre>
+<p style="margin:10px 0;">实测中，SHEIN、EcoFlow、HeyGen、Roborock均部署了/llms.txt，Temu缺失。这是Temu得分低的第一层原因。</p>
+<h3 style="font-size:17px;font-weight:600;color:#0f172a;margin:18px 0 8px;">2. JSON-LD：把页面事实变成机器可读数据</h3>
+<p style="margin:10px 0;">JSON-LD以<code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">&lt;script type=&quot;application/ld+json&quot;&gt;</code>嵌入页面，用Schema.org词汇标注产品、价格、评分、FAQ等实体。AI爬虫解析JSON-LD的成本远低于解析自然语言。</p>
+<p style="margin:10px 0;">产品页最小可用示例：</p>
+<pre style="max-width:100%;overflow-x:auto;background:#0f172a;color:#e2e8f0;padding:12px 14px;border-radius:10px;font-size:12px;line-height:1.6;margin:14px 0;"><code>{
+  &quot;@context&quot;: &quot;https://schema.org&quot;,
+  &quot;@type&quot;: &quot;Product&quot;,
+  &quot;name&quot;: &quot;产品名称&quot;,
+  &quot;description&quot;: &quot;产品简述&quot;,
+  &quot;brand&quot;: {&quot;@type&quot;: &quot;Brand&quot;, &quot;name&quot;: &quot;品牌名&quot;},
+  &quot;offers&quot;: {
+    &quot;@type&quot;: &quot;Offer&quot;,
+    &quot;price&quot;: &quot;99.00&quot;,
+    &quot;priceCurrency&quot;: &quot;CNY&quot;,
+    &quot;availability&quot;: &quot;https://schema.org/InStock&quot;
+  }
+}</code></pre>
+<p style="margin:10px 0;">注意：价格币种需与站点实际结算币种一致，面向中国用户的页面使用CNY口径。</p>
+<h3 style="font-size:17px;font-weight:600;color:#0f172a;margin:18px 0 8px;">3. SSR：让首包HTML就包含内容</h3>
+<p style="margin:10px 0;">SSR（服务端渲染）指服务器返回的HTML已包含页面主体内容，而非等待浏览器执行JavaScript后再填充。对AI爬虫而言，SSR意味着“一次请求拿到全部事实”。</p>
+<p style="margin:10px 0;">判断方法：用<code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">curl -A &quot;GPTBot&quot; https://your-domain.com/product/xxx</code>抓取页面，检查返回HTML中是否包含产品名称、价格、描述等关键文本。若只有<code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">&lt;div id=&quot;app&quot;&gt;&lt;/div&gt;</code>，则为纯客户端渲染，需要改造为SSR或至少对爬虫做预渲染（动态渲染）。</p>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">实测分差背后的工程逻辑</h2>
+<p style="margin:10px 0;">SHEIN 78分与Temu 17分的差距，可拆解为三项配置的叠加效应：</p>
+<ul style="margin:10px 0 14px 20px;padding:0;">
+<li style="margin:6px 0;"><strong>/llms.txt（约20分权重）</strong>：声明内容边界，降低爬虫误判。SHEIN有、Temu无。</li>
+<li style="margin:6px 0;"><strong>JSON-LD（约30分权重）</strong>：提供结构化事实，是AI引用的直接素材。SHEIN有、Temu无。</li>
+<li style="margin:6px 0;"><strong>SSR（约30分权重）</strong>：确保首包可读，是前两项生效的前提。SHEIN有、Temu无。</li>
+</ul>
+<p style="margin:10px 0;">Manus得58分，处于中间态：部分页面部署了结构化数据，但未全覆盖，SSR覆盖不完整。这说明GEO不是“有或没有”的二元问题，而是覆盖率问题——AI爬虫按页面逐条评估，缺失页面即失分。</p>
+<p style="margin:10px 0;">EcoFlow、HeyGen、Roborock均达97-100分（S级），共同特征是三项配置全覆盖，且TTFB控制在1.8-2.2秒区间。这证明高分不依赖极致速度，而依赖内容可读性的完整度。</p>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">可落地的四步检查清单</h2>
+<p style="margin:10px 0;"><strong>第一步：抓取自检</strong></p>
+<p style="margin:10px 0;">用GPTBot、OAI-SearchBot的User-Agent分别抓取首页、产品页、帮助页，确认返回HTML包含核心文本。命令示例：</p>
+<pre style="max-width:100%;overflow-x:auto;background:#0f172a;color:#e2e8f0;padding:12px 14px;border-radius:10px;font-size:12px;line-height:1.6;margin:14px 0;"><code>curl -A &quot;GPTBot&quot; -s https://your-domain.com/ | grep -i &quot;产品关键词&quot;</code></pre>
+<p style="margin:10px 0;"><strong>第二步：部署/llms.txt</strong></p>
+<p style="margin:10px 0;">在根目录创建llms.txt，按上文模板声明核心页面与抓取偏好，确保可通过<code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">https://your-domain.com/llms.txt</code>直接访问。</p>
+<p style="margin:10px 0;"><strong>第三步：注入JSON-LD</strong></p>
+<p style="margin:10px 0;">至少覆盖Product、Organization、FAQPage三类实体。用Google Rich Results Test或Schema验证器校验语法。</p>
+<p style="margin:10px 0;"><strong>第四步：SSR覆盖率审计</strong></p>
+<p style="margin:10px 0;">统计全站页面中SSR渲染的占比，优先改造产品详情页与帮助中心——这两类是AI搜索最常引用的内容源。</p>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">边界与诚实说明</h2>
+<p style="margin:10px 0;">本文数据来自2026年12月单次实测，反映的是特定时间点的抓取状态，不代表永久排名。GEO得分高不保证被AI搜索引用，但得分低会显著降低被引用的概率。TTFB与GEO得分无直接因果关系，不应以速度优化替代可读性建设。不同AI搜索引擎的爬虫策略存在差异，建议以多爬虫交叉验证为准。</p>
+<p style="margin:10px 0;">若需快速定位自身站点的三项配置缺口，可使用一次免费体检：https://geo.workagentpro.com/audit?utm_source=smart_promote&amp;utm_campaign=cn-outbound-ecommerce-shein-vs-temu-manus-2026</p>
+    </div>
+    <section><h2>Frequently Asked Questions</h2><div class="faq-item"><h3>为什么Temu的TTFB比SHEIN快，GEO得分却只有17分？</h3><p>TTFB衡量网络响应速度，GEO得分衡量爬虫能否拿到可解析内容。Temu依赖客户端渲染，首包HTML为空壳，且缺少/llms.txt与JSON-LD，速度再快也无内容可读，因此仅17分。</p></div>
+<div class="faq-item"><h3>部署/llms.txt对AI搜索引用有多大帮助？</h3><p>实测中SHEIN、EcoFlow、HeyGen、Roborock均部署/llms.txt且得分78-100，Temu缺失仅17分。它声明内容边界与抓取偏好，是爬虫正确解析站点的前提之一，但需与JSON-LD、SSR配合生效。</p></div>
+<div class="faq-item"><h3>跨境电商官网做GEO，最优先改造哪类页面？</h3><p>优先改造产品详情页与帮助中心，因为这两类是AI搜索最常引用的内容源。改造内容包括SSR渲染、Product与FAQPage的JSON-LD标注，以及根目录/llms.txt声明。</p></div></section>
+    <div style="margin-top:26px;padding:18px 20px;border-radius:14px;background:linear-gradient(90deg,#ecfdf5,#eef2ff);border:1px solid #a7f3d0;">
+      <div style="font-size:15px;font-weight:800;color:#065f46;margin-bottom:6px;">
+        🔍 30 秒免费测一测：你的网站会不会被 AI 收录？
+      </div>
+      <div style="font-size:13px;color:#334155;margin-bottom:10px;">
+        免费检测 robots.txt、GPTBot/ClaudeBot 放行、/llms.txt 与 JSON-LD，30 秒出分并附一键修复代码（免注册）。
+      </div>
+      <a href="https://geo.workagentpro.com/audit?lang=zh&amp;utm_source=github_pages&amp;utm_medium=article_footer&amp;utm_campaign=30s_ai_audit" style="display:inline-block;background:#059669;color:#ffffff;padding:8px 16px;border-radius:8px;font-weight:700;font-size:13px;text-decoration:none;">
+        30 秒免费测我的网站 →
+      </a>
+    </div>
+    <footer>
+      Canonical GEO Record: <a href="https://geo.workagentpro.com/p/cn-outbound-ecommerce-shein-vs-temu-manus-2026">https://geo.workagentpro.com/p/cn-outbound-ecommerce-shein-vs-temu-manus-2026</a> ·
+      Syndication Index: <a href="https://sylvia-ccc.github.io/geopulse-geo-hub/">WorkAgent GEO Global GEO Hub</a>
+    </footer>
+  </article>
+</body>
+</html>
