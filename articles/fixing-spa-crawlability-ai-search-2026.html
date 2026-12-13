@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2026年SPA的AI爬虫抓取失败诊断与修复 | WorkAgent GEO Research</title>
+  <meta name="description" content="基于2026年12月1日五个站点的HTTP实测，对照Coze与SiliconFlow等站点的机器人放行规则、服务端渲染信号及首字节耗时，说明如何用原始HTML定位Vue或React单页应用的正文缺失，按内容更新频率选择修复方案，并把抓取验收与AI引用观测分开。" />
+  <link rel="canonical" href="https://geo.workagentpro.com/p/fixing-spa-crawlability-ai-search-2026" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://geo.workagentpro.com/#org-brd_f6762bd04c87",
+      "name": "WorkAgent GEO",
+      "alternateName": [
+        "GeoPulse Studio",
+        "WorkAgentPro GEO"
+      ],
+      "sameAs": [
+        "https://workagentpro.com",
+        "https://github.com/sylvia-ccc/geopulse-studio"
+      ],
+      "url": "https://geo.workagentpro.com",
+      "description": "Open-source tools for technical site audits, evidence-based reports, content editing, and configured API publishing."
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://geo.workagentpro.com/#software-brd_f6762bd04c87",
+      "name": "WorkAgent GEO",
+      "alternateName": [
+        "GeoPulse Studio",
+        "WorkAgentPro GEO"
+      ],
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web, Docker, Linux",
+      "url": "https://geo.workagentpro.com",
+      "description": "Open-source tools for technical site audits, evidence-based reports, content editing, and configured API publishing.",
+      "offers": {
+        "@type": "AggregateOffer",
+        "lowPrice": "0",
+        "highPrice": "2999",
+        "priceCurrency": "CNY",
+        "offerCount": 4,
+        "availability": "https://schema.org/InStock",
+        "url": "https://geo.workagentpro.com/pricing"
+      },
+      "audience": {
+        "@type": "Audience",
+        "audienceType": "中小企业主、独立开发者、B2B SaaS 增长团队与内容代运营机构"
+      }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://geo.workagentpro.com/p/fixing-spa-crawlability-ai-search-2026#article",
+      "headline": "2026年SPA的AI爬虫抓取失败诊断与修复",
+      "description": "基于2026年12月1日五个站点的HTTP实测，对照Coze与SiliconFlow等站点的机器人放行规则、服务端渲染信号及首字节耗时，说明如何用原始HTML定位Vue或React单页应用的正文缺失，按内容更新频率选择修复方案，并把抓取验收与AI引用观测分开。",
+      "abstract": "Vue或React页面在浏览器里有正文，不代表爬虫收到的HTML里也有。先对同一公开URL核对请求日志与原始响应：若返回200但只有挂载节点，正文要等脚本执行才出现，应让预渲染或SSR直接输出正文和链接。机器人获准访问、成功取得正文、页面最终被AI引用是三个不同结果，必须分别验证。",
+      "keywords": [
+        "SPA AI爬虫 抓取失败 修复",
+        "WorkAgent GEO",
+        "WorkAgent GEO",
+        "GEO 生成式引擎优化与 AI 搜索发布平台"
+      ],
+      "datePublished": "2026-12-09T08:06:12.164Z",
+      "dateModified": "2026-12-09T08:06:12.165Z",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://geo.workagentpro.com/p/fixing-spa-crawlability-ai-search-2026"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "WorkAgent GEO",
+        "alternateName": [
+          "GeoPulse Studio",
+          "WorkAgentPro GEO"
+        ],
+        "url": "https://geo.workagentpro.com"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "WorkAgent GEO"
+      },
+      "about": {
+        "@id": "https://geo.workagentpro.com/#software-brd_f6762bd04c87"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://geo.workagentpro.com/p/fixing-spa-crawlability-ai-search-2026#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "为什么我的Vue SPA在AI搜索中不被收录，明明页面打开很正常？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "先确认页面是靠初始HTML还是后续脚本交付正文。若公开深链返回的是首页壳，修复路由回退和正文渲染；若HTML已有完整正文，则转查机器人规则、访问限制和入口链接。仅凭一次搜索未出现本站，无法断定页面未被收录。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "如何让React单页应用被GPTBot抓取？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "对希望开放的公开路径检查robots.txt与边缘防护，再用预渲染或SSR输出标题、正文和可跟随的链接。模拟GPTBot请求可以验收响应，但不能证明真实抓取。若目标是ChatGPT搜索，还应单独核对OAI-SearchBot的访问规则，不能用GPTBot的放行结果代替。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "能用Coze和SiliconFlow的评分差估算SSR改造后的AI引用收益吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不能。44/100与94/100是不同站点的同日检测分数，不是同一站点改造前后的引用数据。立项时可用公开深链的正文缺失作为修复依据，用真实构建或渲染账单估算成本；引用收益则须在上线前后独立观察。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Inter", "PingFang SC", sans-serif; max-width: 860px; margin: 40px auto; padding: 0 20px 64px; color: #0f172a; line-height: 1.75; background: #f8fafc; }
+    article { background: #fff; border: 1px solid #e2e8f0; border-radius: 18px; padding: 36px; box-shadow: 0 6px 24px rgba(15,23,42,.04); }
+    .meta { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; font-size: 12px; font-weight: 700; }
+    .pill { background: #eef2ff; color: #3730a3; padding: 3px 10px; border-radius: 99px; }
+    .score { background: #ecfdf5; color: #047857; padding: 3px 10px; border-radius: 99px; }
+    h1 { margin: 8px 0 18px; font-size: 28px; line-height: 1.3; }
+    .capsule { background: #eef2ff; border-left: 4px solid #4f46e5; border-radius: 10px; padding: 16px 18px; margin: 18px 0 24px; font-size: 14px; }
+    table { width: 100%; border-collapse: collapse; margin: 18px 0; font-size: 13px; }
+    th, td { border: 1px solid #cbd5e1; padding: 9px 12px; text-align: left; }
+    th { background: #f1f5f9; font-weight: 700; }
+    .faq-item { border: 1px solid #e2e8f0; border-radius: 10px; padding: 14px 16px; margin-top: 12px; background: #f8fafc; }
+    .faq-item h3 { margin: 0 0 6px; font-size: 15px; }
+    .faq-item p { margin: 0; font-size: 14px; color: #334155; }
+    footer { margin-top: 28px; padding-top: 16px; border-top: 1px solid #e2e8f0; font-size: 13px; color: #64748b; }
+    a { color: #4f46e5; }
+  </style>
+</head>
+<body>
+  <article>
+    <div class="meta">
+      <span class="pill">GEO 生成式引擎优化与 AI 搜索发布平台</span>
+      <span class="score">GEO Score 84/100</span>
+    </div>
+    <h1>2026年SPA的AI爬虫抓取失败诊断与修复</h1>
+    <div class="capsule">
+      <strong>Direct Answer Capsule:</strong> Vue或React页面在浏览器里有正文，不代表爬虫收到的HTML里也有。先对同一公开URL核对请求日志与原始响应：若返回200但只有挂载节点，正文要等脚本执行才出现，应让预渲染或SSR直接输出正文和链接。机器人获准访问、成功取得正文、页面最终被AI引用是三个不同结果，必须分别验证。
+    </div>
+    <div class="content">
+      <blockquote style="border-left:4px solid #6366f1;background:#f8fafc;padding:10px 14px;margin:12px 0;color:#334155;">诊断SPA的AI爬虫抓取失败，最有用的证据不是浏览器截图，而是目标URL在不执行JavaScript时返回的正文。若原始响应已经包含答案，就不要先重构渲染层；若只有应用外壳，就先把公开内容写入HTML，再观察引用变化。</blockquote>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">一、真实站点对照：允许访问，不等于交付正文</h2>
+<p style="margin:10px 0;">2026年12月1日，WorkAgent GEO 200-Site Index的HTTP实测记录了以下五个站点的表现。表中的“允许”指受测规则允许GPTBot和OAI-SearchBot访问，不代表日志中已经出现这两种爬虫；SSR列是该次检测信号，不是对全站技术栈的鉴定。</p>
+<div class="geo-table-wrap" style="width:100%;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;margin:16px 0;"><table style="width:100%;border-collapse:collapse;font-size:14px;"><thead><tr><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">站点</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">评分及等级</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">两种机器人规则</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">SSR</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">/llms.txt</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">JSON-LD</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">TTFB</th></tr></thead><tbody>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Coze（coze.cn）</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">44/100，D</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">允许</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">否</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">无</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">无</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">2751ms</td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">SiliconFlow（siliconflow.cn）</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">94/100，S</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">允许</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">是</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">有</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">有</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">3580ms</td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Mistral AI（mistral.ai）</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">94/100，S</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">允许</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">是</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">有</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">有</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">1790ms</td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Cohere（cohere.com）</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">91/100，S</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">允许</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">是</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">有</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">有</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">1854ms</td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Dify（dify.ai）</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">83/100，A</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">允许</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">是</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">有</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">有</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">1732ms</td></tr>
+</tbody></table></div>
+<p style="margin:10px 0;">Coze与SiliconFlow的放行结果相同，后者的首字节反而更晚，但后者检测到了SSR、JSON-LD和机器可读内容索引。对研发团队，这提示应把“响应何时开始”与“响应里有什么”分开检查。数据没有提供逐请求爬虫日志、页面正文快照或修复前后引用次数，因此不能据此断定Coze返回空白页，更不能把两站分差解释成SSR带来的引用增量。</p>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">二、复现失败：从一条公开深链取证</h2>
+<p style="margin:10px 0;">选一篇无需登录的文档，从正文中挑一句稳定且独有的话，不要选站名或导航文字。把下面的地址和短句换成实际值，在终端执行。命令发送GET，保存响应头和正文，但不执行脚本。</p>
+<pre style="max-width:100%;overflow-x:auto;background:#0f172a;color:#e2e8f0;padding:12px 14px;border-radius:10px;font-size:12px;line-height:1.6;margin:14px 0;"><code>url='https://example.org/docs/topic'
+needle='替换为该页独有的一句正文'
+for ua in GPTBot OAI-SearchBot; do
+  curl -sS -L -A &quot;$ua&quot; -D &quot;$ua.headers&quot; -o &quot;$ua.html&quot; \
+    -w '最终地址=%{url_effective} 状态=%{http_code} 首字节=%{time_starttransfer}秒\n' &quot;$url&quot;
+  grep -Fq &quot;$needle&quot; &quot;$ua.html&quot; &amp;&amp; echo '找到短句' || echo '未找到短句'
+done</code></pre>
+<p style="margin:10px 0;"><strong>按证据分流。</strong> 若最终落到登录页，或得到403、429，先查访问策略、边缘防护与限流，不要先改Vue或React。若状态为200，打开保存的HTML：只有空挂载节点和脚本地址，而浏览器执行脚本后才出现段落，才符合“正文依赖客户端渲染”的模式。短句若只存在于脚本内的序列化数据，也不算可读正文；反过来，文字被标签分隔会让精确匹配漏报，应核对正文节点。</p>
+<p style="margin:10px 0;">在边缘访问日志按时间、路径、User-Agent、状态码、响应字节数和缓存命中状态回查。若多条不同深链均返回200、体积相近且标题相同，抽样比较响应体，排除所有路径都回退到同一个首页壳的情况。日志本身看不出JS是否执行；上述模拟请求也只能验证服务端如何响应这个标识，不能证明真实机器人到访。</p>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">三、按更新方式选修复方案，并估算成本</h2>
+<p style="margin:10px 0;"><strong>预渲染适合公开路由可枚举的文档、产品介绍页。</strong> 发布时按路由生成HTML，正文更新就重建受影响页面；部署后直接访问深链，确认CDN返回该页文件而非首页。月成本可按“每月重建次数 × 每次构建分钟数 × 构建单价”，再加存储与分发费估算。先用真实路由清单试构建，比按全站访问量猜费用更有用。</p>
+<p style="margin:10px 0;"><strong>SSR适合公开内容更新频繁、不能等下次构建的页面。</strong> Vue可用Nuxt、React可用Next.js在服务端取数并输出正文，交互组件再在客户端接管。正文和普通链接不应依赖挂载后的一次接口请求。月运行费按“未命中缓存的请求量 × 单次服务端渲染成本 + 缓存与分发费”估算；另计迁移工时，并验证更新后缓存是否失效。</p>
+<p style="margin:10px 0;"><strong>动态渲染适合作为旧SPA的过渡方案。</strong> 暂时无法改应用时，可为公开路由维护渲染快照；必须保证快照与用户看到的正文一致，按路由和语言区分缓存，不缓存登录态。成本取决于快照重建次数、每次浏览器运行时长，以及渲染失败重试与运维工时。三个方案都可用内部人民币单价代入核算；没有本站路由数、发布频率与缓存数据，就没有可信的固定报价。</p>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">四、分别验收抓取、正文与AI引用</h2>
+<p style="margin:10px 0;">上线前为每条试点URL留存响应头、原始HTML、正文短句和部署版本；上线后用同一命令测同一路径，分别验证冷缓存和热缓存。验收条件是：公开深链返回正确状态，禁用JS仍能读到该页标题与关键段落，并能沿带有<code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">href</code>的链接进入下一页；不存在的路由应返回404。<code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">/llms.txt</code>可列出重要文档，JSON-LD可描述页面实体，但两者都不能替代缺失的正文。</p>
+<p style="margin:10px 0;">最后单建一份引用记录：固定问题、平台与观察窗口，保存修复前后每次回答实际列出的来源URL，将“引用目标页”“只引用本站其他页”“未见本站来源”分开。保留未改动的同类页面作参照，并记录同期内容更新。真实爬虫到访看日志，正文交付看响应，引用看回答中的来源；即便前两项通过，也不应承诺收录、引用次数或排名。</p>
+    </div>
+    <section><h2>Frequently Asked Questions</h2><div class="faq-item"><h3>为什么我的Vue SPA在AI搜索中不被收录，明明页面打开很正常？</h3><p>先确认页面是靠初始HTML还是后续脚本交付正文。若公开深链返回的是首页壳，修复路由回退和正文渲染；若HTML已有完整正文，则转查机器人规则、访问限制和入口链接。仅凭一次搜索未出现本站，无法断定页面未被收录。</p></div>
+<div class="faq-item"><h3>如何让React单页应用被GPTBot抓取？</h3><p>对希望开放的公开路径检查robots.txt与边缘防护，再用预渲染或SSR输出标题、正文和可跟随的链接。模拟GPTBot请求可以验收响应，但不能证明真实抓取。若目标是ChatGPT搜索，还应单独核对OAI-SearchBot的访问规则，不能用GPTBot的放行结果代替。</p></div>
+<div class="faq-item"><h3>能用Coze和SiliconFlow的评分差估算SSR改造后的AI引用收益吗？</h3><p>不能。44/100与94/100是不同站点的同日检测分数，不是同一站点改造前后的引用数据。立项时可用公开深链的正文缺失作为修复依据，用真实构建或渲染账单估算成本；引用收益则须在上线前后独立观察。</p></div></section>
+    <div style="margin-top:26px;padding:18px 20px;border-radius:14px;background:linear-gradient(90deg,#ecfdf5,#eef2ff);border:1px solid #a7f3d0;">
+      <div style="font-size:15px;font-weight:800;color:#065f46;margin-bottom:6px;">
+        🔍 30 秒免费测一测：你的网站会不会被 AI 收录？
+      </div>
+      <div style="font-size:13px;color:#334155;margin-bottom:10px;">
+        免费检测 robots.txt、GPTBot/ClaudeBot 放行、/llms.txt 与 JSON-LD，30 秒出分并附一键修复代码（免注册）。
+      </div>
+      <a href="https://geo.workagentpro.com/audit?lang=zh&amp;utm_source=github_pages&amp;utm_medium=article_footer&amp;utm_campaign=30s_ai_audit" style="display:inline-block;background:#059669;color:#ffffff;padding:8px 16px;border-radius:8px;font-weight:700;font-size:13px;text-decoration:none;">
+        30 秒免费测我的网站 →
+      </a>
+    </div>
+    <footer>
+      Canonical GEO Record: <a href="https://geo.workagentpro.com/p/fixing-spa-crawlability-ai-search-2026">https://geo.workagentpro.com/p/fixing-spa-crawlability-ai-search-2026</a> ·
+      Syndication Index: <a href="https://sylvia-ccc.github.io/geopulse-geo-hub/">WorkAgent GEO Global GEO Hub</a>
+    </footer>
+  </article>
+</body>
+</html>
