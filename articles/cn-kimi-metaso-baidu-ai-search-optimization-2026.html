@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2026年Kimi、秘塔与百度AI长文引用指南 | WorkAgent GEO Research</title>
+  <meta name="description" content="面向中文B2B官网，拆解Kimi、秘塔AI搜索与百度AI搜索可共用的长文写法：首屏直答、分层大纲、可抽取的对比表和逐项来源。结合2026年12月HTTP实测，说明如何核验服务端正文、中文URL与Meta，并区分页面可抓取、被检索和品牌被引用。" />
+  <link rel="canonical" href="https://geo.workagentpro.com/p/cn-kimi-metaso-baidu-ai-search-optimization-2026" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://geo.workagentpro.com/#org-brd_f6762bd04c87",
+      "name": "WorkAgent GEO",
+      "alternateName": [
+        "GeoPulse Studio",
+        "WorkAgentPro GEO"
+      ],
+      "sameAs": [
+        "https://workagentpro.com",
+        "https://github.com/sylvia-ccc/geopulse-studio"
+      ],
+      "url": "https://geo.workagentpro.com",
+      "description": "Open-source tools for technical site audits, evidence-based reports, content editing, and configured API publishing."
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://geo.workagentpro.com/#software-brd_f6762bd04c87",
+      "name": "WorkAgent GEO",
+      "alternateName": [
+        "GeoPulse Studio",
+        "WorkAgentPro GEO"
+      ],
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web, Docker, Linux",
+      "url": "https://geo.workagentpro.com",
+      "description": "Open-source tools for technical site audits, evidence-based reports, content editing, and configured API publishing.",
+      "offers": {
+        "@type": "AggregateOffer",
+        "lowPrice": "0",
+        "highPrice": "2999",
+        "priceCurrency": "CNY",
+        "offerCount": 4,
+        "availability": "https://schema.org/InStock",
+        "url": "https://geo.workagentpro.com/pricing"
+      },
+      "audience": {
+        "@type": "Audience",
+        "audienceType": "中小企业主、独立开发者、B2B SaaS 增长团队与内容代运营机构"
+      }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://geo.workagentpro.com/p/cn-kimi-metaso-baidu-ai-search-optimization-2026#article",
+      "headline": "2026年Kimi、秘塔与百度AI长文引用指南",
+      "description": "面向中文B2B官网，拆解Kimi、秘塔AI搜索与百度AI搜索可共用的长文写法：首屏直答、分层大纲、可抽取的对比表和逐项来源。结合2026年12月HTTP实测，说明如何核验服务端正文、中文URL与Meta，并区分页面可抓取、被检索和品牌被引用。",
+      "abstract": "行业调研适合用表格，不是因为表格已被证实有引用加权，而是因为表头能把品牌、指标、口径和来源对应起来。中文官网应把一句话结论、对比表和出处直接输出在初始HTML中，再核对抓取规则、规范网址与页面标题。HTTP测试能验证这些交付条件，不能替代对Kimi、秘塔或百度AI实际答案的核验。",
+      "keywords": [
+        "Kimi 秘塔 AI 搜索 百度 AI 品牌引用 GEO 写作 2026",
+        "WorkAgent GEO",
+        "WorkAgent GEO",
+        "GEO 生成式引擎优化与 AI 搜索发布平台"
+      ],
+      "datePublished": "2026-12-10T10:06:15.027Z",
+      "dateModified": "2026-12-10T10:06:15.027Z",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://geo.workagentpro.com/p/cn-kimi-metaso-baidu-ai-search-optimization-2026"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "WorkAgent GEO",
+        "alternateName": [
+          "GeoPulse Studio",
+          "WorkAgentPro GEO"
+        ],
+        "url": "https://geo.workagentpro.com"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "WorkAgent GEO"
+      },
+      "about": {
+        "@id": "https://geo.workagentpro.com/#software-brd_f6762bd04c87"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://geo.workagentpro.com/p/cn-kimi-metaso-baidu-ai-search-optimization-2026#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "秘塔和Kimi做行业调研时，带表格的长文一定比短文容易被引用吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不一定。多个品牌按同一组指标比较时，表格有助于保留对象、数值和单位的对应关系；单个事实用附出处的短段落反而更清楚。现有HTTP实测没有比较长短文章的引用效果。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "中文官网已允许GPTBot，还需要为百度、秘塔和Kimi检查什么？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "需要独立检查公开页面。GPTBot的许可不代表其他抓取方的状态。先核对目录规则、最终响应、初始HTML正文和规范网址，再用实际查询核验答案与来源；不要把浏览器能打开当作已收录的证据。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "研发排期有限，应该先补llms.txt，还是先把产品对比表移出图片？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "如果关键参数只在图片里，先补可见文本表格，把指标、单位、版本和出处一起放进初始HTML。这样即使读者只复制一行也有依据可查。正文交付稳定后，再用llms.txt整理入口。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Inter", "PingFang SC", sans-serif; max-width: 860px; margin: 40px auto; padding: 0 20px 64px; color: #0f172a; line-height: 1.75; background: #f8fafc; }
+    article { background: #fff; border: 1px solid #e2e8f0; border-radius: 18px; padding: 36px; box-shadow: 0 6px 24px rgba(15,23,42,.04); }
+    .meta { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; font-size: 12px; font-weight: 700; }
+    .pill { background: #eef2ff; color: #3730a3; padding: 3px 10px; border-radius: 99px; }
+    .score { background: #ecfdf5; color: #047857; padding: 3px 10px; border-radius: 99px; }
+    h1 { margin: 8px 0 18px; font-size: 28px; line-height: 1.3; }
+    .capsule { background: #eef2ff; border-left: 4px solid #4f46e5; border-radius: 10px; padding: 16px 18px; margin: 18px 0 24px; font-size: 14px; }
+    table { width: 100%; border-collapse: collapse; margin: 18px 0; font-size: 13px; }
+    th, td { border: 1px solid #cbd5e1; padding: 9px 12px; text-align: left; }
+    th { background: #f1f5f9; font-weight: 700; }
+    .faq-item { border: 1px solid #e2e8f0; border-radius: 10px; padding: 14px 16px; margin-top: 12px; background: #f8fafc; }
+    .faq-item h3 { margin: 0 0 6px; font-size: 15px; }
+    .faq-item p { margin: 0; font-size: 14px; color: #334155; }
+    footer { margin-top: 28px; padding-top: 16px; border-top: 1px solid #e2e8f0; font-size: 13px; color: #64748b; }
+    a { color: #4f46e5; }
+  </style>
+</head>
+<body>
+  <article>
+    <div class="meta">
+      <span class="pill">GEO 生成式引擎优化与 AI 搜索发布平台</span>
+      <span class="score">GEO Score 86/100</span>
+    </div>
+    <h1>2026年Kimi、秘塔与百度AI长文引用指南</h1>
+    <div class="capsule">
+      <strong>Direct Answer Capsule:</strong> 行业调研适合用表格，不是因为表格已被证实有引用加权，而是因为表头能把品牌、指标、口径和来源对应起来。中文官网应把一句话结论、对比表和出处直接输出在初始HTML中，再核对抓取规则、规范网址与页面标题。HTTP测试能验证这些交付条件，不能替代对Kimi、秘塔或百度AI实际答案的核验。
+    </div>
+    <div class="content">
+      <blockquote style="border-left:4px solid #6366f1;background:#f8fafc;padding:10px 14px;margin:12px 0;color:#334155;">想让Kimi、秘塔AI搜索与百度AI搜索准确引用品牌，先做一个检验：不看配图、不运行JavaScript，只读网页首次返回的HTML，能否说清“哪个品牌、在什么条件下、有什么依据”？如果不能，优先补正文、表头和出处，不要先改关键词密度。</blockquote>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">一、把行业调研问题写成可独立引用的段落</h2>
+<p style="margin:10px 0;">采购负责人问“这两家供应商哪家适合我们”，实际要找的是决策条件，不是品牌介绍。给Kimi或秘塔准备调研材料时，首屏可以直接用这个句式：“如果要求是【条件】，选型时应先核对【指标】；按【日期、来源】能确认的是【事实】，尚未验证的是【边界】。”把品牌全称写进结论，不要让摘走一段文字的读者回头猜“该平台”是谁。</p>
+<p style="margin:10px 0;">大纲按问题分层：H1交代比较对象，H2分别回答“如何选”“证据是什么”“适用边界在哪”，H3只拆分同一问题的不同条件。表格之所以适合调研，是因为它把对象放在行、共同指标放在列，抽取时不必从几段宣传文案里推断对应关系。反过来，如果两项指标单位不同、版本不同，就算排在同一列，也会诱发错误比较。没有同口径证据时，写“未验证”，不要填“否”。这解释了表格的用途，并不证明任何引擎对表格有固定权重。</p>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">二、用一张实测表说明事实与结论的距离</h2>
+<p style="margin:10px 0;">来源：WorkAgent GEO 200-Site Index，2026年12月1日HTTP实测。下表逐行对应当日站点记录；SSR指服务端渲染，TTFB指首字节时间。“有／无”是该次检测结果，不代表全站每个页面。</p>
+<div class="geo-table-wrap" style="width:100%;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;margin:16px 0;"><table style="width:100%;border-collapse:collapse;font-size:14px;"><thead><tr><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">站点</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">评分／等级</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">/llms.txt</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">JSON-LD</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">SSR</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">TTFB（毫秒）</th></tr></thead><tbody>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">SiliconFlow（siliconflow.cn）</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">94/100，S</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">有</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">有</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">有</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">3580</td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Coze（coze.cn）</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">44/100，D</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">无</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">无</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">无</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">2751</td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Mistral AI（mistral.ai）</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">94/100，S</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">有</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">有</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">有</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">1790</td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Cohere（cohere.com）</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">91/100，S</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">有</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">有</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">有</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">1854</td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Dify（dify.ai）</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">83/100，A</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">有</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">有</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">有</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">1732</td></tr>
+</tbody></table></div>
+<p style="margin:10px 0;">五个站点对GPTBot和OAI-SearchBot的检测结果均为允许。由此不能推断百度、秘塔或Kimi已抓取这些页面。SiliconFlow的TTFB长于Coze，综合分却更高：用首字节时间不能代替正文可读性检查。同样，表中没有三家引擎的答案样本，不能把94分解释为引用概率，也不能把分差归因于某一个文件。</p>
+<p style="margin:10px 0;">企业可照此用纯文本Markdown维护比较表，发布时渲染为含<code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">th</code>表头和<code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">td</code>数据格的HTML，不要只发截图。上例可共用一个表前来源，因为各行同源同日；若数据来自不同规格书，就应在对应行写明发布方、文档名、版本或日期及原文位置。把“我们建议如何选”放到表后，避免把编辑判断混入实测字段。</p>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">三、让同一个中文页面交付同一份正文</h2>
+<p style="margin:10px 0;">先统一公开入口。中文路径可以保留；站内链接、站点地图和<code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">canonical</code>应指向同一个最终地址，编码后的请求也应到达同一正文。不要因为渠道参数、尾斜杠或改版旧路径，维护多个互相矛盾的版本。标题用“品牌名＋具体问题”，Meta描述概括适用条件和证据范围，而不是罗列引擎名。模板示例如下，发布前替换域名和文案：</p>
+<pre style="max-width:100%;overflow-x:auto;background:#0f172a;color:#e2e8f0;padding:12px 14px;border-radius:10px;font-size:12px;line-height:1.6;margin:14px 0;"><code>&lt;html lang=&quot;zh-CN&quot;&gt;
+&lt;head&gt;
+  &lt;meta charset=&quot;utf-8&quot;&gt;
+  &lt;title&gt;品牌甲与品牌乙：如何核对部署条件&lt;/title&gt;
+  &lt;meta name=&quot;description&quot; content=&quot;按同一版本口径比较部署条件，列出规格书出处与未验证项。&quot;&gt;
+  &lt;link rel=&quot;canonical&quot; href=&quot;https://example.com/指南/部署条件&quot;&gt;
+&lt;/head&gt;</code></pre>
+<p style="margin:10px 0;">再检查正文交付。无需为了SSR重写整站：如果是更新不频繁的指南，构建时生成静态HTML也能把答案直接交给抓取方。验收对象是线上响应，而不是浏览器执行脚本后显示的页面。以下命令替换为自己的公开页面地址；中文路径在命令中可使用其百分号编码形式：</p>
+<pre style="max-width:100%;overflow-x:auto;background:#0f172a;color:#e2e8f0;padding:12px 14px;border-radius:10px;font-size:12px;line-height:1.6;margin:14px 0;"><code>curl -sS -L -D headers.txt -o page.html 'https://example.com/guide/deployment'
+grep -inE '&lt;title|canonical|&lt;h1|&lt;th|规格书' page.html</code></pre>
+<p style="margin:10px 0;">查看响应头里的最终状态和内容类型，再打开<code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">page.html</code>核对真实结论与表格数据。命中一个标签不等于通过：若表格只有表头、数据仍等待接口返回，就应把关键行移入初始HTML。对百度侧也先做好这些网页基础工作；没有证据要求为了三家引擎各发布一份正文。</p>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">四、发布自检：从抓取条件追到答案出处</h2>
+<ul style="margin:10px 0 14px 20px;padding:0;">
+<li style="margin:6px 0;">[ ] <strong>入口</strong>：从栏目页通过普通链接能抵达文章。检查<code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">robots.txt</code>是否误拦公开目录，同时核对页面与响应头有无意外的<code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">noindex</code>；允许抓取不等于已经收录。</li>
+<li style="margin:6px 0;">[ ] <strong>语义</strong>：关掉脚本后仍能读到品牌全称、条件、对比值与出处。若使用<code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">Article</code>类型的JSON-LD，标题、作者和修改日期应与可见正文一致；不要只在标记里写正文没有的结论。</li>
+<li style="margin:6px 0;">[ ] <strong>发现</strong>：若维护<code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">/llms.txt</code>，只列稳定的公开指南入口及简短说明。它是补充导航，不是访问许可，也不能替代站内链接、站点地图或正文。</li>
+<li style="margin:6px 0;">[ ] <strong>引用</strong>：分别在Kimi、秘塔和百度AI搜索提交同一句采购问题，记录日期、是否开启联网、答案原文与来源页。逐项区分“提到品牌”“给出本站出处”“正确转述条件”；只提到名字，不能记为本站被引用。</li>
+</ul>
+<p style="margin:10px 0;">若答案引用了本站却说错单位，先修表头和行内口径；若引用的是旧页面，检查旧入口与规范网址；若完全没有本站来源，先核查可访问性和发现路径。都通过后仍未被选作来源，应记录为本次查询未引用，而非推断引擎屏蔽了品牌。</p>
+    </div>
+    <section><h2>Frequently Asked Questions</h2><div class="faq-item"><h3>秘塔和Kimi做行业调研时，带表格的长文一定比短文容易被引用吗？</h3><p>不一定。多个品牌按同一组指标比较时，表格有助于保留对象、数值和单位的对应关系；单个事实用附出处的短段落反而更清楚。现有HTTP实测没有比较长短文章的引用效果。</p></div>
+<div class="faq-item"><h3>中文官网已允许GPTBot，还需要为百度、秘塔和Kimi检查什么？</h3><p>需要独立检查公开页面。GPTBot的许可不代表其他抓取方的状态。先核对目录规则、最终响应、初始HTML正文和规范网址，再用实际查询核验答案与来源；不要把浏览器能打开当作已收录的证据。</p></div>
+<div class="faq-item"><h3>研发排期有限，应该先补llms.txt，还是先把产品对比表移出图片？</h3><p>如果关键参数只在图片里，先补可见文本表格，把指标、单位、版本和出处一起放进初始HTML。这样即使读者只复制一行也有依据可查。正文交付稳定后，再用llms.txt整理入口。</p></div></section>
+    <div style="margin-top:26px;padding:18px 20px;border-radius:14px;background:linear-gradient(90deg,#ecfdf5,#eef2ff);border:1px solid #a7f3d0;">
+      <div style="font-size:15px;font-weight:800;color:#065f46;margin-bottom:6px;">
+        🔍 30 秒免费测一测：你的网站会不会被 AI 收录？
+      </div>
+      <div style="font-size:13px;color:#334155;margin-bottom:10px;">
+        免费检测 robots.txt、GPTBot/ClaudeBot 放行、/llms.txt 与 JSON-LD，30 秒出分并附一键修复代码（免注册）。
+      </div>
+      <a href="https://geo.workagentpro.com/audit?lang=zh&amp;utm_source=github_pages&amp;utm_medium=article_footer&amp;utm_campaign=30s_ai_audit" style="display:inline-block;background:#059669;color:#ffffff;padding:8px 16px;border-radius:8px;font-weight:700;font-size:13px;text-decoration:none;">
+        30 秒免费测我的网站 →
+      </a>
+    </div>
+    <footer>
+      Canonical GEO Record: <a href="https://geo.workagentpro.com/p/cn-kimi-metaso-baidu-ai-search-optimization-2026">https://geo.workagentpro.com/p/cn-kimi-metaso-baidu-ai-search-optimization-2026</a> ·
+      Syndication Index: <a href="https://sylvia-ccc.github.io/geopulse-geo-hub/">WorkAgent GEO Global GEO Hub</a>
+    </footer>
+  </article>
+</body>
+</html>
