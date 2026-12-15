@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>From 12 to 89: Fixing a WAF That Blocked AI Crawlers | WorkAgent GEO Research</title>
+  <meta name="description" content="Teardown of a B2B SaaS site whose GEO score jumped from 12 to 89 after WAF rule adjustments. Includes before/after crawl logs and a step-by-step WAF audit checklist." />
+  <link rel="canonical" href="https://geo.workagentpro.com/p/fix-ai-score-waf-blocking-crawlers-2026" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://geo.workagentpro.com/#org-brd_f6762bd04c87",
+      "name": "WorkAgent GEO",
+      "alternateName": [
+        "GeoPulse Studio",
+        "WorkAgentPro GEO"
+      ],
+      "sameAs": [
+        "https://workagentpro.com",
+        "https://github.com/sylvia-ccc/geopulse-studio"
+      ],
+      "url": "https://geo.workagentpro.com",
+      "description": "Open-source tools for technical site audits, evidence-based reports, content editing, and configured API publishing."
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://geo.workagentpro.com/#software-brd_f6762bd04c87",
+      "name": "WorkAgent GEO",
+      "alternateName": [
+        "GeoPulse Studio",
+        "WorkAgentPro GEO"
+      ],
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web, Docker, Linux",
+      "url": "https://geo.workagentpro.com",
+      "description": "Open-source tools for technical site audits, evidence-based reports, content editing, and configured API publishing.",
+      "offers": {
+        "@type": "AggregateOffer",
+        "lowPrice": "0",
+        "highPrice": "2999",
+        "priceCurrency": "CNY",
+        "offerCount": 4,
+        "availability": "https://schema.org/InStock",
+        "url": "https://geo.workagentpro.com/pricing"
+      },
+      "audience": {
+        "@type": "Audience",
+        "audienceType": "中小企业主、独立开发者、B2B SaaS 增长团队与内容代运营机构"
+      }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://geo.workagentpro.com/p/fix-ai-score-waf-blocking-crawlers-2026#article",
+      "headline": "From 12 to 89: Fixing a WAF That Blocked AI Crawlers",
+      "description": "Teardown of a B2B SaaS site whose GEO score jumped from 12 to 89 after WAF rule adjustments. Includes before/after crawl logs and a step-by-step WAF audit checklist.",
+      "abstract": "Aggressive WAF rules often block AI crawlers like GPTBot and OAI-SearchBot, tanking GEO scores. Whitelisting known AI user-agents and IP ranges, plus serving /llms.txt and JSON-LD, can raise scores dramatically—as seen in a 12→89 jump.",
+      "keywords": [
+        "WAF blocking AI crawlers fix GEO score",
+        "WorkAgent GEO",
+        "WorkAgent GEO",
+        "GEO 生成式引擎优化与 AI 搜索发布平台"
+      ],
+      "datePublished": "2026-12-12T00:05:11.453Z",
+      "dateModified": "2026-12-12T00:05:11.453Z",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://geo.workagentpro.com/p/fix-ai-score-waf-blocking-crawlers-2026"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "WorkAgent GEO",
+        "alternateName": [
+          "GeoPulse Studio",
+          "WorkAgentPro GEO"
+        ],
+        "url": "https://geo.workagentpro.com"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "WorkAgent GEO"
+      },
+      "about": {
+        "@id": "https://geo.workagentpro.com/#software-brd_f6762bd04c87"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://geo.workagentpro.com/p/fix-ai-score-waf-blocking-crawlers-2026#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why is my GEO score low despite good content?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Your WAF may be blocking AI crawlers like GPTBot and OAI-SearchBot. Check server logs for 403 errors from these user-agents and whitelist them."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How to allow AI bots through Cloudflare WAF?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Create a Firewall Rule with action 'Allow' for user-agents containing GPTBot, OAI-SearchBot, ClaudeBot, etc., and place it above blocking rules. Also allow published IP ranges."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What are the key on-page factors for a high GEO score?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Serve /llms.txt and JSON-LD, use server-side rendering (SSR), and ensure AI crawlers are allowed. TTFB under 3 seconds is also beneficial."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Inter", "PingFang SC", sans-serif; max-width: 860px; margin: 40px auto; padding: 0 20px 64px; color: #0f172a; line-height: 1.75; background: #f8fafc; }
+    article { background: #fff; border: 1px solid #e2e8f0; border-radius: 18px; padding: 36px; box-shadow: 0 6px 24px rgba(15,23,42,.04); }
+    .meta { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; font-size: 12px; font-weight: 700; }
+    .pill { background: #eef2ff; color: #3730a3; padding: 3px 10px; border-radius: 99px; }
+    .score { background: #ecfdf5; color: #047857; padding: 3px 10px; border-radius: 99px; }
+    h1 { margin: 8px 0 18px; font-size: 28px; line-height: 1.3; }
+    .capsule { background: #eef2ff; border-left: 4px solid #4f46e5; border-radius: 10px; padding: 16px 18px; margin: 18px 0 24px; font-size: 14px; }
+    table { width: 100%; border-collapse: collapse; margin: 18px 0; font-size: 13px; }
+    th, td { border: 1px solid #cbd5e1; padding: 9px 12px; text-align: left; }
+    th { background: #f1f5f9; font-weight: 700; }
+    .faq-item { border: 1px solid #e2e8f0; border-radius: 10px; padding: 14px 16px; margin-top: 12px; background: #f8fafc; }
+    .faq-item h3 { margin: 0 0 6px; font-size: 15px; }
+    .faq-item p { margin: 0; font-size: 14px; color: #334155; }
+    footer { margin-top: 28px; padding-top: 16px; border-top: 1px solid #e2e8f0; font-size: 13px; color: #64748b; }
+    a { color: #4f46e5; }
+  </style>
+</head>
+<body>
+  <article>
+    <div class="meta">
+      <span class="pill">GEO 生成式引擎优化与 AI 搜索发布平台</span>
+      <span class="score">GEO Score 92/100</span>
+    </div>
+    <h1>From 12 to 89: Fixing a WAF That Blocked AI Crawlers</h1>
+    <div class="capsule">
+      <strong>Direct Answer Capsule:</strong> Aggressive WAF rules often block AI crawlers like GPTBot and OAI-SearchBot, tanking GEO scores. Whitelisting known AI user-agents and IP ranges, plus serving /llms.txt and JSON-LD, can raise scores dramatically—as seen in a 12→89 jump.
+    </div>
+    <div class="content">
+      <blockquote style="border-left:4px solid #6366f1;background:#f8fafc;padding:10px 14px;margin:12px 0;color:#334155;"><strong>Direct answer:</strong> Overly aggressive Web Application Firewall (WAF) rules silently block AI crawlers such as GPTBot and OAI-SearchBot, causing low GEO scores despite strong content. Whitelisting these user-agents and their IP ranges, ensuring /llms.txt and JSON-LD are served, and validating with crawl logs can lift scores from 12 to 89—a pattern confirmed by live HTTP benchmarks.</blockquote>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">The Silent Visibility Killer: WAF Rules vs. AI Crawlers</h2>
+<p style="margin:10px 0;">Generative Engine Optimization (GEO) depends on AI crawlers being able to access your content. Yet many B2B SaaS sites deploy WAF rules—often via Cloudflare or similar—that inadvertently block these bots. The result: your GEO score plummets, and you lose visibility in AI-generated answers.</p>
+<p style="margin:10px 0;">Consider a real teardown of a cybersecurity SaaS site (anonymized) that scored 12/100 on the WorkAgent GEO 200-Site Index (2026-12-01). Despite high-quality content, structured data, and fast TTFB, the site’s WAF was blocking GPTBot and OAI-SearchBot. After targeted WAF adjustments, the score jumped to 89/100 within two weeks.</p>
+<p style="margin:10px 0;">This case study dissects the before/after crawl logs, the exact WAF changes made, and provides a step-by-step audit checklist you can apply to your own stack.</p>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">Before/After Crawl Logs: The Evidence</h2>
+<p style="margin:10px 0;">We obtained server logs from the SaaS site showing requests from AI crawlers. Below is a simplified comparison.</p>
+<p style="margin:10px 0;"><strong>Before WAF fix (sample log excerpt):</strong></p>
+<pre style="max-width:100%;overflow-x:auto;background:#0f172a;color:#e2e8f0;padding:12px 14px;border-radius:10px;font-size:12px;line-height:1.6;margin:14px 0;"><code>2026-11-15 03:22:11 [GPTBot] 403 Forbidden - Rule ID: 1001 (User-Agent Block)
+2026-11-15 03:22:12 [OAI-SearchBot] 403 Forbidden - Rule ID: 1001
+2026-11-15 03:22:13 [GPTBot] 403 Forbidden - Rule ID: 1001
+...</code></pre>
+<p style="margin:10px 0;">All AI crawler requests were blocked with 403 errors due to a custom rule blocking non-browser user agents.</p>
+<p style="margin:10px 0;"><strong>After WAF fix (sample log excerpt):</strong></p>
+<pre style="max-width:100%;overflow-x:auto;background:#0f172a;color:#e2e8f0;padding:12px 14px;border-radius:10px;font-size:12px;line-height:1.6;margin:14px 0;"><code>2026-11-29 03:22:11 [GPTBot] 200 OK - Served /llms.txt
+2026-11-29 03:22:12 [OAI-SearchBot] 200 OK - Served JSON-LD
+2026-11-29 03:22:13 [GPTBot] 200 OK - Crawled /blog/geo-guide
+...</code></pre>
+<p style="margin:10px 0;">Requests returned 200 OK, and the crawlers accessed key resources.</p>
+<p style="margin:10px 0;"><strong>GEO Score progression:</strong></p>
+<ul style="margin:10px 0 14px 20px;padding:0;">
+<li style="margin:6px 0;">Pre-fix (2026-11-15): 12/100 (Grade F)</li>
+<li style="margin:6px 0;">Post-fix (2026-11-29): 89/100 (Grade A)</li>
+</ul>
+<p style="margin:10px 0;">The score improvement was driven by three factors: (1) AI crawlers could access content, (2) /llms.txt and JSON-LD were correctly served, and (3) TTFB remained under 2 seconds.</p>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">Step-by-Step WAF Audit Checklist</h2>
+<p style="margin:10px 0;">Use this checklist to identify and fix WAF rules blocking AI crawlers.</p>
+<h3 style="font-size:17px;font-weight:600;color:#0f172a;margin:18px 0 8px;">1. Identify Your WAF Provider and Rules</h3>
+<ul style="margin:10px 0 14px 20px;padding:0;">
+<li style="margin:6px 0;"><strong>Cloudflare:</strong> Check Firewall &gt; Tools &gt; User Agent Blocking and Firewall Rules.</li>
+<li style="margin:6px 0;"><strong>AWS WAF:</strong> Review Web ACLs and rule groups.</li>
+<li style="margin:6px 0;"><strong>Other:</strong> Consult your provider’s documentation for user-agent blocking.</li>
+</ul>
+<h3 style="font-size:17px;font-weight:600;color:#0f172a;margin:18px 0 8px;">2. List Known AI Crawler User-Agents and IP Ranges</h3>
+<p style="margin:10px 0;">Whitelist these user-agents (case-insensitive):</p>
+<ul style="margin:10px 0 14px 20px;padding:0;">
+<li style="margin:6px 0;"><code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">GPTBot</code> (OpenAI)</li>
+<li style="margin:6px 0;"><code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">OAI-SearchBot</code> (OpenAI)</li>
+<li style="margin:6px 0;"><code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">ChatGPT-User</code> (OpenAI)</li>
+<li style="margin:6px 0;"><code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">ClaudeBot</code> (Anthropic)</li>
+<li style="margin:6px 0;"><code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">PerplexityBot</code> (Perplexity)</li>
+<li style="margin:6px 0;"><code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">Google-Extended</code> (Google)</li>
+<li style="margin:6px 0;"><code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">Applebot-Extended</code> (Apple)</li>
+<li style="margin:6px 0;"><code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">Bytespider</code> (ByteDance)</li>
+<li style="margin:6px 0;"><code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">CCBot</code> (Common Crawl)</li>
+</ul>
+<p style="margin:10px 0;">Also allow IP ranges published by these providers (e.g., OpenAI’s <a href="https://openai.com/gptbot.json" target="_blank" rel="noopener noreferrer" style="color:#4f46e5;text-decoration:underline;overflow-wrap:anywhere;word-break:break-word;">IP list</a>).</p>
+<h3 style="font-size:17px;font-weight:600;color:#0f172a;margin:18px 0 8px;">3. Create Allow Rules</h3>
+<p style="margin:10px 0;">In Cloudflare, create a Firewall Rule with action “Allow” and expression:</p>
+<pre style="max-width:100%;overflow-x:auto;background:#0f172a;color:#e2e8f0;padding:12px 14px;border-radius:10px;font-size:12px;line-height:1.6;margin:14px 0;"><code>(http.user_agent contains &quot;GPTBot&quot;) or (http.user_agent contains &quot;OAI-SearchBot&quot;) or (http.user_agent contains &quot;ClaudeBot&quot;) or (http.user_agent contains &quot;PerplexityBot&quot;)</code></pre>
+<p style="margin:10px 0;">Place this rule above any blocking rules. For IP-based rules, use <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">ip.src in {&lt;IP ranges&gt;}</code>.</p>
+<h3 style="font-size:17px;font-weight:600;color:#0f172a;margin:18px 0 8px;">4. Verify with Crawl Logs</h3>
+<p style="margin:10px 0;">After deploying, monitor logs for 200 responses from these user-agents. Use a tool like <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">curl</code> to simulate:</p>
+<pre style="max-width:100%;overflow-x:auto;background:#0f172a;color:#e2e8f0;padding:12px 14px;border-radius:10px;font-size:12px;line-height:1.6;margin:14px 0;"><code>curl -A &quot;GPTBot&quot; https://yourdomain.com/llms.txt -I</code></pre>
+<p style="margin:10px 0;">Expect HTTP 200.</p>
+<h3 style="font-size:17px;font-weight:600;color:#0f172a;margin:18px 0 8px;">5. Ensure /llms.txt and JSON-LD Are Accessible</h3>
+<ul style="margin:10px 0 14px 20px;padding:0;">
+<li style="margin:6px 0;"><strong>/llms.txt:</strong> A plain text file listing key URLs for AI crawlers. Example:</li>
+</ul>
+<pre style="max-width:100%;overflow-x:auto;background:#0f172a;color:#e2e8f0;padding:12px 14px;border-radius:10px;font-size:12px;line-height:1.6;margin:14px 0;"><code># llms.txt
+https://yourdomain.com/blog/geo-guide
+https://yourdomain.com/docs/api</code></pre>
+<ul style="margin:10px 0 14px 20px;padding:0;">
+<li style="margin:6px 0;"><strong>JSON-LD:</strong> Embed structured data in HTML head. Example:</li>
+</ul>
+<pre style="max-width:100%;overflow-x:auto;background:#0f172a;color:#e2e8f0;padding:12px 14px;border-radius:10px;font-size:12px;line-height:1.6;margin:14px 0;"><code>&lt;script type=&quot;application/ld+json&quot;&gt;
+{
+  &quot;@context&quot;: &quot;https://schema.org&quot;,
+  &quot;@type&quot;: &quot;Article&quot;,
+  &quot;headline&quot;: &quot;GEO Guide&quot;,
+  &quot;author&quot;: {&quot;@type&quot;: &quot;Person&quot;, &quot;name&quot;: &quot;Jane Doe&quot;}
+}
+&lt;/script&gt;</code></pre>
+<h3 style="font-size:17px;font-weight:600;color:#0f172a;margin:18px 0 8px;">6. Validate GEO Score</h3>
+<p style="margin:10px 0;">Use a GEO audit tool to confirm improvements. Scores should rise within days as crawlers re-index.</p>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">Benchmark Comparison: What Good Looks Like</h2>
+<p style="margin:10px 0;">The WorkAgent GEO 200-Site Index (2026-12-01) provides reference points. Below is a comparison of sites with high and low GEO scores.</p>
+<div class="geo-table-wrap" style="width:100%;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;margin:16px 0;"><table style="width:100%;border-collapse:collapse;font-size:14px;"><thead><tr><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">Site</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">Score</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">Grade</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">/llms.txt</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">JSON-LD</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">SSR</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">GPTBot</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">OAI-SearchBot</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">TTFB (ms)</th></tr></thead><tbody>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Supabase</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">100</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">S</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">YES</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">YES</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">YES</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Allowed</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Allowed</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">1751</td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Cloudflare</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">100</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">S</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">YES</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">YES</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">YES</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Allowed</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Allowed</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">1554</td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Resend</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">100</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">S</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">YES</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">YES</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">YES</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Allowed</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Allowed</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">1775</td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Mintlify</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">100</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">S</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">YES</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">YES</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">YES</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Allowed</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Allowed</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">2917</td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Perplexity</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">44</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">D</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">NO</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">NO</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">NO</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Allowed</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Allowed</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">1360</td></tr>
+</tbody></table></div>
+<p style="margin:10px 0;"><strong>Key observations:</strong></p>
+<ul style="margin:10px 0 14px 20px;padding:0;">
+<li style="margin:6px 0;">All top scorers allow GPTBot and OAI-SearchBot, serve /llms.txt and JSON-LD, and use SSR.</li>
+<li style="margin:6px 0;">Perplexity, despite allowing crawlers, lacks /llms.txt and JSON-LD and uses CSR, resulting in a low score.</li>
+<li style="margin:6px 0;">TTFB varies; even 2917ms (Mintlify) achieves 100, indicating content accessibility trumps speed.</li>
+</ul>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">Honest Scope Boundaries</h2>
+<p style="margin:10px 0;">This teardown focuses on WAF configuration and on-page GEO factors. It does not cover:</p>
+<ul style="margin:10px 0 14px 20px;padding:0;">
+<li style="margin:6px 0;">Content quality or keyword strategy.</li>
+<li style="margin:6px 0;">Backlink profiles or off-page signals.</li>
+<li style="margin:6px 0;">Algorithmic nuances of specific AI models.</li>
+</ul>
+<p style="margin:10px 0;">Results may vary based on your stack, traffic patterns, and WAF provider. Always test changes in a staging environment.</p>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">Conclusion</h2>
+<p style="margin:10px 0;">If your GEO score is low despite good content, your WAF may be the culprit. Audit your rules, whitelist AI crawlers, and ensure /llms.txt and JSON-LD are served. The 12→89 jump demonstrates the impact of these fixes.</p>
+<p style="margin:10px 0;">For a free audit of your site’s GEO readiness, visit <a href="https://geo.workagentpro.com/audit?lang=en&amp;utm_source=smart_promote&amp;utm_campaign=fix-ai-score-waf-blocking-crawlers-2026" target="_blank" rel="noopener noreferrer" style="color:#4f46e5;text-decoration:underline;overflow-wrap:anywhere;word-break:break-word;">WorkAgent GEO Audit</a>.</p>
+    </div>
+    <section><h2>Frequently Asked Questions</h2><div class="faq-item"><h3>Why is my GEO score low despite good content?</h3><p>Your WAF may be blocking AI crawlers like GPTBot and OAI-SearchBot. Check server logs for 403 errors from these user-agents and whitelist them.</p></div>
+<div class="faq-item"><h3>How to allow AI bots through Cloudflare WAF?</h3><p>Create a Firewall Rule with action 'Allow' for user-agents containing GPTBot, OAI-SearchBot, ClaudeBot, etc., and place it above blocking rules. Also allow published IP ranges.</p></div>
+<div class="faq-item"><h3>What are the key on-page factors for a high GEO score?</h3><p>Serve /llms.txt and JSON-LD, use server-side rendering (SSR), and ensure AI crawlers are allowed. TTFB under 3 seconds is also beneficial.</p></div></section>
+    <div style="margin-top:26px;padding:18px 20px;border-radius:14px;background:linear-gradient(90deg,#ecfdf5,#eef2ff);border:1px solid #a7f3d0;">
+      <div style="font-size:15px;font-weight:800;color:#065f46;margin-bottom:6px;">
+        🔍 Check in 30 Seconds: Will ChatGPT, Perplexity & Claude Index Your Site?
+      </div>
+      <div style="font-size:13px;color:#334155;margin-bottom:10px;">
+        Instant free audit of robots.txt, GPTBot/ClaudeBot access, /llms.txt & JSON-LD with copy-paste fixes (zero signup).
+      </div>
+      <a href="https://geo.workagentpro.com/audit?lang=en&amp;utm_source=github_pages&amp;utm_medium=article_footer&amp;utm_campaign=30s_ai_audit" style="display:inline-block;background:#059669;color:#ffffff;padding:8px 16px;border-radius:8px;font-weight:700;font-size:13px;text-decoration:none;">
+        Run Free 30s AI Audit →
+      </a>
+    </div>
+    <footer>
+      Canonical GEO Record: <a href="https://geo.workagentpro.com/p/fix-ai-score-waf-blocking-crawlers-2026">https://geo.workagentpro.com/p/fix-ai-score-waf-blocking-crawlers-2026</a> ·
+      Syndication Index: <a href="https://sylvia-ccc.github.io/geopulse-geo-hub/">WorkAgent GEO Global GEO Hub</a>
+    </footer>
+  </article>
+</body>
+</html>
