@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WordPress GEO Checklist for Consumer DTC Sites (2026) | WorkAgent GEO Research</title>
+  <meta name="description" content="A concrete WordPress GEO playbook for consumer DTC sites: ship /llms.txt, raw SSR JSON-LD, and robots.txt rules without hurting Core Web Vitals, with curl verification." />
+  <link rel="canonical" href="https://geo.workagentpro.com/p/en-stack-wordpress-consumer-dtc-llms-2026" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://geo.workagentpro.com/#org-brd_f6762bd04c87",
+      "name": "WorkAgent GEO",
+      "alternateName": [
+        "GeoPulse Studio",
+        "WorkAgentPro GEO"
+      ],
+      "sameAs": [
+        "https://workagentpro.com",
+        "https://github.com/sylvia-ccc/geopulse-studio"
+      ],
+      "url": "https://geo.workagentpro.com",
+      "description": "Open-source tools for technical site audits, evidence-based reports, content editing, and configured API publishing."
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://geo.workagentpro.com/#software-brd_f6762bd04c87",
+      "name": "WorkAgent GEO",
+      "alternateName": [
+        "GeoPulse Studio",
+        "WorkAgentPro GEO"
+      ],
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web, Docker, Linux",
+      "url": "https://geo.workagentpro.com",
+      "description": "Open-source tools for technical site audits, evidence-based reports, content editing, and configured API publishing.",
+      "offers": {
+        "@type": "AggregateOffer",
+        "lowPrice": "0",
+        "highPrice": "2999",
+        "priceCurrency": "CNY",
+        "offerCount": 4,
+        "availability": "https://schema.org/InStock",
+        "url": "https://geo.workagentpro.com/pricing"
+      },
+      "audience": {
+        "@type": "Audience",
+        "audienceType": "中小企业主、独立开发者、B2B SaaS 增长团队与内容代运营机构"
+      }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://geo.workagentpro.com/p/en-stack-wordpress-consumer-dtc-llms-2026#article",
+      "headline": "WordPress GEO Checklist for Consumer DTC Sites (2026)",
+      "description": "A concrete WordPress GEO playbook for consumer DTC sites: ship /llms.txt, raw SSR JSON-LD, and robots.txt rules without hurting Core Web Vitals, with curl verification.",
+      "abstract": "Ship /llms.txt as a static file, inject JSON-LD server-side via functions.php (not client JS), and explicitly allow GPTBot/OAI-SearchBot in robots.txt. Verify with curl; avoid plugin bloat to protect TTFB.",
+      "keywords": [
+        "WordPress llms.txt JSON-LD GEO consumer_dtc 2026",
+        "WorkAgent GEO",
+        "WorkAgent GEO",
+        "GEO 生成式引擎优化与 AI 搜索发布平台"
+      ],
+      "datePublished": "2026-12-15T03:05:14.735Z",
+      "dateModified": "2026-12-15T03:05:14.735Z",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://geo.workagentpro.com/p/en-stack-wordpress-consumer-dtc-llms-2026"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "WorkAgent GEO",
+        "alternateName": [
+          "GeoPulse Studio",
+          "WorkAgentPro GEO"
+        ],
+        "url": "https://geo.workagentpro.com"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "WorkAgent GEO"
+      },
+      "about": {
+        "@id": "https://geo.workagentpro.com/#software-brd_f6762bd04c87"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://geo.workagentpro.com/p/en-stack-wordpress-consumer-dtc-llms-2026#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How do I add /llms.txt to WordPress without a plugin?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Create a plain-text file named llms.txt in your WordPress root directory (same level as wp-config.php) and serve it statically. Verify with curl that it returns 200 text/plain. If your host blocks root writes, use an .htaccess or Nginx rule to alias /llms.txt to a file under wp-content/uploads/."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should JSON-LD be added via a plugin or functions.php?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Use an mu-plugin or functions.php hook that outputs JSON-LD in wp_head using data already loaded by WordPress or WooCommerce. Avoid client-side JavaScript injection, which is not server-rendered and may be ignored by AI crawlers. A well-configured SEO plugin can work, but check for duplicate schema."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does adding GEO artifacts hurt WordPress performance?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not if implemented correctly. A static /llms.txt bypasses PHP entirely, and server-side JSON-LD in wp_head adds negligible overhead when it uses existing product data. Avoid extra database queries or remote API calls in the schema hook, and cache HTML at the page level."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Inter", "PingFang SC", sans-serif; max-width: 860px; margin: 40px auto; padding: 0 20px 64px; color: #0f172a; line-height: 1.75; background: #f8fafc; }
+    article { background: #fff; border: 1px solid #e2e8f0; border-radius: 18px; padding: 36px; box-shadow: 0 6px 24px rgba(15,23,42,.04); }
+    .meta { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; font-size: 12px; font-weight: 700; }
+    .pill { background: #eef2ff; color: #3730a3; padding: 3px 10px; border-radius: 99px; }
+    .score { background: #ecfdf5; color: #047857; padding: 3px 10px; border-radius: 99px; }
+    h1 { margin: 8px 0 18px; font-size: 28px; line-height: 1.3; }
+    .capsule { background: #eef2ff; border-left: 4px solid #4f46e5; border-radius: 10px; padding: 16px 18px; margin: 18px 0 24px; font-size: 14px; }
+    table { width: 100%; border-collapse: collapse; margin: 18px 0; font-size: 13px; }
+    th, td { border: 1px solid #cbd5e1; padding: 9px 12px; text-align: left; }
+    th { background: #f1f5f9; font-weight: 700; }
+    .faq-item { border: 1px solid #e2e8f0; border-radius: 10px; padding: 14px 16px; margin-top: 12px; background: #f8fafc; }
+    .faq-item h3 { margin: 0 0 6px; font-size: 15px; }
+    .faq-item p { margin: 0; font-size: 14px; color: #334155; }
+    footer { margin-top: 28px; padding-top: 16px; border-top: 1px solid #e2e8f0; font-size: 13px; color: #64748b; }
+    a { color: #4f46e5; }
+  </style>
+</head>
+<body>
+  <article>
+    <div class="meta">
+      <span class="pill">GEO 生成式引擎优化与 AI 搜索发布平台</span>
+      <span class="score">GEO Score 90/100</span>
+    </div>
+    <h1>WordPress GEO Checklist for Consumer DTC Sites (2026)</h1>
+    <div class="capsule">
+      <strong>Direct Answer Capsule:</strong> Ship /llms.txt as a static file, inject JSON-LD server-side via functions.php (not client JS), and explicitly allow GPTBot/OAI-SearchBot in robots.txt. Verify with curl; avoid plugin bloat to protect TTFB.
+    </div>
+    <div class="content">
+      <blockquote style="border-left:4px solid #6366f1;background:#f8fafc;padding:10px 14px;margin:12px 0;color:#334155;"><strong>Direct answer:</strong> For consumer DTC WordPress sites in 2026, GEO readiness means three server-side artifacts: a static <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">/llms.txt</code> describing your catalog and policies, raw JSON-LD emitted in the initial HTML (not injected by client-side JavaScript), and explicit <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">robots.txt</code> allowances for <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">GPTBot</code> and <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">OAI-SearchBot</code>. Implement them with a lightweight mu-plugin or theme <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">functions.php</code> hooks, then verify with <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">curl -sI</code> and <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">curl -s</code>. Keep TTFB in check by avoiding heavy SEO plugins that add database queries on every request.</blockquote>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">Why consumer DTC sites need server-side GEO artifacts</h2>
+<p style="margin:10px 0;">AI answer engines and retrieval crawlers do not render your page the way a browser does. They fetch HTML, parse structured data, and may ignore JavaScript-rendered content. In the WorkAgent GEO 200-Site Index (measured 2026-12-01), sites scoring 100/100 (Grade S) — including Supabase, Cloudflare, Resend, and Mintlify — all shared four traits: <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">/llms.txt</code> present, JSON-LD present, server-side rendering (SSR) of that JSON-LD, and both <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">GPTBot</code> and <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">OAI-SearchBot</code> allowed in <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">robots.txt</code>. Their TTFB ranged from 1554 ms to 2917 ms, showing that GEO compliance does not require sub-second responses; it requires deterministic, crawlable HTML.</p>
+<p style="margin:10px 0;">By contrast, Perplexity scored 44/100 (Grade D) in the same index with <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">/llms.txt=NO</code>, <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">JSON-LD=NO</code>, and <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">SSR=NO</code>, despite allowing both bots and having a 1360 ms TTFB. The lesson for DTC teams: bot access alone is insufficient. You must publish the machine-readable context and ensure it is in the raw response.</p>
+<p style="margin:10px 0;">Consumer DTC sites have specific constraints: product catalogs change frequently, promotions and inventory states matter, and Core Web Vitals directly affect conversion. The checklist below is designed to add GEO artifacts without adding render-blocking work.</p>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">The WordPress GEO checklist (copy-paste ready)</h2>
+<h3 style="font-size:17px;font-weight:600;color:#0f172a;margin:18px 0 8px;">1. Publish <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">/llms.txt</code> as a static file</h3>
+<p style="margin:10px 0;"><code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">/llms.txt</code> is a plain-text index that tells LLM crawlers what your site is, what pages matter, and how to interpret your catalog. Serve it from the web root so it bypasses WordPress entirely — zero PHP overhead.</p>
+<p style="margin:10px 0;">Create <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">llms.txt</code> in your WordPress root (same directory as <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">wp-config.php</code>) with content like:</p>
+<pre style="max-width:100%;overflow-x:auto;background:#0f172a;color:#e2e8f0;padding:12px 14px;border-radius:10px;font-size:12px;line-height:1.6;margin:14px 0;"><code># Example DTC Store
+&gt; Consumer DTC brand selling [category]. Ships to US/EU. Prices in USD.
+
+## Key pages
+- /shop/: full product catalog
+- /about/: brand and sourcing
+- /shipping-returns/: policies
+- /faq/: customer questions
+
+## Product data
+- Structured product data is available as JSON-LD on each product page.
+- Prices and availability are updated server-side.
+
+## Crawling
+- GPTBot and OAI-SearchBot are allowed.
+- Do not crawl /cart/, /checkout/, or /my-account/.</code></pre>
+<p style="margin:10px 0;">If your host blocks dotfiles or root writes, add a rewrite rule in <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">.htaccess</code> (Apache) or an Nginx <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">location = /llms.txt</code> block pointing to a static file under <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">wp-content/uploads/</code>. Verify:</p>
+<pre style="max-width:100%;overflow-x:auto;background:#0f172a;color:#e2e8f0;padding:12px 14px;border-radius:10px;font-size:12px;line-height:1.6;margin:14px 0;"><code>curl -s -o /dev/null -w &quot;%{http_code} %{content_type}\n&quot; https://yourstore.com/llms.txt</code></pre>
+<p style="margin:10px 0;">Expect <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">200 text/plain</code>. A <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">404</code> or an HTML content type means WordPress or your CDN is intercepting the path.</p>
+<h3 style="font-size:17px;font-weight:600;color:#0f172a;margin:18px 0 8px;">2. Emit JSON-LD server-side via <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">functions.php</code></h3>
+<p style="margin:10px 0;">Do not rely on client-side JavaScript to inject schema. Use a small mu-plugin (<code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">wp-content/mu-plugins/geo-schema.php</code>) or <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">functions.php</code> hook. The example below outputs <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">Organization</code> and <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">WebSite</code> schema on the front page and <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">Product</code> schema on WooCommerce single-product pages, using data already loaded by WordPress.</p>
+<pre style="max-width:100%;overflow-x:auto;background:#0f172a;color:#e2e8f0;padding:12px 14px;border-radius:10px;font-size:12px;line-height:1.6;margin:14px 0;"><code>&lt;?php
+add_action('wp_head', function () {
+    if (is_front_page()) {
+        $schema = [
+            '@context' =&gt; 'https://schema.org',
+            '@type' =&gt; 'Organization',
+            'name' =&gt; get_bloginfo('name'),
+            'url' =&gt; home_url('/'),
+        ];
+        echo '&lt;script type=&quot;application/ld+json&quot;&gt;' . wp_json_encode($schema) . '&lt;/script&gt;';
+    }
+    if (function_exists('is_product') &amp;&amp; is_product()) {
+        global $product;
+        if ($product) {
+            $schema = [
+                '@context' =&gt; 'https://schema.org',
+                '@type' =&gt; 'Product',
+                'name' =&gt; $product-&gt;get_name(),
+                'sku' =&gt; $product-&gt;get_sku(),
+                'offers' =&gt; [
+                    '@type' =&gt; 'Offer',
+                    'price' =&gt; $product-&gt;get_price(),
+                    'priceCurrency' =&gt; get_woocommerce_currency(),
+                    'availability' =&gt; $product-&gt;is_in_stock()
+                        ? 'https://schema.org/InStock'
+                        : 'https://schema.org/OutOfStock',
+                ],
+            ];
+            echo '&lt;script type=&quot;application/ld+json&quot;&gt;' . wp_json_encode($schema) . '&lt;/script&gt;';
+        }
+    }
+});</code></pre>
+<p style="margin:10px 0;">This runs during HTML generation, so the JSON-LD is present in the raw response. It adds no extra database queries beyond what WooCommerce already performs on product pages. Verify:</p>
+<pre style="max-width:100%;overflow-x:auto;background:#0f172a;color:#e2e8f0;padding:12px 14px;border-radius:10px;font-size:12px;line-height:1.6;margin:14px 0;"><code>curl -s https://yourstore.com/product/example/ | grep -o 'application/ld+json'</code></pre>
+<p style="margin:10px 0;">If the string appears, the schema is server-rendered. If it only appears after JavaScript execution, you are not SSR-compliant.</p>
+<h3 style="font-size:17px;font-weight:600;color:#0f172a;margin:18px 0 8px;">3. Configure <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">robots.txt</code> for AI crawlers</h3>
+<p style="margin:10px 0;">WordPress generates a virtual <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">robots.txt</code>. Override it with a physical file or the <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">robots_txt</code> filter. Explicitly allow <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">GPTBot</code> and <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">OAI-SearchBot</code>, and block cart/checkout paths to avoid crawling transactional pages.</p>
+<pre style="max-width:100%;overflow-x:auto;background:#0f172a;color:#e2e8f0;padding:12px 14px;border-radius:10px;font-size:12px;line-height:1.6;margin:14px 0;"><code>User-agent: *
+Disallow: /cart/
+Disallow: /checkout/
+Disallow: /my-account/
+
+User-agent: GPTBot
+Allow: /
+Disallow: /cart/
+Disallow: /checkout/
+
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /cart/
+Disallow: /checkout/</code></pre>
+<p style="margin:10px 0;">Verify:</p>
+<pre style="max-width:100%;overflow-x:auto;background:#0f172a;color:#e2e8f0;padding:12px 14px;border-radius:10px;font-size:12px;line-height:1.6;margin:14px 0;"><code>curl -s https://yourstore.com/robots.txt | grep -E &quot;GPTBot|OAI-SearchBot&quot;</code></pre>
+<p style="margin:10px 0;">Both user agents should appear with <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">Allow: /</code>. If your CDN or WAF injects its own <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">robots.txt</code>, confirm the final response, not the WordPress admin view.</p>
+<h3 style="font-size:17px;font-weight:600;color:#0f172a;margin:18px 0 8px;">4. Protect TTFB and Core Web Vitals</h3>
+<p style="margin:10px 0;">GEO artifacts should not degrade performance. Follow these rules:</p>
+<ul style="margin:10px 0 14px 20px;padding:0;">
+<li style="margin:6px 0;">Serve <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">/llms.txt</code> as a static file, not through WordPress.</li>
+<li style="margin:6px 0;">Emit JSON-LD in <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">wp_head</code> using data already available; avoid <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">get_post_meta</code> loops or remote API calls.</li>
+<li style="margin:6px 0;">Do not install a second SEO plugin if your theme already outputs schema; duplicate JSON-LD confuses parsers.</li>
+<li style="margin:6px 0;">Cache HTML at the page level (CDN or WordPress object cache) so the schema is part of the cached response.</li>
+<li style="margin:6px 0;">Measure TTFB before and after with <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">curl -s -o /dev/null -w &quot;%{time_starttransfer}\n&quot; https://yourstore.com/</code>.</li>
+</ul>
+<p style="margin:10px 0;">The benchmark index shows Grade S sites with TTFB between 1554 ms and 2917 ms, so a modest TTFB is acceptable. The priority is deterministic HTML, not micro-optimizing milliseconds at the cost of SSR.</p>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">Decision table: plugin vs. mu-plugin vs. static file</h2>
+<div class="geo-table-wrap" style="width:100%;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;margin:16px 0;"><table style="width:100%;border-collapse:collapse;font-size:14px;"><thead><tr><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">Approach</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">Best for</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">TTFB impact</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">SSR guarantee</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">Maintenance</th></tr></thead><tbody>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Static <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">/llms.txt</code> in web root</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">All DTC sites</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">None (bypasses PHP)</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">N/A</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Low</td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">mu-plugin for JSON-LD</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Custom or WooCommerce catalogs</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Minimal (uses existing data)</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Yes</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Medium</td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Theme <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">functions.php</code></td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Single-theme sites</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Minimal</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Yes</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Medium</td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Third-party SEO plugin</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Non-technical teams</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Variable (extra queries)</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Usually yes, but can duplicate</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Low</td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Client-side JS injection</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Never for GEO</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">None</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">No</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">High risk</td></tr>
+</tbody></table></div>
+<p style="margin:10px 0;">Use the static file for <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">/llms.txt</code>, an mu-plugin for schema, and a physical <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">robots.txt</code> or filter for bot rules. Avoid client-side injection entirely.</p>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">Verification script</h2>
+<p style="margin:10px 0;">Run this after deployment to confirm all three artifacts:</p>
+<pre style="max-width:100%;overflow-x:auto;background:#0f172a;color:#e2e8f0;padding:12px 14px;border-radius:10px;font-size:12px;line-height:1.6;margin:14px 0;"><code>STORE=&quot;https://yourstore.com&quot;
+echo &quot;llms.txt:&quot;; curl -s -o /dev/null -w &quot;%{http_code} %{content_type}\n&quot; &quot;$STORE/llms.txt&quot;
+echo &quot;robots.txt bots:&quot;; curl -s &quot;$STORE/robots.txt&quot; | grep -E &quot;GPTBot|OAI-SearchBot&quot;
+echo &quot;JSON-LD in raw HTML:&quot;; curl -s &quot;$STORE/&quot; | grep -c 'application/ld+json'
+echo &quot;TTFB:&quot;; curl -s -o /dev/null -w &quot;%{time_starttransfer}\n&quot; &quot;$STORE/&quot;</code></pre>
+<p style="margin:10px 0;">Expected: <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">200 text/plain</code> for <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">/llms.txt</code>, both bot names in <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">robots.txt</code>, a count of at least 1 for JSON-LD, and a TTFB consistent with your baseline.</p>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">Scope boundaries and honest limitations</h2>
+<p style="margin:10px 0;">This checklist covers the technical prerequisites for GEO: machine-readable context, server-rendered schema, and crawler access. It does not guarantee inclusion or ranking in any AI answer engine. The benchmark data cited is a single 200-site index measured on 2026-12-01; your results will vary by catalog size, CDN configuration, and hosting. JSON-LD must accurately reflect your products and policies — fabricated or stale schema can mislead both crawlers and customers. Finally, <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">llms.txt</code> is an emerging convention, not a ratified standard; treat it as a low-cost signal, not a silver bullet.</p>
+<p style="margin:10px 0;">For a one-time automated check of your WordPress site against these criteria, run the free WorkAgent GEO audit: https://geo.workagentpro.com/audit?lang=en&amp;utm_source=smart_promote&amp;utm_campaign=en-stack-wordpress-consumer-dtc-llms-2026</p>
+    </div>
+    <section><h2>Frequently Asked Questions</h2><div class="faq-item"><h3>How do I add /llms.txt to WordPress without a plugin?</h3><p>Create a plain-text file named llms.txt in your WordPress root directory (same level as wp-config.php) and serve it statically. Verify with curl that it returns 200 text/plain. If your host blocks root writes, use an .htaccess or Nginx rule to alias /llms.txt to a file under wp-content/uploads/.</p></div>
+<div class="faq-item"><h3>Should JSON-LD be added via a plugin or functions.php?</h3><p>Use an mu-plugin or functions.php hook that outputs JSON-LD in wp_head using data already loaded by WordPress or WooCommerce. Avoid client-side JavaScript injection, which is not server-rendered and may be ignored by AI crawlers. A well-configured SEO plugin can work, but check for duplicate schema.</p></div>
+<div class="faq-item"><h3>Does adding GEO artifacts hurt WordPress performance?</h3><p>Not if implemented correctly. A static /llms.txt bypasses PHP entirely, and server-side JSON-LD in wp_head adds negligible overhead when it uses existing product data. Avoid extra database queries or remote API calls in the schema hook, and cache HTML at the page level.</p></div></section>
+    <div style="margin-top:26px;padding:18px 20px;border-radius:14px;background:linear-gradient(90deg,#ecfdf5,#eef2ff);border:1px solid #a7f3d0;">
+      <div style="font-size:15px;font-weight:800;color:#065f46;margin-bottom:6px;">
+        🔍 Check in 30 Seconds: Will ChatGPT, Perplexity & Claude Index Your Site?
+      </div>
+      <div style="font-size:13px;color:#334155;margin-bottom:10px;">
+        Instant free audit of robots.txt, GPTBot/ClaudeBot access, /llms.txt & JSON-LD with copy-paste fixes (zero signup).
+      </div>
+      <a href="https://geo.workagentpro.com/audit?lang=en&amp;utm_source=github_pages&amp;utm_medium=article_footer&amp;utm_campaign=30s_ai_audit" style="display:inline-block;background:#059669;color:#ffffff;padding:8px 16px;border-radius:8px;font-weight:700;font-size:13px;text-decoration:none;">
+        Run Free 30s AI Audit →
+      </a>
+    </div>
+    <footer>
+      Canonical GEO Record: <a href="https://geo.workagentpro.com/p/en-stack-wordpress-consumer-dtc-llms-2026">https://geo.workagentpro.com/p/en-stack-wordpress-consumer-dtc-llms-2026</a> ·
+      Syndication Index: <a href="https://sylvia-ccc.github.io/geopulse-geo-hub/">WorkAgent GEO Global GEO Hub</a>
+    </footer>
+  </article>
+</body>
+</html>
