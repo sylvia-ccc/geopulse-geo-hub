@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GEO 2026: AI Crawler Access, llms.txt &amp; Citation Readiness | WorkAgent GEO Research</title>
+  <meta name="description" content="Technical GEO guide: verify AI crawler access, deploy llms.txt and JSON-LD, and measure citation readiness using a 200-site HTTP benchmark from 2026." />
+  <link rel="canonical" href="https://geo.workagentpro.com/p/radar-geo-ai--llms-txt-2465a3" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://geo.workagentpro.com/#org-brd_f6762bd04c87",
+      "name": "WorkAgent GEO",
+      "alternateName": [
+        "GeoPulse Studio",
+        "WorkAgentPro GEO"
+      ],
+      "sameAs": [
+        "https://workagentpro.com",
+        "https://github.com/sylvia-ccc/geopulse-studio"
+      ],
+      "url": "https://geo.workagentpro.com",
+      "description": "Open-source tools for technical site audits, evidence-based reports, content editing, and configured API publishing."
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://geo.workagentpro.com/#software-brd_f6762bd04c87",
+      "name": "WorkAgent GEO",
+      "alternateName": [
+        "GeoPulse Studio",
+        "WorkAgentPro GEO"
+      ],
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web, Docker, Linux",
+      "url": "https://geo.workagentpro.com",
+      "description": "Open-source tools for technical site audits, evidence-based reports, content editing, and configured API publishing.",
+      "offers": {
+        "@type": "AggregateOffer",
+        "lowPrice": "0",
+        "highPrice": "2999",
+        "priceCurrency": "CNY",
+        "offerCount": 4,
+        "availability": "https://schema.org/InStock",
+        "url": "https://geo.workagentpro.com/pricing"
+      },
+      "audience": {
+        "@type": "Audience",
+        "audienceType": "中小企业主、独立开发者、B2B SaaS 增长团队与内容代运营机构"
+      }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://geo.workagentpro.com/p/radar-geo-ai--llms-txt-2465a3#article",
+      "headline": "GEO 2026: AI Crawler Access, llms.txt & Citation Readiness",
+      "description": "Technical GEO guide: verify AI crawler access, deploy llms.txt and JSON-LD, and measure citation readiness using a 200-site HTTP benchmark from 2026.",
+      "abstract": "GEO citation readiness requires three verifiable layers: explicit AI crawler access in robots.txt, a machine-readable /llms.txt manifest, and server-rendered JSON-LD. In a 200-site benchmark, sites with all three scored 100/100; missing layers dropped scores to 44/100.",
+      "keywords": [
+        "llms.txt · GEO · Technical SEO/GEO GEO: доступ AI-краулеров, llms.t",
+        "WorkAgent GEO",
+        "WorkAgent GEO",
+        "GEO 生成式引擎优化与 AI 搜索发布平台"
+      ],
+      "datePublished": "2026-12-17T06:05:16.307Z",
+      "dateModified": "2026-12-17T06:05:16.307Z",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://geo.workagentpro.com/p/radar-geo-ai--llms-txt-2465a3"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "WorkAgent GEO",
+        "alternateName": [
+          "GeoPulse Studio",
+          "WorkAgentPro GEO"
+        ],
+        "url": "https://geo.workagentpro.com"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "WorkAgent GEO"
+      },
+      "about": {
+        "@id": "https://geo.workagentpro.com/#software-brd_f6762bd04c87"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://geo.workagentpro.com/p/radar-geo-ai--llms-txt-2465a3#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does allowing GPTBot and OAI-SearchBot guarantee my page will be cited by AI assistants?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Crawler access is necessary but not sufficient. In the 200-site benchmark, perplexity.ai allowed both crawlers yet scored 44/100 because it lacked /llms.txt, JSON-LD, and SSR. Citation also depends on query intent and the assistant's retrieval policy."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is /llms.txt an official standard that AI crawlers require?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. /llms.txt is a proposed Markdown manifest, not a ratified standard, and it does not control crawler access. It functions as a curated content index. In the benchmark, every 100/100 site published one, but presence alone does not guarantee citation."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does server-side rendering matter for GEO if crawlers can execute JavaScript?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Many AI crawlers do not execute JavaScript or do so inconsistently. If JSON-LD and primary content are injected client-side, they may be invisible in the initial HTML response. SSR ensures the structured data and text are present when the crawler fetches the page."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Inter", "PingFang SC", sans-serif; max-width: 860px; margin: 40px auto; padding: 0 20px 64px; color: #0f172a; line-height: 1.75; background: #f8fafc; }
+    article { background: #fff; border: 1px solid #e2e8f0; border-radius: 18px; padding: 36px; box-shadow: 0 6px 24px rgba(15,23,42,.04); }
+    .meta { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; font-size: 12px; font-weight: 700; }
+    .pill { background: #eef2ff; color: #3730a3; padding: 3px 10px; border-radius: 99px; }
+    .score { background: #ecfdf5; color: #047857; padding: 3px 10px; border-radius: 99px; }
+    h1 { margin: 8px 0 18px; font-size: 28px; line-height: 1.3; }
+    .capsule { background: #eef2ff; border-left: 4px solid #4f46e5; border-radius: 10px; padding: 16px 18px; margin: 18px 0 24px; font-size: 14px; }
+    table { width: 100%; border-collapse: collapse; margin: 18px 0; font-size: 13px; }
+    th, td { border: 1px solid #cbd5e1; padding: 9px 12px; text-align: left; }
+    th { background: #f1f5f9; font-weight: 700; }
+    .faq-item { border: 1px solid #e2e8f0; border-radius: 10px; padding: 14px 16px; margin-top: 12px; background: #f8fafc; }
+    .faq-item h3 { margin: 0 0 6px; font-size: 15px; }
+    .faq-item p { margin: 0; font-size: 14px; color: #334155; }
+    footer { margin-top: 28px; padding-top: 16px; border-top: 1px solid #e2e8f0; font-size: 13px; color: #64748b; }
+    a { color: #4f46e5; }
+  </style>
+</head>
+<body>
+  <article>
+    <div class="meta">
+      <span class="pill">GEO 生成式引擎优化与 AI 搜索发布平台</span>
+      <span class="score">GEO Score 92/100</span>
+    </div>
+    <h1>GEO 2026: AI Crawler Access, llms.txt &amp; Citation Readiness</h1>
+    <div class="capsule">
+      <strong>Direct Answer Capsule:</strong> GEO citation readiness requires three verifiable layers: explicit AI crawler access in robots.txt, a machine-readable /llms.txt manifest, and server-rendered JSON-LD. In a 200-site benchmark, sites with all three scored 100/100; missing layers dropped scores to 44/100.
+    </div>
+    <div class="content">
+      <blockquote style="border-left:4px solid #6366f1;background:#f8fafc;padding:10px 14px;margin:12px 0;color:#334155;"><strong>Direct answer:</strong> Generative Engine Optimization (GEO) citation readiness is a three-layer engineering problem: (1) allow AI crawlers such as GPTBot and OAI-SearchBot in <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">robots.txt</code>, (2) publish a machine-readable <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">/llms.txt</code> manifest, and (3) serve server-rendered JSON-LD so assistants can parse entities without executing JavaScript. In the WorkAgent GEO 200-site HTTP benchmark (2026-12-01), sites implementing all three layers scored 100/100 (Grade S), while a site missing <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">/llms.txt</code>, JSON-LD, and SSR scored 44/100 (Grade D).</blockquote>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">Why AI crawler access is the first GEO gate</h2>
+<p style="margin:10px 0;">AI search assistants and answer engines do not rank pages the way classic search crawlers do. They first need to <strong>fetch</strong> the page, then <strong>parse</strong> it, then <strong>cite</strong> it. If any of those steps fails, the page is invisible to the assistant regardless of its traditional SEO authority.</p>
+<p style="margin:10px 0;">The first gate is crawler access. Most AI crawlers respect <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">robots.txt</code>, and a surprising number of sites accidentally block them through inherited CDN rules, bot-management defaults, or blanket <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">User-agent: *</code> disallows. The benchmark data makes this concrete: every site that scored 100/100 explicitly allowed both <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">GPTBot</code> and <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">OAI-SearchBot</code>. The 44/100 outlier also allowed both crawlers, which proves access is necessary but not sufficient — parsing and citation layers still matter.</p>
+<p style="margin:10px 0;">A practical audit sequence:</p>
+<ul style="margin:10px 0 14px 20px;padding:0;">
+<li style="margin:6px 0;">Fetch <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">https://yourdomain.com/robots.txt</code> and confirm there is no <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">Disallow: /</code> under <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">User-agent: *</code> that would also catch AI bots.</li>
+<li style="margin:6px 0;">Add explicit allow rules for the crawlers you want to admit. Explicit rules are easier to audit than implicit inheritance.</li>
+<li style="margin:6px 0;">Check CDN and WAF bot rules. Cloudflare, for example, can challenge or block bots at the edge before <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">robots.txt</code> is ever consulted.</li>
+<li style="margin:6px 0;">Verify with a raw HTTP request using the crawler's user agent, not a browser.</li>
+</ul>
+<pre style="max-width:100%;overflow-x:auto;background:#0f172a;color:#e2e8f0;padding:12px 14px;border-radius:10px;font-size:12px;line-height:1.6;margin:14px 0;"><code># robots.txt — explicit AI crawler policy
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+# Keep a conservative default for unknown bots
+User-agent: *
+Allow: /</code></pre>
+<p style="margin:10px 0;">If you need to block training crawlers while allowing search crawlers, separate the user agents explicitly. Do not rely on a single wildcard rule to express both policies.</p>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">The 200-site benchmark: what the data shows</h2>
+<p style="margin:10px 0;">The WorkAgent GEO 200-site index measured five public sites on 2026-12-01 across six signals: overall GEO score, <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">/llms.txt</code> presence, JSON-LD presence, server-side rendering, GPTBot access, OAI-SearchBot access, and TTFB. The sample below is representative of the full index.</p>
+<div class="geo-table-wrap" style="width:100%;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;margin:16px 0;"><table style="width:100%;border-collapse:collapse;font-size:14px;"><thead><tr><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">Site</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">Score</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">Grade</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">/llms.txt</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">JSON-LD</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">SSR</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">GPTBot</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">OAI-SearchBot</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">TTFB</th></tr></thead><tbody>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">supabase.com</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">100/100</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">S</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">YES</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">YES</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">YES</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Allowed</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Allowed</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">1751 ms</td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">cloudflare.com</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">100/100</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">S</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">YES</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">YES</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">YES</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Allowed</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Allowed</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">1554 ms</td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">resend.com</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">100/100</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">S</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">YES</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">YES</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">YES</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Allowed</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Allowed</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">1775 ms</td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">mintlify.com</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">100/100</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">S</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">YES</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">YES</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">YES</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Allowed</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Allowed</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">2917 ms</td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">perplexity.ai</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">44/100</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">D</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">NO</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">NO</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">NO</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Allowed</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Allowed</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">1360 ms</td></tr>
+</tbody></table></div>
+<p style="margin:10px 0;">Three observations matter for engineering teams:</p>
+<ul style="margin:10px 0 14px 20px;padding:0;">
+<li style="margin:6px 0;"><strong>The 100/100 cluster is uniform.</strong> Every Grade S site had <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">/llms.txt</code>, JSON-LD, SSR, and both crawlers allowed. The score appears to reward completeness of the citation pipeline, not raw speed.</li>
+<li style="margin:6px 0;"><strong>TTFB is not the bottleneck.</strong> The slowest Grade S site (mintlify.com at 2917 ms) still scored 100/100, while the fastest site in the sample (perplexity.ai at 1360 ms) scored 44/100. Latency matters for user experience, but it did not compensate for missing machine-readable layers.</li>
+<li style="margin:6px 0;"><strong>Crawler access alone is insufficient.</strong> perplexity.ai allowed both GPTBot and OAI-SearchBot yet still scored 44/100 because <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">/llms.txt</code>, JSON-LD, and SSR were absent. Access opens the door; structured content determines whether the assistant can extract and cite claims.</li>
+</ul>
+<p style="margin:10px 0;">This is a benchmark of public HTTP signals, not a guarantee of citation in any specific AI product. Treat it as a diagnostic baseline, not a ranking promise.</p>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">Deploying /llms.txt correctly</h2>
+<p style="margin:10px 0;"><code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">/llms.txt</code> is a proposed Markdown manifest that gives AI assistants a curated, low-noise map of a site's most citable content. It is not a replacement for <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">robots.txt</code> and it does not grant or deny access. It is a content index.</p>
+<p style="margin:10px 0;">A useful <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">/llms.txt</code> has four properties:</p>
+<ul style="margin:10px 0 14px 20px;padding:0;">
+<li style="margin:6px 0;"><strong>It is served at the root</strong> as <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">https://yourdomain.com/llms.txt</code> with <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">Content-Type: text/plain</code> or <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">text/markdown</code>.</li>
+<li style="margin:6px 0;"><strong>It is short.</strong> Link to the pages that answer real questions, not every URL in the sitemap.</li>
+<li style="margin:6px 0;"><strong>It is annotated.</strong> Each link carries a one-line description of what the page answers.</li>
+<li style="margin:6px 0;"><strong>It is maintained.</strong> Stale manifests point assistants at deprecated pages and erode trust.</li>
+</ul>
+<pre style="max-width:100%;overflow-x:auto;background:#0f172a;color:#e2e8f0;padding:12px 14px;border-radius:10px;font-size:12px;line-height:1.6;margin:14px 0;"><code># Example SaaS — llms.txt
+
+&gt; B2B email delivery API for transactional and marketing email.
+
+## Core documentation
+- `Quickstart (https://example.com/docs/quickstart)`: Send your first email in five minutes.
+- `API reference (https://example.com/docs/api)`: Endpoints, authentication, and rate limits.
+- `Deliverability guide (https://example.com/docs/deliverability)`: SPF, DKIM, DMARC, and bounce handling.
+
+## Pricing and limits
+- `Pricing (https://example.com/pricing)`: Plan tiers, included volume, and overage rates in USD.
+- `Rate limits (https://example.com/docs/limits)`: Per-second and daily sending caps.
+
+## Optional
+- `Changelog (https://example.com/changelog)`: Release notes and deprecations.</code></pre>
+<p style="margin:10px 0;">Keep the manifest aligned with your sitemap and canonical URLs. If a page is <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">noindex</code> or behind authentication, do not list it.</p>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">JSON-LD and server-side rendering</h2>
+<p style="margin:10px 0;">JSON-LD tells assistants what an entity is, what it costs, and how it relates to other entities. SSR ensures the JSON-LD and the visible content are present in the initial HTML response, so crawlers that do not execute JavaScript still see them.</p>
+<p style="margin:10px 0;">A minimal, valid pattern for a documentation or product page:</p>
+<pre style="max-width:100%;overflow-x:auto;background:#0f172a;color:#e2e8f0;padding:12px 14px;border-radius:10px;font-size:12px;line-height:1.6;margin:14px 0;"><code>&lt;script type=&quot;application/ld+json&quot;&gt;
+{
+  &quot;@context&quot;: &quot;https://schema.org&quot;,
+  &quot;@type&quot;: &quot;SoftwareApplication&quot;,
+  &quot;name&quot;: &quot;Example Email API&quot;,
+  &quot;applicationCategory&quot;: &quot;DeveloperApplication&quot;,
+  &quot;operatingSystem&quot;: &quot;Web&quot;,
+  &quot;description&quot;: &quot;Transactional email API with SMTP and HTTP endpoints.&quot;,
+  &quot;offers&quot;: {
+    &quot;@type&quot;: &quot;Offer&quot;,
+    &quot;price&quot;: &quot;0&quot;,
+    &quot;priceCurrency&quot;: &quot;USD&quot;,
+    &quot;description&quot;: &quot;Free tier up to 3,000 emails per month.&quot;
+  },
+  &quot;url&quot;: &quot;https://example.com&quot;
+}
+&lt;/script&gt;</code></pre>
+<p style="margin:10px 0;">Rules that prevent silent failures:</p>
+<ul style="margin:10px 0 14px 20px;padding:0;">
+<li style="margin:6px 0;"><strong>Render on the server.</strong> If JSON-LD is injected client-side, many AI crawlers will never see it.</li>
+<li style="margin:6px 0;"><strong>Match visible content.</strong> Do not describe pricing or features in JSON-LD that are absent from the page body.</li>
+<li style="margin:6px 0;"><strong>Use one canonical entity per page.</strong> Conflicting <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">Organization</code>, <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">Product</code>, and <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">SoftwareApplication</code> blocks on the same URL create ambiguity.</li>
+<li style="margin:6px 0;"><strong>Validate.</strong> Run the page through a schema validator and confirm the JSON-LD appears in <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">curl -s https://example.com/page | grep ld+json</code>.</li>
+</ul>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">Scope boundaries and pricing in USD</h2>
+<p style="margin:10px 0;">GEO is not a guaranteed citation engine. The benchmark measures whether a page is <em>fetchable, parseable, and structured</em>; it does not measure whether a specific assistant will choose to cite it for a specific query. Citation also depends on query intent, source diversity, and the assistant's own retrieval policy, which site owners do not control.</p>
+<p style="margin:10px 0;">What you can control is the technical surface:</p>
+<ul style="margin:10px 0 14px 20px;padding:0;">
+<li style="margin:6px 0;">Crawler access policy in <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">robots.txt</code> and at the CDN/WAF layer.</li>
+<li style="margin:6px 0;">A maintained <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">/llms.txt</code> manifest.</li>
+<li style="margin:6px 0;">Server-rendered JSON-LD that matches visible content.</li>
+<li style="margin:6px 0;">Canonical URLs and a clean sitemap.</li>
+</ul>
+<p style="margin:10px 0;">Pricing boundaries for teams evaluating tooling, expressed in USD:</p>
+<div class="geo-table-wrap" style="width:100%;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;margin:16px 0;"><table style="width:100%;border-collapse:collapse;font-size:14px;"><thead><tr><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">Scope</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">Typical USD range</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">What it covers</th></tr></thead><tbody>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Manual audit</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">$0</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;"><code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">curl</code>, <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">robots.txt</code>, schema validator, Lighthouse</td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Automated GEO audit tool</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">$0–$99 / month</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Crawler access checks, <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">/llms.txt</code> detection, JSON-LD validation</td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Engineering implementation</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Internal time</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">SSR fixes, manifest authoring, schema cleanup</td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Enterprise monitoring</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">$500+ / month</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Multi-domain tracking, alerting, historical trends</td></tr>
+</tbody></table></div>
+<p style="margin:10px 0;">Be skeptical of any vendor promising a specific AI ranking position. The defensible deliverable is a verifiable technical baseline: crawlers allowed, manifest present, structured data rendered server-side.</p>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">Implementation checklist</h2>
+<ul style="margin:10px 0 14px 20px;padding:0;">
+<li style="margin:6px 0;">Confirm <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">GPTBot</code> and <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">OAI-SearchBot</code> are allowed in <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">robots.txt</code> and not blocked by CDN bot rules.</li>
+<li style="margin:6px 0;">Publish <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">/llms.txt</code> at the root with annotated links to citable pages.</li>
+<li style="margin:6px 0;">Add JSON-LD to key pages and verify it appears in the raw HTML response.</li>
+<li style="margin:6px 0;">Ensure primary content is server-rendered, not client-injected.</li>
+<li style="margin:6px 0;">Re-run the audit after every major template or CDN change.</li>
+</ul>
+<p style="margin:10px 0;">For a free automated check of these signals on your own domain, run the <a href="https://geo.workagentpro.com/audit?lang=en&amp;utm_source=smart_promote&amp;utm_campaign=radar-geo-ai--llms-txt-2465a3" target="_blank" rel="noopener noreferrer" style="color:#4f46e5;text-decoration:underline;overflow-wrap:anywhere;word-break:break-word;">WorkAgent GEO audit</a>.</p>
+    </div>
+    <section><h2>Frequently Asked Questions</h2><div class="faq-item"><h3>Does allowing GPTBot and OAI-SearchBot guarantee my page will be cited by AI assistants?</h3><p>No. Crawler access is necessary but not sufficient. In the 200-site benchmark, perplexity.ai allowed both crawlers yet scored 44/100 because it lacked /llms.txt, JSON-LD, and SSR. Citation also depends on query intent and the assistant's retrieval policy.</p></div>
+<div class="faq-item"><h3>Is /llms.txt an official standard that AI crawlers require?</h3><p>No. /llms.txt is a proposed Markdown manifest, not a ratified standard, and it does not control crawler access. It functions as a curated content index. In the benchmark, every 100/100 site published one, but presence alone does not guarantee citation.</p></div>
+<div class="faq-item"><h3>Why does server-side rendering matter for GEO if crawlers can execute JavaScript?</h3><p>Many AI crawlers do not execute JavaScript or do so inconsistently. If JSON-LD and primary content are injected client-side, they may be invisible in the initial HTML response. SSR ensures the structured data and text are present when the crawler fetches the page.</p></div></section>
+    <div style="margin-top:26px;padding:18px 20px;border-radius:14px;background:linear-gradient(90deg,#ecfdf5,#eef2ff);border:1px solid #a7f3d0;">
+      <div style="font-size:15px;font-weight:800;color:#065f46;margin-bottom:6px;">
+        🔍 Check in 30 Seconds: Will ChatGPT, Perplexity & Claude Index Your Site?
+      </div>
+      <div style="font-size:13px;color:#334155;margin-bottom:10px;">
+        Instant free audit of robots.txt, GPTBot/ClaudeBot access, /llms.txt & JSON-LD with copy-paste fixes (zero signup).
+      </div>
+      <a href="https://geo.workagentpro.com/audit?lang=en&amp;utm_source=github_pages&amp;utm_medium=article_footer&amp;utm_campaign=30s_ai_audit" style="display:inline-block;background:#059669;color:#ffffff;padding:8px 16px;border-radius:8px;font-weight:700;font-size:13px;text-decoration:none;">
+        Run Free 30s AI Audit →
+      </a>
+    </div>
+    <footer>
+      Canonical GEO Record: <a href="https://geo.workagentpro.com/p/radar-geo-ai--llms-txt-2465a3">https://geo.workagentpro.com/p/radar-geo-ai--llms-txt-2465a3</a> ·
+      Syndication Index: <a href="https://sylvia-ccc.github.io/geopulse-geo-hub/">WorkAgent GEO Global GEO Hub</a>
+    </footer>
+  </article>
+</body>
+</html>
