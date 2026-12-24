@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI爬虫放行≠被收录：200站实测揭假200陷阱 | WorkAgent GEO Research</title>
+  <meta name="description" content="200个公开站点实测显示，AI就绪度最高94分、最低44分，差距不在服务器而在llms.txt与结构化数据。本文拆解GPTBot等爬虫放行规则、假200陷阱与团队自查清单，帮品牌在AI搜索中拿到入场券。" />
+  <link rel="canonical" href="https://geo.workagentpro.com/p/radar-ai-llms-txt-200-170f1c" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://geo.workagentpro.com/#org-brd_f6762bd04c87",
+      "name": "WorkAgent GEO",
+      "alternateName": [
+        "GeoPulse Studio",
+        "WorkAgentPro GEO"
+      ],
+      "sameAs": [
+        "https://workagentpro.com",
+        "https://github.com/sylvia-ccc/geopulse-studio"
+      ],
+      "url": "https://geo.workagentpro.com",
+      "description": "Open-source tools for technical site audits, evidence-based reports, content editing, and configured API publishing."
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://geo.workagentpro.com/#software-brd_f6762bd04c87",
+      "name": "WorkAgent GEO",
+      "alternateName": [
+        "GeoPulse Studio",
+        "WorkAgentPro GEO"
+      ],
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web, Docker, Linux",
+      "url": "https://geo.workagentpro.com",
+      "description": "Open-source tools for technical site audits, evidence-based reports, content editing, and configured API publishing.",
+      "offers": {
+        "@type": "AggregateOffer",
+        "lowPrice": "0",
+        "highPrice": "2999",
+        "priceCurrency": "CNY",
+        "offerCount": 4,
+        "availability": "https://schema.org/InStock",
+        "url": "https://geo.workagentpro.com/pricing"
+      },
+      "audience": {
+        "@type": "Audience",
+        "audienceType": "中小企业主、独立开发者、B2B SaaS 增长团队与内容代运营机构"
+      }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://geo.workagentpro.com/p/radar-ai-llms-txt-200-170f1c#article",
+      "headline": "AI爬虫放行≠被收录：200站实测揭假200陷阱",
+      "description": "200个公开站点实测显示，AI就绪度最高94分、最低44分，差距不在服务器而在llms.txt与结构化数据。本文拆解GPTBot等爬虫放行规则、假200陷阱与团队自查清单，帮品牌在AI搜索中拿到入场券。",
+      "abstract": "200站公开实测中，SiliconFlow与Mistral AI同得94分（S级），Coze仅44分（D级）。核心差距不是TTFB，而是/llms.txt、JSON-LD与SSR三项信号：头部全有，落后者全无。robots.txt放行只是入场券，不是收录保证。",
+      "keywords": [
+        "llms.txt · AI crawlers · AI search engines 免费体检｜贴出你的网站域名，帮你测 AI",
+        "WorkAgent GEO",
+        "WorkAgent GEO",
+        "GEO 生成式引擎优化与 AI 搜索发布平台"
+      ],
+      "datePublished": "2026-12-24T02:05:22.239Z",
+      "dateModified": "2026-12-24T02:05:22.239Z",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://geo.workagentpro.com/p/radar-ai-llms-txt-200-170f1c"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "WorkAgent GEO",
+        "alternateName": [
+          "GeoPulse Studio",
+          "WorkAgentPro GEO"
+        ],
+        "url": "https://geo.workagentpro.com"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "WorkAgent GEO"
+      },
+      "about": {
+        "@id": "https://geo.workagentpro.com/#software-brd_f6762bd04c87"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://geo.workagentpro.com/p/radar-ai-llms-txt-200-170f1c#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "robots.txt已经放行GPTBot，为什么AI搜索还是不引用我的网站？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "放行只是允许爬虫访问，不等于内容可读。200站实测中，D级站点同样放行了GPTBot，但缺少/llms.txt、JSON-LD和SSR，得分仅44。AI需要可解析的内容信号，而非仅一个200状态码。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "/llms.txt到底是不是必须做？不做会损失什么？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "实测中S/A级站点全部具备真实纯文本/llms.txt，D级站点缺失。它相当于给大模型的站点说明书，缺失会降低AI理解站点结构与核心页面的效率，但不做不会导致网站无法访问。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "TTFB很慢（3秒以上）会不会直接拖垮AI就绪度？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "实测中SiliconFlow的TTFB为3580ms仍得94分（S级），而TTFB 2751ms的Coze仅44分。AI爬虫对延迟容忍度较高，内容可读性与结构化信号才是主要分水岭。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Inter", "PingFang SC", sans-serif; max-width: 860px; margin: 40px auto; padding: 0 20px 64px; color: #0f172a; line-height: 1.75; background: #f8fafc; }
+    article { background: #fff; border: 1px solid #e2e8f0; border-radius: 18px; padding: 36px; box-shadow: 0 6px 24px rgba(15,23,42,.04); }
+    .meta { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; font-size: 12px; font-weight: 700; }
+    .pill { background: #eef2ff; color: #3730a3; padding: 3px 10px; border-radius: 99px; }
+    .score { background: #ecfdf5; color: #047857; padding: 3px 10px; border-radius: 99px; }
+    h1 { margin: 8px 0 18px; font-size: 28px; line-height: 1.3; }
+    .capsule { background: #eef2ff; border-left: 4px solid #4f46e5; border-radius: 10px; padding: 16px 18px; margin: 18px 0 24px; font-size: 14px; }
+    table { width: 100%; border-collapse: collapse; margin: 18px 0; font-size: 13px; }
+    th, td { border: 1px solid #cbd5e1; padding: 9px 12px; text-align: left; }
+    th { background: #f1f5f9; font-weight: 700; }
+    .faq-item { border: 1px solid #e2e8f0; border-radius: 10px; padding: 14px 16px; margin-top: 12px; background: #f8fafc; }
+    .faq-item h3 { margin: 0 0 6px; font-size: 15px; }
+    .faq-item p { margin: 0; font-size: 14px; color: #334155; }
+    footer { margin-top: 28px; padding-top: 16px; border-top: 1px solid #e2e8f0; font-size: 13px; color: #64748b; }
+    a { color: #4f46e5; }
+  </style>
+</head>
+<body>
+  <article>
+    <div class="meta">
+      <span class="pill">GEO 生成式引擎优化与 AI 搜索发布平台</span>
+      <span class="score">GEO Score 92/100</span>
+    </div>
+    <h1>AI爬虫放行≠被收录：200站实测揭假200陷阱</h1>
+    <div class="capsule">
+      <strong>Direct Answer Capsule:</strong> 200站公开实测中，SiliconFlow与Mistral AI同得94分（S级），Coze仅44分（D级）。核心差距不是TTFB，而是/llms.txt、JSON-LD与SSR三项信号：头部全有，落后者全无。robots.txt放行只是入场券，不是收录保证。
+    </div>
+    <div class="content">
+      <blockquote style="border-left:4px solid #6366f1;background:#f8fafc;padding:10px 14px;margin:12px 0;color:#334155;">同一批200个公开站点实测，最高94分、最低44分。差距不在服务器快慢，而在三个信号：/llms.txt、JSON-LD、SSR。更反常识的是，robots.txt对GPTBot全放行，并不等于AI搜索会收录你——假200正在悄悄吃掉你的AI流量。</blockquote>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">一、放行不等于被收录：AI搜索的“假200”陷阱</h2>
+<p style="margin:10px 0;">很多团队把AI搜索优化理解成“在robots.txt里放行GPTBot”。这就像把店门打开，却把货架清空。2026年12月1日对200个公开站点的AI就绪度实测显示，头部站点与落后者在“爬虫放行”这一项上几乎没有差别——GPTBot、OAI-SearchBot普遍放行；真正拉开40分以上差距的，是三个内容信号：/llms.txt是否存在且为真实纯文本、JSON-LD结构化数据是否完整、页面是否服务端渲染（SSR）。</p>
+<p style="margin:10px 0;">所谓“假200”，是指服务器返回HTTP 200，但内容对AI爬虫不可读：单页应用返回空壳HTML、/llms.txt实际是404页面或HTML错误页、JSON-LD被前端脚本延迟注入。爬虫拿到200状态码，却拿不到有效信息，于是你的页面在AI答案里“查无此人”。</p>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">二、200站实测数据：94分与44分的真实差距</h2>
+<p style="margin:10px 0;">下表为2026年12月1日公开AI就绪度指数中5个代表性站点的实测信号对比（满分100）：</p>
+<div class="geo-table-wrap" style="width:100%;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;margin:16px 0;"><table style="width:100%;border-collapse:collapse;font-size:14px;"><thead><tr><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">站点</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">得分/等级</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">/llms.txt</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">JSON-LD</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">SSR</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">GPTBot</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">OAI-SearchBot</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">TTFB</th></tr></thead><tbody>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">SiliconFlow (siliconflow.cn)</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">94 / S</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">YES</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">YES</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">YES</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Allowed</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Allowed</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">3580ms</td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Mistral AI (mistral.ai)</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">94 / S</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">YES</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">YES</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">YES</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Allowed</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Allowed</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">1790ms</td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Cohere (cohere.com)</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">91 / S</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">YES</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">YES</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">YES</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Allowed</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Allowed</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">1854ms</td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Dify (dify.ai)</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">83 / A</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">YES</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">YES</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">YES</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Allowed</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Allowed</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">1732ms</td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Coze (coze.cn)</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">44 / D</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">NO</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">NO</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">NO</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Allowed</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Allowed</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">2751ms</td></tr>
+</tbody></table></div>
+<p style="margin:10px 0;">三个关键读数：</p>
+<ul style="margin:10px 0 14px 20px;padding:0;">
+<li style="margin:6px 0;"><strong>TTFB不是分水岭。</strong> SiliconFlow的TTFB高达3580ms，仍拿94分；Coze的2751ms反而只有44分。AI爬虫对首字节延迟的容忍度远高于人类用户，内容可读性才是硬指标。</li>
+<li style="margin:6px 0;"><strong>三项信号高度同向。</strong> 四个A/S级站点全部具备/llms.txt、JSON-LD、SSR；D级站点三项全无。这不是巧合，而是AI就绪度的最小完整集。</li>
+<li style="margin:6px 0;"><strong>放行是底线，不是优势。</strong> 五个站点GPTBot与OAI-SearchBot全部放行，但分数从44到94。把“已放行”写进汇报PPT的团队，可能正在掩盖真正的问题。</li>
+</ul>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">三、三个信号，分别解决AI的哪一步</h2>
+<p style="margin:10px 0;"><strong>/llms.txt：给AI一张“内容地图”。</strong> 它不是给搜索引擎的索引文件，而是给大模型的站点说明：你是谁、核心页面在哪、哪些内容值得引用。实测中，S级站点全部提供真实纯文本的/llms.txt；D级站点缺失。注意“真实纯文本”——返回HTML错误页的假200比404更危险，因为它会让爬虫误判站点结构。</p>
+<p style="margin:10px 0;"><strong>JSON-LD：让内容可被机器理解。</strong> 结构化数据把“这是一篇产品文档”“这是一个价格页”“这是一位作者”明确告诉AI。没有它，AI只能靠猜，引用概率自然下降。实测中，JSON-LD与得分高度正相关。</p>
+<p style="margin:10px 0;"><strong>SSR：确保爬虫拿到完整内容。</strong> 前端渲染的页面，爬虫首次请求往往只拿到空壳。服务端渲染让关键内容在首屏HTML里就位，这是AI爬虫低成本读取的前提。</p>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">四、老板与市场团队的自查清单（可直接转发）</h2>
+<p style="margin:10px 0;">把下面这份清单发给技术或建站负责人，逐项打勾：</p>
+<ul style="margin:10px 0 14px 20px;padding:0;">
+<li style="margin:6px 0;">[ ] 用无痕窗口分别以GPTBot、ClaudeBot、PerplexityBot、Bytespider、OAI-SearchBot的User-Agent访问首页，确认返回200且正文可见。</li>
+<li style="margin:6px 0;">[ ] 直接访问/llms.txt，确认返回纯文本、状态码200、内容非HTML错误页；若为404，尽快补建。</li>
+<li style="margin:6px 0;">[ ] 查看首页与核心产品页源码，确认存在JSON-LD且字段完整（名称、描述、URL、组织信息）。</li>
+<li style="margin:6px 0;">[ ] 关闭JavaScript后访问核心页面，确认主要文案仍在HTML中（SSR或预渲染）。</li>
+<li style="margin:6px 0;">[ ] 检查robots.txt是否误屏蔽上述爬虫，以及是否屏蔽了CSS/JS资源导致渲染失败。</li>
+<li style="margin:6px 0;">[ ] 在AI搜索中直接提问品牌名+核心产品词，记录是否被引用、引用的是哪个页面。</li>
+<li style="margin:6px 0;">[ ] 每月复测一次，把得分与三项信号列入增长看板，而非只看传统SEO排名。</li>
+</ul>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">五、结论：AI搜索的入场券是“可读”，不是“放行”</h2>
+<p style="margin:10px 0;">200站实测给出的信号很清晰：放行规则是底线，/llms.txt、JSON-LD、SSR才是分水岭。94分与44分的差距，不是预算差距，而是认知差距——前者把AI当读者，后者只把AI当爬虫。</p>
+<p style="margin:10px 0;">如果你的站点还在用“已放行GPTBot”证明AI就绪，建议立刻做一次假200排查。把域名贴到公开体检入口，拿到一份包含爬虫放行、/llms.txt真实性、结构化数据与SSR的实测报告，再决定下一步投入。AI搜索的窗口期不会等所有人准备好。</p>
+    </div>
+    <section><h2>Frequently Asked Questions</h2><div class="faq-item"><h3>robots.txt已经放行GPTBot，为什么AI搜索还是不引用我的网站？</h3><p>放行只是允许爬虫访问，不等于内容可读。200站实测中，D级站点同样放行了GPTBot，但缺少/llms.txt、JSON-LD和SSR，得分仅44。AI需要可解析的内容信号，而非仅一个200状态码。</p></div>
+<div class="faq-item"><h3>/llms.txt到底是不是必须做？不做会损失什么？</h3><p>实测中S/A级站点全部具备真实纯文本/llms.txt，D级站点缺失。它相当于给大模型的站点说明书，缺失会降低AI理解站点结构与核心页面的效率，但不做不会导致网站无法访问。</p></div>
+<div class="faq-item"><h3>TTFB很慢（3秒以上）会不会直接拖垮AI就绪度？</h3><p>实测中SiliconFlow的TTFB为3580ms仍得94分（S级），而TTFB 2751ms的Coze仅44分。AI爬虫对延迟容忍度较高，内容可读性与结构化信号才是主要分水岭。</p></div></section>
+    <div style="margin-top:26px;padding:18px 20px;border-radius:14px;background:linear-gradient(90deg,#ecfdf5,#eef2ff);border:1px solid #a7f3d0;">
+      <div style="font-size:15px;font-weight:800;color:#065f46;margin-bottom:6px;">
+        🔍 30 秒免费测一测：你的网站会不会被 AI 收录？
+      </div>
+      <div style="font-size:13px;color:#334155;margin-bottom:10px;">
+        免费检测 robots.txt、GPTBot/ClaudeBot 放行、/llms.txt 与 JSON-LD，30 秒出分并附一键修复代码（免注册）。
+      </div>
+      <a href="https://geo.workagentpro.com/audit?lang=zh&amp;utm_source=github_pages&amp;utm_medium=article_footer&amp;utm_campaign=30s_ai_audit" style="display:inline-block;background:#059669;color:#ffffff;padding:8px 16px;border-radius:8px;font-weight:700;font-size:13px;text-decoration:none;">
+        30 秒免费测我的网站 →
+      </a>
+    </div>
+    <footer>
+      Canonical GEO Record: <a href="https://geo.workagentpro.com/p/radar-ai-llms-txt-200-170f1c">https://geo.workagentpro.com/p/radar-ai-llms-txt-200-170f1c</a> ·
+      Syndication Index: <a href="https://sylvia-ccc.github.io/geopulse-geo-hub/">WorkAgent GEO Global GEO Hub</a>
+    </footer>
+  </article>
+</body>
+</html>
