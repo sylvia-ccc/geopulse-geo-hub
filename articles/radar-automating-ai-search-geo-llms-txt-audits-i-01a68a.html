@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Automate GEO &amp; llms.txt Audits in CI/CD (2026 Guide) | WorkAgent GEO Research</title>
+  <meta name="description" content="A practical CI/CD playbook for auditing llms.txt, robots.txt, JSON-LD, and SSR against AI search crawlers using a single REST endpoint, with real 200-site benchmark data and USD co" />
+  <link rel="canonical" href="https://geo.workagentpro.com/p/radar-automating-ai-search-geo-llms-txt-audits-i-01a68a" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://geo.workagentpro.com/#org-brd_f6762bd04c87",
+      "name": "WorkAgent GEO",
+      "alternateName": [
+        "GeoPulse Studio",
+        "WorkAgentPro GEO"
+      ],
+      "sameAs": [
+        "https://workagentpro.com",
+        "https://github.com/sylvia-ccc/geopulse-studio"
+      ],
+      "url": "https://geo.workagentpro.com",
+      "description": "Open-source tools for technical site audits, evidence-based reports, content editing, and configured API publishing."
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://geo.workagentpro.com/#software-brd_f6762bd04c87",
+      "name": "WorkAgent GEO",
+      "alternateName": [
+        "GeoPulse Studio",
+        "WorkAgentPro GEO"
+      ],
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web, Docker, Linux",
+      "url": "https://geo.workagentpro.com",
+      "description": "Open-source tools for technical site audits, evidence-based reports, content editing, and configured API publishing.",
+      "offers": {
+        "@type": "AggregateOffer",
+        "lowPrice": "0",
+        "highPrice": "2999",
+        "priceCurrency": "CNY",
+        "offerCount": 4,
+        "availability": "https://schema.org/InStock",
+        "url": "https://geo.workagentpro.com/pricing"
+      },
+      "audience": {
+        "@type": "Audience",
+        "audienceType": "中小企业主、独立开发者、B2B SaaS 增长团队与内容代运营机构"
+      }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://geo.workagentpro.com/p/radar-automating-ai-search-geo-llms-txt-audits-i-01a68a#article",
+      "headline": "Automate GEO & llms.txt Audits in CI/CD (2026 Guide)",
+      "description": "A practical CI/CD playbook for auditing llms.txt, robots.txt, JSON-LD, and SSR against AI search crawlers using a single REST endpoint, with real 200-site benchmark data and USD co",
+      "abstract": "AI search regressions are deploy events, not strategy shifts. Gate every release on robots.txt, llms.txt, JSON-LD, SSR, and TTFB checks; the 2026 benchmark shows top sites at 100/100 while others miss llms.txt entirely.",
+      "keywords": [
+        "llms.txt · GEO · Technical SEO/GEO Automating AI Search (GEO) & llm",
+        "WorkAgent GEO",
+        "WorkAgent GEO",
+        "GEO 生成式引擎优化与 AI 搜索发布平台"
+      ],
+      "datePublished": "2026-12-22T12:05:27.410Z",
+      "dateModified": "2026-12-22T12:05:27.411Z",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://geo.workagentpro.com/p/radar-automating-ai-search-geo-llms-txt-audits-i-01a68a"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "WorkAgent GEO",
+        "alternateName": [
+          "GeoPulse Studio",
+          "WorkAgentPro GEO"
+        ],
+        "url": "https://geo.workagentpro.com"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "WorkAgent GEO"
+      },
+      "about": {
+        "@id": "https://geo.workagentpro.com/#software-brd_f6762bd04c87"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://geo.workagentpro.com/p/radar-automating-ai-search-geo-llms-txt-audits-i-01a68a#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What should a CI/CD GEO audit fail on?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Fail on regressions in robots.txt directives for GPTBot and OAI-SearchBot, loss of /llms.txt, invalid or missing JSON-LD, loss of server-rendered primary content, and TTFB increases beyond your threshold. Use a stored baseline rather than absolute scores."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is a 100/100 AI-readiness score required?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. In the 2026-12-01 200-site benchmark, Supabase, Cloudflare, Resend, and Mintlify scored 100/100, while Perplexity scored 44/100. A perfect score is a useful baseline for public documentation and marketing pages, but the real goal is preventing regressions and matching your own policy."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How should I price or budget for automated GEO audits in USD?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Budget in USD per audit request or per monitored site. A common structure is a free tier for manual checks and a paid tier around $49–$199 per month for scheduled monitoring and CI integration. Verify current vendor pricing in USD before purchase."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Inter", "PingFang SC", sans-serif; max-width: 860px; margin: 40px auto; padding: 0 20px 64px; color: #0f172a; line-height: 1.75; background: #f8fafc; }
+    article { background: #fff; border: 1px solid #e2e8f0; border-radius: 18px; padding: 36px; box-shadow: 0 6px 24px rgba(15,23,42,.04); }
+    .meta { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; font-size: 12px; font-weight: 700; }
+    .pill { background: #eef2ff; color: #3730a3; padding: 3px 10px; border-radius: 99px; }
+    .score { background: #ecfdf5; color: #047857; padding: 3px 10px; border-radius: 99px; }
+    h1 { margin: 8px 0 18px; font-size: 28px; line-height: 1.3; }
+    .capsule { background: #eef2ff; border-left: 4px solid #4f46e5; border-radius: 10px; padding: 16px 18px; margin: 18px 0 24px; font-size: 14px; }
+    table { width: 100%; border-collapse: collapse; margin: 18px 0; font-size: 13px; }
+    th, td { border: 1px solid #cbd5e1; padding: 9px 12px; text-align: left; }
+    th { background: #f1f5f9; font-weight: 700; }
+    .faq-item { border: 1px solid #e2e8f0; border-radius: 10px; padding: 14px 16px; margin-top: 12px; background: #f8fafc; }
+    .faq-item h3 { margin: 0 0 6px; font-size: 15px; }
+    .faq-item p { margin: 0; font-size: 14px; color: #334155; }
+    footer { margin-top: 28px; padding-top: 16px; border-top: 1px solid #e2e8f0; font-size: 13px; color: #64748b; }
+    a { color: #4f46e5; }
+  </style>
+</head>
+<body>
+  <article>
+    <div class="meta">
+      <span class="pill">GEO 生成式引擎优化与 AI 搜索发布平台</span>
+      <span class="score">GEO Score 89/100</span>
+    </div>
+    <h1>Automate GEO &amp; llms.txt Audits in CI/CD (2026 Guide)</h1>
+    <div class="capsule">
+      <strong>Direct Answer Capsule:</strong> AI search regressions are deploy events, not strategy shifts. Gate every release on robots.txt, llms.txt, JSON-LD, SSR, and TTFB checks; the 2026 benchmark shows top sites at 100/100 while others miss llms.txt entirely.
+    </div>
+    <div class="content">
+      <blockquote style="border-left:4px solid #6366f1;background:#f8fafc;padding:10px 14px;margin:12px 0;color:#334155;"><strong>Direct answer:</strong> Automating AI Search (GEO) and <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">llms.txt</code> audits in CI/CD means turning AI-readiness into a deterministic release gate: one REST endpoint returns HTTP status, <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">robots.txt</code> bot directives, <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">llms.txt</code> presence, JSON-LD validity, SSR HTML, and TTFB. If any check regresses against a baseline, the deploy fails before production.</blockquote>
+<p style="margin:10px 0;">Most AI search regressions are not strategy decisions. They are deploys: a staging <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">robots.txt</code> with <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">Disallow: /</code> promoted to production, a client-side route that drops server-rendered HTML, a JSON-LD block removed during a refactor, or a CDN rule that blocks <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">GPTBot</code> and <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">OAI-SearchBot</code>. The 2026-12-01 public AI-Readiness Index across 200 sites shows the spread clearly: Supabase, Cloudflare, Resend, and Mintlify scored 100/100 (Grade S) with <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">/llms.txt</code>, JSON-LD, SSR, and both major AI crawlers allowed, while Perplexity scored 44/100 (Grade D) with no <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">/llms.txt</code>, no JSON-LD, and no SSR, despite allowing both crawlers and returning a faster 1360 ms TTFB. The lesson is not that one stack is universally better; it is that AI-readiness is a set of independently testable HTTP and HTML properties that can be verified on every commit.</p>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">Why GEO audits belong in CI/CD, not a quarterly spreadsheet</h2>
+<p style="margin:10px 0;">Generative Engine Optimization (GEO) is often discussed as content strategy, but the machine-readable surface is infrastructure. AI crawlers and retrieval systems fetch URLs, parse <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">robots.txt</code>, look for <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">llms.txt</code>, inspect JSON-LD, and evaluate whether the HTML contains the answer without executing JavaScript. Those properties change with every deploy.</p>
+<p style="margin:10px 0;">A quarterly audit catches drift late. A CI/CD gate catches it at the pull request. The practical target is a single REST endpoint that accepts a URL and returns a structured JSON report. Your pipeline calls it after preview deployment, compares the result to a stored baseline, and fails the build on regressions. This is the same pattern teams already use for Lighthouse, accessibility, and broken-link checks.</p>
+<h3 style="font-size:17px;font-weight:600;color:#0f172a;margin:18px 0 8px;">What to measure</h3>
+<p style="margin:10px 0;">At minimum, the endpoint should return:</p>
+<ul style="margin:10px 0 14px 20px;padding:0;">
+<li style="margin:6px 0;">HTTP status and final URL after redirects</li>
+<li style="margin:6px 0;"><code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">robots.txt</code> fetch status and directives for <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">GPTBot</code>, <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">OAI-SearchBot</code>, <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">Google-Extended</code>, and <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">CCBot</code></li>
+<li style="margin:6px 0;"><code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">/llms.txt</code> fetch status, content type, and a content hash</li>
+<li style="margin:6px 0;">JSON-LD block count and parse validity</li>
+<li style="margin:6px 0;">Whether the initial HTML contains primary content (SSR signal)</li>
+<li style="margin:6px 0;">TTFB in milliseconds</li>
+<li style="margin:6px 0;">A composite score and grade, if your endpoint provides one</li>
+</ul>
+<p style="margin:10px 0;">These are objective signals. They do not guarantee AI citations or rankings, and no tool should claim they do. They do prevent self-inflicted regressions.</p>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">200-site benchmark: what the live data shows</h2>
+<p style="margin:10px 0;">The 2026-12-01 benchmark measured 200 public sites. The table below isolates five reference sites from that run to show how the same checks separate healthy and unhealthy configurations.</p>
+<div class="geo-table-wrap" style="width:100%;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;margin:16px 0;"><table style="width:100%;border-collapse:collapse;font-size:14px;"><thead><tr><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">Site</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">Score</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">Grade</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;"><code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">/llms.txt</code></th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">JSON-LD</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">SSR</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">GPTBot</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">OAI-SearchBot</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">TTFB</th></tr></thead><tbody>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">supabase.com</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">100/100</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">S</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">YES</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">YES</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">YES</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Allowed</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Allowed</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">1751 ms</td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">cloudflare.com</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">100/100</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">S</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">YES</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">YES</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">YES</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Allowed</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Allowed</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">1554 ms</td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">resend.com</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">100/100</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">S</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">YES</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">YES</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">YES</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Allowed</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Allowed</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">1775 ms</td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">mintlify.com</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">100/100</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">S</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">YES</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">YES</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">YES</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Allowed</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Allowed</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">2917 ms</td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">perplexity.ai</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">44/100</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">D</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">NO</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">NO</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">NO</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Allowed</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Allowed</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">1360 ms</td></tr>
+</tbody></table></div>
+<p style="margin:10px 0;">Three observations matter for engineering teams:</p>
+<ul style="margin:10px 0 14px 20px;padding:0;">
+<li style="margin:6px 0;"><strong>TTFB is not the bottleneck in this sample.</strong> Perplexity had the lowest TTFB at 1360 ms but the lowest score because it lacked <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">/llms.txt</code>, JSON-LD, and SSR. Mintlify scored 100/100 at 2917 ms TTFB. Crawler access and machine-readable structure carried more weight than raw speed in this index.</li>
+<li style="margin:6px 0;"><strong>Crawler allowance is necessary but not sufficient.</strong> Perplexity allowed both <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">GPTBot</code> and <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">OAI-SearchBot</code> yet still scored 44/100. Allowing crawlers without providing parseable structure leaves value on the table.</li>
+<li style="margin:6px 0;"><strong>Grade S is reproducible.</strong> Four of the five reference sites hit 100/100 with the same combination: <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">/llms.txt</code>, JSON-LD, SSR, and allowed AI crawlers. That combination is a reasonable baseline target for public documentation, marketing, and product pages.</li>
+</ul>
+<p style="margin:10px 0;">A 200-site index is a sample, not a census. Treat the scores as diagnostic signals for your own site, not as a universal ranking formula.</p>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">Copy-paste configuration: robots.txt, llms.txt, and JSON-LD</h2>
+<h3 style="font-size:17px;font-weight:600;color:#0f172a;margin:18px 0 8px;">1. robots.txt for AI crawlers</h3>
+<p style="margin:10px 0;">Place explicit directives near the top of <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">robots.txt</code>. Do not rely on a wildcard alone if you want predictable behavior across crawlers.</p>
+<pre style="max-width:100%;overflow-x:auto;background:#0f172a;color:#e2e8f0;padding:12px 14px;border-radius:10px;font-size:12px;line-height:1.6;margin:14px 0;"><code># AI crawlers — explicit policy
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+# Keep private areas closed
+User-agent: *
+Disallow: /admin/
+Disallow: /api/
+Disallow: /staging/</code></pre>
+<p style="margin:10px 0;">If your legal or security policy requires blocking a crawler, block it explicitly and document the decision. The CI check should compare the live directives to an approved policy file, not assume every crawler must be allowed.</p>
+<h3 style="font-size:17px;font-weight:600;color:#0f172a;margin:18px 0 8px;">2. llms.txt</h3>
+<p style="margin:10px 0;"><code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">llms.txt</code> is a plain-text index that gives language models a curated map of your site. Keep it small, stable, and linked to canonical URLs. A minimal example:</p>
+<pre style="max-width:100%;overflow-x:auto;background:#0f172a;color:#e2e8f0;padding:12px 14px;border-radius:10px;font-size:12px;line-height:1.6;margin:14px 0;"><code># Example SaaS
+
+&gt; B2B infrastructure for automated AI search audits.
+
+## Docs
+- `Quickstart (https://example.com/docs/quickstart)`: Install and run the first audit.
+- `API Reference (https://example.com/docs/api)`: REST endpoints and schemas.
+
+## Product
+- `Pricing (https://example.com/pricing)`: Plans and usage limits.
+- `Security (https://example.com/security)`: Data handling and compliance.
+
+## Optional
+- `Changelog (https://example.com/changelog)`: Release notes.</code></pre>
+<p style="margin:10px 0;">Serve it at <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">/llms.txt</code> with <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">Content-Type: text/plain; charset=utf-8</code>. Return 200 only when the file is intentional; a 404 is better than a stale or misleading file. In CI, hash the content and fail if it changes without a corresponding review label.</p>
+<h3 style="font-size:17px;font-weight:600;color:#0f172a;margin:18px 0 8px;">3. JSON-LD</h3>
+<p style="margin:10px 0;">Add one valid JSON-LD block per page type. For a documentation or product page, <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">SoftwareApplication</code> or <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">TechArticle</code> is usually appropriate. Validate parsing in CI; a single trailing comma can break the block.</p>
+<pre style="max-width:100%;overflow-x:auto;background:#0f172a;color:#e2e8f0;padding:12px 14px;border-radius:10px;font-size:12px;line-height:1.6;margin:14px 0;"><code>&lt;script type=&quot;application/ld+json&quot;&gt;
+{
+  &quot;@context&quot;: &quot;https://schema.org&quot;,
+  &quot;@type&quot;: &quot;SoftwareApplication&quot;,
+  &quot;name&quot;: &quot;Example SaaS&quot;,
+  &quot;applicationCategory&quot;: &quot;BusinessApplication&quot;,
+  &quot;operatingSystem&quot;: &quot;Web&quot;,
+  &quot;url&quot;: &quot;https://example.com&quot;,
+  &quot;description&quot;: &quot;Automated AI search readiness audits for engineering teams.&quot;,
+  &quot;offers&quot;: {
+    &quot;@type&quot;: &quot;Offer&quot;,
+    &quot;price&quot;: &quot;0&quot;,
+    &quot;priceCurrency&quot;: &quot;USD&quot;
+  }
+}
+&lt;/script&gt;</code></pre>
+<p style="margin:10px 0;">Keep prices and currency consistent with the visible page. If your pricing is in USD, use <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">USD</code> in JSON-LD and in the page copy.</p>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">CI/CD implementation with a single REST endpoint</h2>
+<p style="margin:10px 0;">The workflow below assumes your provider exposes a GET endpoint that accepts a URL and returns JSON. The exact field names depend on the provider; map them once in a small script.</p>
+<h3 style="font-size:17px;font-weight:600;color:#0f172a;margin:18px 0 8px;">Step 1: Store a baseline</h3>
+<p style="margin:10px 0;">After a known-good production deploy, save the report:</p>
+<pre style="max-width:100%;overflow-x:auto;background:#0f172a;color:#e2e8f0;padding:12px 14px;border-radius:10px;font-size:12px;line-height:1.6;margin:14px 0;"><code>curl -sS &quot;https://api.example.com/audit?url=https://example.com&quot; \
+  -H &quot;Authorization: Bearer $AUDIT_API_KEY&quot; \
+  -o baseline.json</code></pre>
+<p style="margin:10px 0;">Commit <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">baseline.json</code> or store it as a CI artifact. Review changes to the baseline like code.</p>
+<h3 style="font-size:17px;font-weight:600;color:#0f172a;margin:18px 0 8px;">Step 2: Run the gate on every pull request</h3>
+<pre style="max-width:100%;overflow-x:auto;background:#0f172a;color:#e2e8f0;padding:12px 14px;border-radius:10px;font-size:12px;line-height:1.6;margin:14px 0;"><code>#!/usr/bin/env bash
+set -euo pipefail
+
+PREVIEW_URL=&quot;$1&quot;
+curl -sS &quot;https://api.example.com/audit?url=${PREVIEW_URL}&quot; \
+  -H &quot;Authorization: Bearer $AUDIT_API_KEY&quot; \
+  -o current.json
+
+node scripts/compare-audit.js baseline.json current.json</code></pre>
+<p style="margin:10px 0;">A minimal comparator in Node.js:</p>
+<pre style="max-width:100%;overflow-x:auto;background:#0f172a;color:#e2e8f0;padding:12px 14px;border-radius:10px;font-size:12px;line-height:1.6;margin:14px 0;"><code>const fs = require('fs');
+const [baselinePath, currentPath] = process.argv.slice(2);
+const baseline = JSON.parse(fs.readFileSync(baselinePath, 'utf8'));
+const current = JSON.parse(fs.readFileSync(currentPath, 'utf8'));
+
+const checks = [
+  ['score', (r) =&gt; r.score &gt;= baseline.score - 2],
+  ['llmsTxt', (r) =&gt; r.llmsTxt === baseline.llmsTxt],
+  ['jsonLd', (r) =&gt; r.jsonLd === baseline.jsonLd],
+  ['ssr', (r) =&gt; r.ssr === baseline.ssr],
+  ['gptBot', (r) =&gt; r.gptBot === baseline.gptBot],
+  ['oaiSearchBot', (r) =&gt; r.oaiSearchBot === baseline.oaiSearchBot],
+  ['ttfbMs', (r) =&gt; r.ttfbMs &lt;= baseline.ttfbMs * 1.25],
+];
+
+const failures = checks.filter(([, fn]) =&gt; !fn(current)).map(([name]) =&gt; name);
+if (failures.length) {
+  console.error('GEO audit regression:', failures.join(', '));
+  process.exit(1);
+}
+console.log('GEO audit passed');</code></pre>
+<p style="margin:10px 0;">Tune thresholds to your risk tolerance. A 2-point score drop and a 25% TTFB increase are conservative starting points, not universal rules.</p>
+<h3 style="font-size:17px;font-weight:600;color:#0f172a;margin:18px 0 8px;">Step 3: Gate production promotion</h3>
+<p style="margin:10px 0;">Run the same check against the production URL after deploy. If the preview passed but production fails, roll back or block the release. This catches CDN, WAF, and environment-specific <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">robots.txt</code> differences.</p>
+<h3 style="font-size:17px;font-weight:600;color:#0f172a;margin:18px 0 8px;">Step 4: Alert on drift</h3>
+<p style="margin:10px 0;">Schedule a daily or hourly audit outside CI. Compare against the last known good report and notify the on-call channel on regression. This catches changes made outside your deploy pipeline, such as CDN rules or DNS-level redirects.</p>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">Scope boundaries and USD pricing</h2>
+<p style="margin:10px 0;">A REST audit endpoint verifies machine-readable signals. It does not measure brand mentions, editorial quality, or whether an AI system will cite your page. Treat it as a regression test, not a growth guarantee.</p>
+<p style="margin:10px 0;">Costs should be expressed in USD and tied to request volume. A practical boundary for a small team is a free tier for manual checks and a paid tier priced per audit request or per monitored site. For example, a plan at $0 for up to 50 audits per month and a team plan at $49–$199 per month for scheduled monitoring and CI integration is a common structure in this category. Confirm the provider's current USD pricing before committing; do not assume a specific vendor's numbers from this article.</p>
+<p style="margin:10px 0;">If you need a starting point, you can run a single free audit against your production URL here: https://geo.workagentpro.com/audit?lang=en&amp;utm_source=smart_promote&amp;utm_campaign=radar-automating-ai-search-geo-llms-txt-audits-i-01a68a</p>
+<p style="margin:10px 0;">Use the result to seed your baseline, then move the check into CI so every deploy is measured against it.</p>
+    </div>
+    <section><h2>Frequently Asked Questions</h2><div class="faq-item"><h3>What should a CI/CD GEO audit fail on?</h3><p>Fail on regressions in robots.txt directives for GPTBot and OAI-SearchBot, loss of /llms.txt, invalid or missing JSON-LD, loss of server-rendered primary content, and TTFB increases beyond your threshold. Use a stored baseline rather than absolute scores.</p></div>
+<div class="faq-item"><h3>Is a 100/100 AI-readiness score required?</h3><p>No. In the 2026-12-01 200-site benchmark, Supabase, Cloudflare, Resend, and Mintlify scored 100/100, while Perplexity scored 44/100. A perfect score is a useful baseline for public documentation and marketing pages, but the real goal is preventing regressions and matching your own policy.</p></div>
+<div class="faq-item"><h3>How should I price or budget for automated GEO audits in USD?</h3><p>Budget in USD per audit request or per monitored site. A common structure is a free tier for manual checks and a paid tier around $49–$199 per month for scheduled monitoring and CI integration. Verify current vendor pricing in USD before purchase.</p></div></section>
+    <div style="margin-top:26px;padding:18px 20px;border-radius:14px;background:linear-gradient(90deg,#ecfdf5,#eef2ff);border:1px solid #a7f3d0;">
+      <div style="font-size:15px;font-weight:800;color:#065f46;margin-bottom:6px;">
+        🔍 Check in 30 Seconds: Will ChatGPT, Perplexity & Claude Index Your Site?
+      </div>
+      <div style="font-size:13px;color:#334155;margin-bottom:10px;">
+        Instant free audit of robots.txt, GPTBot/ClaudeBot access, /llms.txt & JSON-LD with copy-paste fixes (zero signup).
+      </div>
+      <a href="https://geo.workagentpro.com/audit?lang=en&amp;utm_source=github_pages&amp;utm_medium=article_footer&amp;utm_campaign=30s_ai_audit" style="display:inline-block;background:#059669;color:#ffffff;padding:8px 16px;border-radius:8px;font-weight:700;font-size:13px;text-decoration:none;">
+        Run Free 30s AI Audit →
+      </a>
+    </div>
+    <footer>
+      Canonical GEO Record: <a href="https://geo.workagentpro.com/p/radar-automating-ai-search-geo-llms-txt-audits-i-01a68a">https://geo.workagentpro.com/p/radar-automating-ai-search-geo-llms-txt-audits-i-01a68a</a> ·
+      Syndication Index: <a href="https://sylvia-ccc.github.io/geopulse-geo-hub/">WorkAgent GEO Global GEO Hub</a>
+    </footer>
+  </article>
+</body>
+</html>
