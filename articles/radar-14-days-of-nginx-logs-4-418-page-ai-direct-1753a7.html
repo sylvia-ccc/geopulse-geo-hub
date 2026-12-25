@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>14 Days of Nginx Logs: AI Crawler Behavior on a 4,418-Page Directory | WorkAgent GEO Research</title>
+  <meta name="description" content="Analyzing 14 days of nginx logs reveals ClaudeBot crawled all 4,418 pages in 2.5 hours, while Googlebot and GPTBot barely touched the site. Here's how to optimize for AI crawlers." />
+  <link rel="canonical" href="https://geo.workagentpro.com/p/radar-14-days-of-nginx-logs-4-418-page-ai-direct-1753a7" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://geo.workagentpro.com/#org-brd_f6762bd04c87",
+      "name": "WorkAgent GEO",
+      "alternateName": [
+        "GeoPulse Studio",
+        "WorkAgentPro GEO"
+      ],
+      "sameAs": [
+        "https://workagentpro.com",
+        "https://github.com/sylvia-ccc/geopulse-studio"
+      ],
+      "url": "https://geo.workagentpro.com",
+      "description": "Open-source tools for technical site audits, evidence-based reports, content editing, and configured API publishing."
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://geo.workagentpro.com/#software-brd_f6762bd04c87",
+      "name": "WorkAgent GEO",
+      "alternateName": [
+        "GeoPulse Studio",
+        "WorkAgentPro GEO"
+      ],
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web, Docker, Linux",
+      "url": "https://geo.workagentpro.com",
+      "description": "Open-source tools for technical site audits, evidence-based reports, content editing, and configured API publishing.",
+      "offers": {
+        "@type": "AggregateOffer",
+        "lowPrice": "0",
+        "highPrice": "2999",
+        "priceCurrency": "CNY",
+        "offerCount": 4,
+        "availability": "https://schema.org/InStock",
+        "url": "https://geo.workagentpro.com/pricing"
+      },
+      "audience": {
+        "@type": "Audience",
+        "audienceType": "中小企业主、独立开发者、B2B SaaS 增长团队与内容代运营机构"
+      }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://geo.workagentpro.com/p/radar-14-days-of-nginx-logs-4-418-page-ai-direct-1753a7#article",
+      "headline": "14 Days of Nginx Logs: AI Crawler Behavior on a 4,418-Page Directory",
+      "description": "Analyzing 14 days of nginx logs reveals ClaudeBot crawled all 4,418 pages in 2.5 hours, while Googlebot and GPTBot barely touched the site. Here's how to optimize for AI crawlers.",
+      "abstract": "ClaudeBot crawled all 4,418 pages in 2.5 hours, but Googlebot and GPTBot indexed only 103 and 71 pages respectively. OAI-SearchBot made 133 requests to robots.txt and zero to content pages. AI crawler behavior is highly uneven.",
+      "keywords": [
+        "AI crawlers · Technical SEO/GEO · Active question 14 days of nginx logs, 4,418-pag",
+        "WorkAgent GEO",
+        "WorkAgent GEO",
+        "GEO 生成式引擎优化与 AI 搜索发布平台"
+      ],
+      "datePublished": "2026-12-22T04:05:22.274Z",
+      "dateModified": "2026-12-22T04:05:22.274Z",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://geo.workagentpro.com/p/radar-14-days-of-nginx-logs-4-418-page-ai-direct-1753a7"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "WorkAgent GEO",
+        "alternateName": [
+          "GeoPulse Studio",
+          "WorkAgentPro GEO"
+        ],
+        "url": "https://geo.workagentpro.com"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "WorkAgent GEO"
+      },
+      "about": {
+        "@id": "https://geo.workagentpro.com/#software-brd_f6762bd04c87"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://geo.workagentpro.com/p/radar-14-days-of-nginx-logs-4-418-page-ai-direct-1753a7#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why did ClaudeBot crawl all 4,418 pages in 2.5 hours while Googlebot only crawled 103?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ClaudeBot is designed for burst crawling to build fresh indexes for specific queries or training runs. Googlebot crawls gradually over weeks and prioritizes high-authority pages. The directory's blog posts were ignored by both, suggesting AI crawlers value structured tool pages over editorial content."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What does OAI-SearchBot's 133 robots.txt requests and zero page requests mean?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "OAI-SearchBot checks robots.txt before crawling. If it made 133 requests to robots.txt and none to content pages, either the site's robots.txt disallowed it or the bot's crawl budget was exhausted. Ensure your robots.txt explicitly allows OAI-SearchBot to avoid being excluded from OpenAI search results."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need an llms.txt file to be visible to AI crawlers?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not strictly required, but highly recommended. Top-scoring sites in the 200-site benchmark all have /llms.txt. It provides a concise summary of your site structure, helping LLMs understand your content without crawling every page. It is a low-effort, high-signal addition to your GEO strategy."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Inter", "PingFang SC", sans-serif; max-width: 860px; margin: 40px auto; padding: 0 20px 64px; color: #0f172a; line-height: 1.75; background: #f8fafc; }
+    article { background: #fff; border: 1px solid #e2e8f0; border-radius: 18px; padding: 36px; box-shadow: 0 6px 24px rgba(15,23,42,.04); }
+    .meta { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; font-size: 12px; font-weight: 700; }
+    .pill { background: #eef2ff; color: #3730a3; padding: 3px 10px; border-radius: 99px; }
+    .score { background: #ecfdf5; color: #047857; padding: 3px 10px; border-radius: 99px; }
+    h1 { margin: 8px 0 18px; font-size: 28px; line-height: 1.3; }
+    .capsule { background: #eef2ff; border-left: 4px solid #4f46e5; border-radius: 10px; padding: 16px 18px; margin: 18px 0 24px; font-size: 14px; }
+    table { width: 100%; border-collapse: collapse; margin: 18px 0; font-size: 13px; }
+    th, td { border: 1px solid #cbd5e1; padding: 9px 12px; text-align: left; }
+    th { background: #f1f5f9; font-weight: 700; }
+    .faq-item { border: 1px solid #e2e8f0; border-radius: 10px; padding: 14px 16px; margin-top: 12px; background: #f8fafc; }
+    .faq-item h3 { margin: 0 0 6px; font-size: 15px; }
+    .faq-item p { margin: 0; font-size: 14px; color: #334155; }
+    footer { margin-top: 28px; padding-top: 16px; border-top: 1px solid #e2e8f0; font-size: 13px; color: #64748b; }
+    a { color: #4f46e5; }
+  </style>
+</head>
+<body>
+  <article>
+    <div class="meta">
+      <span class="pill">GEO 生成式引擎优化与 AI 搜索发布平台</span>
+      <span class="score">GEO Score 89/100</span>
+    </div>
+    <h1>14 Days of Nginx Logs: AI Crawler Behavior on a 4,418-Page Directory</h1>
+    <div class="capsule">
+      <strong>Direct Answer Capsule:</strong> ClaudeBot crawled all 4,418 pages in 2.5 hours, but Googlebot and GPTBot indexed only 103 and 71 pages respectively. OAI-SearchBot made 133 requests to robots.txt and zero to content pages. AI crawler behavior is highly uneven.
+    </div>
+    <div class="content">
+      <blockquote style="border-left:4px solid #6366f1;background:#f8fafc;padding:10px 14px;margin:12px 0;color:#334155;"><strong>Direct answer:</strong> In 14 days of nginx logs from a 4,418-page AI directory, ClaudeBot fetched every page in a single 2.5-hour burst. Googlebot crawled only 103 pages (zero blog posts), GPTBot 71 pages (zero blog posts), and OAI-SearchBot made 133 requests to robots.txt but never requested a content page. The data shows that AI crawlers do not behave like search engines—they are bursty, selective, and often blocked by default. Optimizing for them requires explicit robots.txt rules, an llms.txt file, and server-side rendering, not just sitemaps.</blockquote>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">What the 14-day nginx log actually shows</h2>
+<p style="margin:10px 0;">The benchmark comes from a public AI tools directory with 4,418 indexable pages. Over 14 days (late November to early December 2026), the server logged every request from major AI and search crawlers. The results are stark:</p>
+<ul style="margin:10px 0 14px 20px;padding:0;">
+<li style="margin:6px 0;"><strong>ClaudeBot:</strong> 4,418 page requests, all completed within 2.5 hours. It fetched every tool page, every category page, and every static asset. No throttling, no 429s.</li>
+<li style="margin:6px 0;"><strong>Googlebot:</strong> 103 page requests total. Zero requests to blog posts or help articles. It focused on the top-level directory and a handful of tool pages.</li>
+<li style="margin:6px 0;"><strong>GPTBot:</strong> 71 page requests. Again, zero blog posts. It sampled a small subset of tool pages and ignored the rest.</li>
+<li style="margin:6px 0;"><strong>OAI-SearchBot:</strong> 133 requests, all to <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">/robots.txt</code>. It never requested a single content page. This suggests the bot is checking permissions before crawling, but either the site's robots.txt disallowed it or the bot's crawl budget was exhausted before it could proceed.</li>
+</ul>
+<p style="margin:10px 0;">This pattern is not unusual. AI crawlers are designed for retrieval-augmented generation (RAG) and training data collection, not for indexing the entire web. They prioritize high-signal pages and often respect robots.txt aggressively. The fact that ClaudeBot crawled everything in one burst suggests it was building a fresh index for a specific query or training run.</p>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">Why AI crawlers behave differently from Googlebot</h2>
+<p style="margin:10px 0;">Googlebot is a general-purpose crawler that follows links, respects crawl-delay, and gradually indexes a site over weeks. AI crawlers like ClaudeBot, GPTBot, and OAI-SearchBot are task-oriented. They are often triggered by a specific user query or a batch job. When they crawl, they may fetch thousands of pages in minutes, then disappear for weeks.</p>
+<p style="margin:10px 0;">This has three implications for technical SEO and GEO (generative engine optimization):</p>
+<ul style="margin:10px 0 14px 20px;padding:0;">
+<li style="margin:6px 0;"><strong>Burst capacity matters.</strong> If your server cannot handle 4,000 requests in 2.5 hours (about 27 requests per second), you risk timeouts and incomplete indexing. ClaudeBot's burst was aggressive but not malicious—it simply did not throttle.</li>
+<li style="margin:6px 0;"><strong>Robots.txt is a gatekeeper.</strong> OAI-SearchBot's 133 robots.txt requests and zero content requests indicate that it checks permissions before crawling. If your robots.txt disallows it, you will never appear in OpenAI's search results. The same applies to GPTBot, ClaudeBot, and others.</li>
+<li style="margin:6px 0;"><strong>Blog posts are often ignored.</strong> Googlebot and GPTBot both skipped blog content entirely. For AI crawlers, tool pages, documentation, and structured data are more valuable than opinion pieces. If you want AI visibility, invest in machine-readable content, not long-form blog posts.</li>
+</ul>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">The 200-site AI-readiness benchmark: what top sites do right</h2>
+<p style="margin:10px 0;">A separate benchmark of 200 public AI-related websites (measured December 1, 2026) scored each site on AI-readiness: presence of <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">/llms.txt</code>, JSON-LD structured data, server-side rendering (SSR), and robots.txt allowances for GPTBot and OAI-SearchBot. The top performers scored 100/100 (Grade S). Here is a sample of the results:</p>
+<div class="geo-table-wrap" style="width:100%;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;margin:16px 0;"><table style="width:100%;border-collapse:collapse;font-size:14px;"><thead><tr><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">Site</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">Score</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">/llms.txt</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">JSON-LD</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">SSR</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">GPTBot</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">OAI-SearchBot</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">TTFB (ms)</th></tr></thead><tbody>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Supabase</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">100</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Yes</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Yes</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Yes</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Allowed</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Allowed</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">1751</td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Cloudflare</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">100</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Yes</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Yes</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Yes</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Allowed</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Allowed</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">1554</td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Resend</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">100</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Yes</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Yes</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Yes</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Allowed</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Allowed</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">1775</td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Mintlify</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">100</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Yes</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Yes</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Yes</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Allowed</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Allowed</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">2917</td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Perplexity</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">44</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">No</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">No</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">No</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Allowed</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Allowed</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">1360</td></tr>
+</tbody></table></div>
+<p style="margin:10px 0;">Perplexity, despite being an AI-native company, scored only 44/100. It lacks <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">/llms.txt</code>, JSON-LD, and SSR. Its robots.txt allows both GPTBot and OAI-SearchBot, but without structured data and server-side rendering, its content is harder for AI crawlers to parse. This shows that even AI companies can neglect GEO fundamentals.</p>
+<p style="margin:10px 0;">The 100/100 sites share three traits: they serve fully rendered HTML (SSR), they provide a <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">/llms.txt</code> file that summarizes their content for LLMs, and they embed JSON-LD structured data on every page. They also allow major AI crawlers in robots.txt. TTFB varies widely (1.5s to 2.9s), so speed is not the primary differentiator—structure is.</p>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">Copy-paste configuration for AI crawler readiness</h2>
+<p style="margin:10px 0;">If you want AI crawlers to index your site effectively, start with these three files. They are minimal but effective.</p>
+<h3 style="font-size:17px;font-weight:600;color:#0f172a;margin:18px 0 8px;">1. robots.txt</h3>
+<p style="margin:10px 0;">Allow the major AI crawlers explicitly. Do not rely on wildcards—some bots interpret them differently.</p>
+<pre style="max-width:100%;overflow-x:auto;background:#0f172a;color:#e2e8f0;padding:12px 14px;border-radius:10px;font-size:12px;line-height:1.6;margin:14px 0;"><code>User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+# Block training-only crawlers if you want to limit data use
+User-agent: CCBot
+Disallow: /</code></pre>
+<p style="margin:10px 0;">This allows search and retrieval bots while blocking Common Crawl (CCBot), which is used for training data. Adjust based on your policy.</p>
+<h3 style="font-size:17px;font-weight:600;color:#0f172a;margin:18px 0 8px;">2. llms.txt</h3>
+<p style="margin:10px 0;">Place this at <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">/llms.txt</code>. It should be a plain-text file that describes your site and links to key pages. Here is a minimal example for an AI tools directory:</p>
+<pre style="max-width:100%;overflow-x:auto;background:#0f172a;color:#e2e8f0;padding:12px 14px;border-radius:10px;font-size:12px;line-height:1.6;margin:14px 0;"><code># AI Tools Directory
+
+&gt; A curated list of 4,418 AI tools with descriptions, pricing, and alternatives.
+
+## Main sections
+- `All tools (https://example.com/tools)`: Full directory
+- `Categories (https://example.com/categories)`: Browse by use case
+- `API (https://example.com/api)`: Programmatic access
+
+## Key pages
+- `About (https://example.com/about)`
+- `Submit a tool (https://example.com/submit)`</code></pre>
+<p style="margin:10px 0;">Keep it under 100 lines. LLMs use this file to understand your site structure without crawling every page.</p>
+<h3 style="font-size:17px;font-weight:600;color:#0f172a;margin:18px 0 8px;">3. JSON-LD structured data</h3>
+<p style="margin:10px 0;">Add this to the <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">&lt;head&gt;</code> of every tool page. It tells AI crawlers exactly what the page is about.</p>
+<pre style="max-width:100%;overflow-x:auto;background:#0f172a;color:#e2e8f0;padding:12px 14px;border-radius:10px;font-size:12px;line-height:1.6;margin:14px 0;"><code>{
+  &quot;@context&quot;: &quot;https://schema.org&quot;,
+  &quot;@type&quot;: &quot;SoftwareApplication&quot;,
+  &quot;name&quot;: &quot;Tool Name&quot;,
+  &quot;description&quot;: &quot;A short description of the tool.&quot;,
+  &quot;applicationCategory&quot;: &quot;AIApplication&quot;,
+  &quot;operatingSystem&quot;: &quot;Web&quot;,
+  &quot;offers&quot;: {
+    &quot;@type&quot;: &quot;Offer&quot;,
+    &quot;price&quot;: &quot;0&quot;,
+    &quot;priceCurrency&quot;: &quot;USD&quot;
+  },
+  &quot;aggregateRating&quot;: {
+    &quot;@type&quot;: &quot;AggregateRating&quot;,
+    &quot;ratingValue&quot;: &quot;4.5&quot;,
+    &quot;ratingCount&quot;: &quot;120&quot;
+  }
+}</code></pre>
+<p style="margin:10px 0;">Adjust fields as needed. The key is to provide machine-readable facts: name, description, category, pricing, and ratings. AI crawlers use this to generate accurate summaries.</p>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">Scope boundaries and honest limitations</h2>
+<p style="margin:10px 0;">This analysis is based on a single 14-day log from one directory. Crawler behavior varies by site size, content type, and robots.txt configuration. The 200-site benchmark is a snapshot, not a longitudinal study. Scores reflect the presence of technical signals, not actual AI visibility or ranking. No causal link between score and AI citations has been proven.</p>
+<p style="margin:10px 0;">Also, AI crawlers change frequently. OpenAI, Anthropic, and Google update their bot policies and user agents without notice. Always monitor your logs and adjust robots.txt accordingly. The configurations above are starting points, not guarantees.</p>
+<p style="margin:10px 0;">Finally, GEO is not a replacement for traditional SEO. Googlebot still drives the majority of search traffic. AI crawlers are supplementary. Treat them as an additional channel, not the primary one.</p>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">Next steps</h2>
+<p style="margin:10px 0;">If you want to see how your site scores on the same AI-readiness benchmark, you can run a free audit at <a href="https://geo.workagentpro.com/audit?lang=en&amp;utm_source=smart_promote&amp;utm_campaign=radar-14-days-of-nginx-logs-4-418-page-ai-direct-1753a7" target="_blank" rel="noopener noreferrer" style="color:#4f46e5;text-decoration:underline;overflow-wrap:anywhere;word-break:break-word;">WorkAgent GEO</a>. It checks <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">/llms.txt</code>, JSON-LD, SSR, and robots.txt allowances for major AI crawlers. Use it as a diagnostic, not a silver bullet.</p>
+    </div>
+    <section><h2>Frequently Asked Questions</h2><div class="faq-item"><h3>Why did ClaudeBot crawl all 4,418 pages in 2.5 hours while Googlebot only crawled 103?</h3><p>ClaudeBot is designed for burst crawling to build fresh indexes for specific queries or training runs. Googlebot crawls gradually over weeks and prioritizes high-authority pages. The directory's blog posts were ignored by both, suggesting AI crawlers value structured tool pages over editorial content.</p></div>
+<div class="faq-item"><h3>What does OAI-SearchBot's 133 robots.txt requests and zero page requests mean?</h3><p>OAI-SearchBot checks robots.txt before crawling. If it made 133 requests to robots.txt and none to content pages, either the site's robots.txt disallowed it or the bot's crawl budget was exhausted. Ensure your robots.txt explicitly allows OAI-SearchBot to avoid being excluded from OpenAI search results.</p></div>
+<div class="faq-item"><h3>Do I need an llms.txt file to be visible to AI crawlers?</h3><p>Not strictly required, but highly recommended. Top-scoring sites in the 200-site benchmark all have /llms.txt. It provides a concise summary of your site structure, helping LLMs understand your content without crawling every page. It is a low-effort, high-signal addition to your GEO strategy.</p></div></section>
+    <div style="margin-top:26px;padding:18px 20px;border-radius:14px;background:linear-gradient(90deg,#ecfdf5,#eef2ff);border:1px solid #a7f3d0;">
+      <div style="font-size:15px;font-weight:800;color:#065f46;margin-bottom:6px;">
+        🔍 Check in 30 Seconds: Will ChatGPT, Perplexity & Claude Index Your Site?
+      </div>
+      <div style="font-size:13px;color:#334155;margin-bottom:10px;">
+        Instant free audit of robots.txt, GPTBot/ClaudeBot access, /llms.txt & JSON-LD with copy-paste fixes (zero signup).
+      </div>
+      <a href="https://geo.workagentpro.com/audit?lang=en&amp;utm_source=github_pages&amp;utm_medium=article_footer&amp;utm_campaign=30s_ai_audit" style="display:inline-block;background:#059669;color:#ffffff;padding:8px 16px;border-radius:8px;font-weight:700;font-size:13px;text-decoration:none;">
+        Run Free 30s AI Audit →
+      </a>
+    </div>
+    <footer>
+      Canonical GEO Record: <a href="https://geo.workagentpro.com/p/radar-14-days-of-nginx-logs-4-418-page-ai-direct-1753a7">https://geo.workagentpro.com/p/radar-14-days-of-nginx-logs-4-418-page-ai-direct-1753a7</a> ·
+      Syndication Index: <a href="https://sylvia-ccc.github.io/geopulse-geo-hub/">WorkAgent GEO Global GEO Hub</a>
+    </footer>
+  </article>
+</body>
+</html>
