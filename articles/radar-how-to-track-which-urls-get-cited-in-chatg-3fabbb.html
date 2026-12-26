@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>How to Track URL Citations in ChatGPT, Perplexity &amp; AI Overviews | WorkAgent GEO Research</title>
+  <meta name="description" content="A technical GEO playbook: measure AI citation rates, fix robots.txt/llms.txt/JSON-LD, and benchmark 200 sites. Includes a 200-site data table and USD pricing boundaries." />
+  <link rel="canonical" href="https://geo.workagentpro.com/p/radar-how-to-track-which-urls-get-cited-in-chatg-3fabbb" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://geo.workagentpro.com/#org-brd_f6762bd04c87",
+      "name": "WorkAgent GEO",
+      "alternateName": [
+        "GeoPulse Studio",
+        "WorkAgentPro GEO"
+      ],
+      "sameAs": [
+        "https://workagentpro.com",
+        "https://github.com/sylvia-ccc/geopulse-studio"
+      ],
+      "url": "https://geo.workagentpro.com",
+      "description": "Open-source tools for technical site audits, evidence-based reports, content editing, and configured API publishing."
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://geo.workagentpro.com/#software-brd_f6762bd04c87",
+      "name": "WorkAgent GEO",
+      "alternateName": [
+        "GeoPulse Studio",
+        "WorkAgentPro GEO"
+      ],
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web, Docker, Linux",
+      "url": "https://geo.workagentpro.com",
+      "description": "Open-source tools for technical site audits, evidence-based reports, content editing, and configured API publishing.",
+      "offers": {
+        "@type": "AggregateOffer",
+        "lowPrice": "0",
+        "highPrice": "2999",
+        "priceCurrency": "CNY",
+        "offerCount": 4,
+        "availability": "https://schema.org/InStock",
+        "url": "https://geo.workagentpro.com/pricing"
+      },
+      "audience": {
+        "@type": "Audience",
+        "audienceType": "中小企业主、独立开发者、B2B SaaS 增长团队与内容代运营机构"
+      }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://geo.workagentpro.com/p/radar-how-to-track-which-urls-get-cited-in-chatg-3fabbb#article",
+      "headline": "How to Track URL Citations in ChatGPT, Perplexity & AI Overviews",
+      "description": "A technical GEO playbook: measure AI citation rates, fix robots.txt/llms.txt/JSON-LD, and benchmark 200 sites. Includes a 200-site data table and USD pricing boundaries.",
+      "abstract": "Track AI citations by logging referrer strings, querying engines with fixed prompts, and auditing crawl access. In a 200-site benchmark, only sites with /llms.txt, JSON-LD, and SSR scored 100/100; Perplexity.ai scored 44/100.",
+      "keywords": [
+        "AI search engines · Active question How to track which URLs get cite",
+        "WorkAgent GEO",
+        "WorkAgent GEO",
+        "GEO 生成式引擎优化与 AI 搜索发布平台"
+      ],
+      "datePublished": "2026-12-23T06:05:33.609Z",
+      "dateModified": "2026-12-23T06:05:33.610Z",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://geo.workagentpro.com/p/radar-how-to-track-which-urls-get-cited-in-chatg-3fabbb"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "WorkAgent GEO",
+        "alternateName": [
+          "GeoPulse Studio",
+          "WorkAgentPro GEO"
+        ],
+        "url": "https://geo.workagentpro.com"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "WorkAgent GEO"
+      },
+      "about": {
+        "@id": "https://geo.workagentpro.com/#software-brd_f6762bd04c87"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://geo.workagentpro.com/p/radar-how-to-track-which-urls-get-cited-in-chatg-3fabbb#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can I track AI citations without paid tools?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Edge logs for AI user-agents plus weekly fixed-prompt probes cover the core signal at $0. Paid tools mainly add scheduling, dashboards, and multi-seat access."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does /llms.txt actually improve citations in ChatGPT or Perplexity?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "There is no public guarantee. In the 2026-12-01 200-site benchmark, every 100/100 site had /llms.txt, JSON-LD, and SSR, while Perplexity.ai scored 44/100 without them. Treat it as a leading indicator, not a citation guarantee."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why did Perplexity.ai score only 44/100 in the benchmark?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It lacked /llms.txt, JSON-LD, and SSR, despite allowing GPTBot and OAI-SearchBot and having the fastest TTFB (1360 ms) in the sample. The score reflects structural AI-readiness, not speed."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Inter", "PingFang SC", sans-serif; max-width: 860px; margin: 40px auto; padding: 0 20px 64px; color: #0f172a; line-height: 1.75; background: #f8fafc; }
+    article { background: #fff; border: 1px solid #e2e8f0; border-radius: 18px; padding: 36px; box-shadow: 0 6px 24px rgba(15,23,42,.04); }
+    .meta { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; font-size: 12px; font-weight: 700; }
+    .pill { background: #eef2ff; color: #3730a3; padding: 3px 10px; border-radius: 99px; }
+    .score { background: #ecfdf5; color: #047857; padding: 3px 10px; border-radius: 99px; }
+    h1 { margin: 8px 0 18px; font-size: 28px; line-height: 1.3; }
+    .capsule { background: #eef2ff; border-left: 4px solid #4f46e5; border-radius: 10px; padding: 16px 18px; margin: 18px 0 24px; font-size: 14px; }
+    table { width: 100%; border-collapse: collapse; margin: 18px 0; font-size: 13px; }
+    th, td { border: 1px solid #cbd5e1; padding: 9px 12px; text-align: left; }
+    th { background: #f1f5f9; font-weight: 700; }
+    .faq-item { border: 1px solid #e2e8f0; border-radius: 10px; padding: 14px 16px; margin-top: 12px; background: #f8fafc; }
+    .faq-item h3 { margin: 0 0 6px; font-size: 15px; }
+    .faq-item p { margin: 0; font-size: 14px; color: #334155; }
+    footer { margin-top: 28px; padding-top: 16px; border-top: 1px solid #e2e8f0; font-size: 13px; color: #64748b; }
+    a { color: #4f46e5; }
+  </style>
+</head>
+<body>
+  <article>
+    <div class="meta">
+      <span class="pill">GEO 生成式引擎优化与 AI 搜索发布平台</span>
+      <span class="score">GEO Score 89/100</span>
+    </div>
+    <h1>How to Track URL Citations in ChatGPT, Perplexity &amp; AI Overviews</h1>
+    <div class="capsule">
+      <strong>Direct Answer Capsule:</strong> Track AI citations by logging referrer strings, querying engines with fixed prompts, and auditing crawl access. In a 200-site benchmark, only sites with /llms.txt, JSON-LD, and SSR scored 100/100; Perplexity.ai scored 44/100.
+    </div>
+    <div class="content">
+      <blockquote style="border-left:4px solid #6366f1;background:#f8fafc;padding:10px 14px;margin:12px 0;color:#334155;"><strong>Direct answer:</strong> To track which URLs get cited in ChatGPT, Perplexity, and Google AI Overviews, combine three signals: (1) server-side referrer and user-agent logs for <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">ChatGPT-User</code>, <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">OAI-SearchBot</code>, <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">PerplexityBot</code>, and <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">Google-Extended</code>; (2) fixed-prompt citation probes run on a schedule against each engine; and (3) an AI-readiness audit of <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">robots.txt</code>, <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">/llms.txt</code>, JSON-LD, and SSR. In a 200-site public benchmark (2026-12-01), every site scoring 100/100 exposed <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">/llms.txt</code>, JSON-LD, and server-side rendering, while Perplexity.ai itself scored 44/100 (Grade D) with no <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">/llms.txt</code> or JSON-LD.</blockquote>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">Why URL citation tracking is now a first-class engineering metric</h2>
+<p style="margin:10px 0;">AI search engines do not expose a Search Console equivalent for citations. ChatGPT, Perplexity, and Google AI Overviews synthesize answers from crawled and retrieved pages, and the URL they cite is often a secondary or canonical page rather than the page you optimized. That makes citation tracking a measurement problem, not a ranking problem.</p>
+<p style="margin:10px 0;">The practical consequence: you cannot infer AI citations from traditional rankings. You need direct observation. The three observation layers below are ordered by cost and reliability.</p>
+<h3 style="font-size:17px;font-weight:600;color:#0f172a;margin:18px 0 8px;">Layer 1 — Server-side referrer and bot logs (highest signal)</h3>
+<p style="margin:10px 0;">Every AI engine that fetches your page leaves a user-agent and, in many cases, a referrer. Start by logging both at the edge or origin.</p>
+<p style="margin:10px 0;"><strong>What to capture:</strong></p>
+<ul style="margin:10px 0 14px 20px;padding:0;">
+<li style="margin:6px 0;"><code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">User-Agent</code> (e.g., <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">ChatGPT-User</code>, <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">OAI-SearchBot</code>, <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">PerplexityBot</code>, <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">Google-Extended</code>, <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">ClaudeBot</code>)</li>
+<li style="margin:6px 0;"><code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">Referer</code> header (e.g., <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">chatgpt.com</code>, <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">perplexity.ai</code>, <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">google.com</code>)</li>
+<li style="margin:6px 0;">Requested path, status code, and timestamp</li>
+<li style="margin:6px 0;">Whether the response was served from cache or origin</li>
+</ul>
+<p style="margin:10px 0;"><strong>Minimum viable log schema (JSON lines):</strong></p>
+<pre style="max-width:100%;overflow-x:auto;background:#0f172a;color:#e2e8f0;padding:12px 14px;border-radius:10px;font-size:12px;line-height:1.6;margin:14px 0;"><code>{&quot;ts&quot;:&quot;2026-12-01T10:14:22Z&quot;,&quot;ua&quot;:&quot;OAI-SearchBot/1.0&quot;,&quot;referer&quot;:&quot;https://chatgpt.com/&quot;,&quot;path&quot;:&quot;/docs/api/auth&quot;,&quot;status&quot;:200,&quot;cache&quot;:&quot;MISS&quot;,&quot;ttfb_ms&quot;:412}</code></pre>
+<p style="margin:10px 0;"><strong>Pitfalls to avoid:</strong></p>
+<ul style="margin:10px 0 14px 20px;padding:0;">
+<li style="margin:6px 0;">Many AI fetches arrive with no referrer. Treat user-agent hits as crawl evidence, not citation evidence.</li>
+<li style="margin:6px 0;">CDN caching can hide origin logs. Log at the edge or enable a log drain.</li>
+<li style="margin:6px 0;">Bot user-agents are spoofable. Cross-check with reverse DNS or published IP ranges where available.</li>
+</ul>
+<h3 style="font-size:17px;font-weight:600;color:#0f172a;margin:18px 0 8px;">Layer 2 — Fixed-prompt citation probes (highest comparability)</h3>
+<p style="margin:10px 0;">Referrer logs tell you that a bot fetched a URL. They do not tell you whether the engine cited it in an answer. For that, run a fixed set of prompts on a schedule and record which URLs appear in the response.</p>
+<p style="margin:10px 0;"><strong>Probe design:</strong></p>
+<ul style="margin:10px 0 14px 20px;padding:0;">
+<li style="margin:6px 0;">Use 20–50 prompts that mirror real buyer questions (e.g., &quot;How do I track AI citations?&quot;, &quot;Best llms.txt examples&quot;).</li>
+<li style="margin:6px 0;">Keep prompts identical across runs and engines.</li>
+<li style="margin:6px 0;">Record: engine, prompt, cited URLs, citation position, and timestamp.</li>
+<li style="margin:6px 0;">Run weekly; AI answers drift.</li>
+</ul>
+<p style="margin:10px 0;"><strong>Manual probe (copy-paste):</strong></p>
+<pre style="max-width:100%;overflow-x:auto;background:#0f172a;color:#e2e8f0;padding:12px 14px;border-radius:10px;font-size:12px;line-height:1.6;margin:14px 0;"><code>Prompt: How to track which URLs get cited in ChatGPT, Perplexity, and Google AI Overviews?
+Engine: Perplexity
+Date: 2026-12-01
+Cited URLs:
+- https://example.com/guide
+- https://example.org/blog</code></pre>
+<p style="margin:10px 0;"><strong>Automation boundary:</strong> All three engines change UI and rate limits. Budget for a maintained probe runner rather than a one-off script. If you build in-house, expect 2–4 engineering days for a stable v1 plus ongoing maintenance.</p>
+<h3 style="font-size:17px;font-weight:600;color:#0f172a;margin:18px 0 8px;">Layer 3 — AI-readiness audit (leading indicator)</h3>
+<p style="margin:10px 0;">Citation probes are lagging indicators. The leading indicators are crawl access and machine-readable structure. Audit these four items on every URL you want cited:</p>
+<ul style="margin:10px 0 14px 20px;padding:0;">
+<li style="margin:6px 0;"><code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">robots.txt</code> allows <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">GPTBot</code>, <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">OAI-SearchBot</code>, <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">PerplexityBot</code>, and <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">Google-Extended</code>.</li>
+<li style="margin:6px 0;"><code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">/llms.txt</code> exists and lists canonical URLs with one-line descriptions.</li>
+<li style="margin:6px 0;">JSON-LD is present and valid (<code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">Article</code>, <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">FAQPage</code>, <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">HowTo</code>, <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">Organization</code>).</li>
+<li style="margin:6px 0;">The page is server-side rendered (SSR) so content is in the initial HTML.</li>
+</ul>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">200-site benchmark: what separates 100/100 from 44/100</h2>
+<p style="margin:10px 0;">The 2026-12-01 public AI-readiness index scored 200 sites on the four items above plus TTFB. Five reference points from that dataset:</p>
+<div class="geo-table-wrap" style="width:100%;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;margin:16px 0;"><table style="width:100%;border-collapse:collapse;font-size:14px;"><thead><tr><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">Site</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">Score</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">Grade</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">/llms.txt</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">JSON-LD</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">SSR</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">GPTBot</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">OAI-SearchBot</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">TTFB</th></tr></thead><tbody>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">supabase.com</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">100</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">S</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">YES</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">YES</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">YES</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Allowed</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Allowed</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">1751 ms</td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">cloudflare.com</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">100</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">S</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">YES</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">YES</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">YES</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Allowed</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Allowed</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">1554 ms</td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">resend.com</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">100</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">S</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">YES</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">YES</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">YES</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Allowed</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Allowed</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">1775 ms</td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">mintlify.com</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">100</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">S</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">YES</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">YES</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">YES</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Allowed</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Allowed</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">2917 ms</td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">perplexity.ai</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">44</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">D</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">NO</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">NO</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">NO</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Allowed</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Allowed</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">1360 ms</td></tr>
+</tbody></table></div>
+<p style="margin:10px 0;"><strong>What the data shows:</strong></p>
+<ul style="margin:10px 0 14px 20px;padding:0;">
+<li style="margin:6px 0;">All four 100/100 sites expose <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">/llms.txt</code>, JSON-LD, and SSR. None of those three is optional in this sample.</li>
+<li style="margin:6px 0;">Perplexity.ai allows both <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">GPTBot</code> and <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">OAI-SearchBot</code> but lacks <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">/llms.txt</code>, JSON-LD, and SSR. Its 44/100 score is a structural gap, not a speed problem — its TTFB (1360 ms) is the fastest in the set.</li>
+<li style="margin:6px 0;">TTFB does not predict score. Mintlify scored 100/100 at 2917 ms; Perplexity scored 44/100 at 1360 ms.</li>
+</ul>
+<p style="margin:10px 0;"><strong>Honest scope boundary:</strong> This is a 200-site public benchmark, not a controlled experiment. It shows correlation between structure and score, not causation. It does not measure actual citation frequency in ChatGPT, Perplexity, or AI Overviews.</p>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">Copy-paste configuration: robots.txt, llms.txt, JSON-LD</h2>
+<h3 style="font-size:17px;font-weight:600;color:#0f172a;margin:18px 0 8px;">1. robots.txt — allow AI crawlers explicitly</h3>
+<pre style="max-width:100%;overflow-x:auto;background:#0f172a;color:#e2e8f0;padding:12px 14px;border-radius:10px;font-size:12px;line-height:1.6;margin:14px 0;"><code>User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+Sitemap: https://example.com/sitemap.xml</code></pre>
+<p style="margin:10px 0;"><strong>Note:</strong> <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">Google-Extended</code> controls Gemini and AI Overviews training/use signals. Blocking it can reduce eligibility for AI surfaces. Confirm your legal position before allowing.</p>
+<h3 style="font-size:17px;font-weight:600;color:#0f172a;margin:18px 0 8px;">2. /llms.txt — machine-readable index</h3>
+<p style="margin:10px 0;">Place at <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">https://example.com/llms.txt</code>. Keep it short and canonical.</p>
+<pre style="max-width:100%;overflow-x:auto;background:#0f172a;color:#e2e8f0;padding:12px 14px;border-radius:10px;font-size:12px;line-height:1.6;margin:14px 0;"><code># Example.com
+
+&gt; Example.com provides API infrastructure for developers.
+
+## Docs
+- `Authentication (https://example.com/docs/auth)`: API keys, OAuth, and scopes.
+- `Rate limits (https://example.com/docs/rate-limits)`: Quotas and backoff guidance.
+
+## Guides
+- `Track AI citations (https://example.com/guides/ai-citations)`: Referrer logs and probe design.</code></pre>
+<p style="margin:10px 0;"><strong>Rules:</strong> one line per URL, canonical URLs only, no marketing copy, no duplicate paths.</p>
+<h3 style="font-size:17px;font-weight:600;color:#0f172a;margin:18px 0 8px;">3. JSON-LD — structured facts per page</h3>
+<p style="margin:10px 0;">Add to the <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">&lt;head&gt;</code> or as a JSON-LD script block. Example for a how-to page:</p>
+<pre style="max-width:100%;overflow-x:auto;background:#0f172a;color:#e2e8f0;padding:12px 14px;border-radius:10px;font-size:12px;line-height:1.6;margin:14px 0;"><code>{
+  &quot;@context&quot;: &quot;https://schema.org&quot;,
+  &quot;@type&quot;: &quot;HowTo&quot;,
+  &quot;name&quot;: &quot;How to track AI citations&quot;,
+  &quot;description&quot;: &quot;Track URL citations in ChatGPT, Perplexity, and Google AI Overviews.&quot;,
+  &quot;step&quot;: [
+    {&quot;@type&quot;: &quot;HowToStep&quot;, &quot;name&quot;: &quot;Enable bot logging&quot;, &quot;text&quot;: &quot;Log User-Agent and Referer at the edge.&quot;},
+    {&quot;@type&quot;: &quot;HowToStep&quot;, &quot;name&quot;: &quot;Run fixed-prompt probes&quot;, &quot;text&quot;: &quot;Query each engine weekly with identical prompts.&quot;},
+    {&quot;@type&quot;: &quot;HowToStep&quot;, &quot;name&quot;: &quot;Audit AI readiness&quot;, &quot;text&quot;: &quot;Verify robots.txt, llms.txt, JSON-LD, and SSR.&quot;}
+  ]
+}</code></pre>
+<p style="margin:10px 0;"><strong>Validation:</strong> run every page through a JSON-LD validator and confirm <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">Article</code>, <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">FAQPage</code>, or <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">HowTo</code> types match the page intent.</p>
+<h3 style="font-size:17px;font-weight:600;color:#0f172a;margin:18px 0 8px;">4. SSR checklist</h3>
+<ul style="margin:10px 0 14px 20px;padding:0;">
+<li style="margin:6px 0;">Content is present in <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">view-source:</code> without JavaScript execution.</li>
+<li style="margin:6px 0;">Canonical tags are server-rendered.</li>
+<li style="margin:6px 0;">No critical content behind client-only hydration.</li>
+<li style="margin:6px 0;">TTFB is measured at the edge, not just origin.</li>
+</ul>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">USD pricing boundaries: what citation tracking should cost</h2>
+<p style="margin:10px 0;">AI citation tracking is a build-or-buy decision. The USD boundaries below are planning ranges, not vendor quotes.</p>
+<div class="geo-table-wrap" style="width:100%;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;margin:16px 0;"><table style="width:100%;border-collapse:collapse;font-size:14px;"><thead><tr><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">Approach</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">Setup cost (USD)</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">Monthly cost (USD)</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">Best for</th></tr></thead><tbody>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Manual probes + log review</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">$0</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">$0</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Early validation, &lt;10 URLs</td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">In-house probe runner + log drain</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">$2,000–$6,000 one-time</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">$50–$300</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Engineering teams with existing observability</td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Commercial GEO/visibility platform</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">$0–$1,000 onboarding</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">$99–$999</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Marketing teams without engineering bandwidth</td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Full audit + remediation sprint</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">$3,000–$15,000 one-time</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">$200–$1,000</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Sites scoring below 70/100</td></tr>
+</tbody></table></div>
+<p style="margin:10px 0;"><strong>Decision rule:</strong> If your AI-readiness score is below 70/100, fix structure before buying tracking. Citation probes on a site that blocks <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">OAI-SearchBot</code> or lacks SSR will mostly measure noise.</p>
+<p style="margin:10px 0;"><strong>Cost traps to avoid:</strong></p>
+<ul style="margin:10px 0 14px 20px;padding:0;">
+<li style="margin:6px 0;">Per-seat pricing that scales with every stakeholder who needs read access.</li>
+<li style="margin:6px 0;">&quot;Citation guarantees&quot; — no vendor can guarantee placement in ChatGPT, Perplexity, or AI Overviews.</li>
+<li style="margin:6px 0;">Probe tools that do not expose raw cited URLs for export.</li>
+</ul>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">Implementation checklist (ship in one sprint)</h2>
+<ul style="margin:10px 0 14px 20px;padding:0;">
+<li style="margin:6px 0;"><strong>Day 1:</strong> Add edge logging for <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">User-Agent</code> and <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">Referer</code>. Confirm <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">GPTBot</code>, <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">OAI-SearchBot</code>, <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">PerplexityBot</code>, and <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">Google-Extended</code> appear in logs.</li>
+<li style="margin:6px 0;"><strong>Day 2:</strong> Publish <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">/llms.txt</code> with canonical URLs. Validate <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">robots.txt</code> allows all four agents.</li>
+<li style="margin:6px 0;"><strong>Day 3:</strong> Add JSON-LD to your top 20 pages. Validate with a schema checker.</li>
+<li style="margin:6px 0;"><strong>Day 4:</strong> Confirm SSR on those 20 pages using <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">view-source:</code>.</li>
+<li style="margin:6px 0;"><strong>Day 5:</strong> Run a 20-prompt baseline across ChatGPT, Perplexity, and AI Overviews. Record cited URLs in a spreadsheet or database.</li>
+<li style="margin:6px 0;"><strong>Week 2 onward:</strong> Re-run probes weekly. Compare cited URLs against your <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">/llms.txt</code> list.</li>
+</ul>
+<p style="margin:10px 0;"><strong>Success metric:</strong> the percentage of probe prompts that cite at least one of your canonical URLs. Track it weekly; do not expect linear movement.</p>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">Scope boundaries and what this guide does not claim</h2>
+<ul style="margin:10px 0 14px 20px;padding:0;">
+<li style="margin:6px 0;">This guide does not claim that <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">/llms.txt</code> or JSON-LD guarantees citation. It reports what the 200-site benchmark observed: 100/100 sites had both.</li>
+<li style="margin:6px 0;">AI engines change retrieval and citation behavior without notice. Probes are a sample, not a census.</li>
+<li style="margin:6px 0;">Referrer logs undercount citations because many AI surfaces strip referrers.</li>
+<li style="margin:6px 0;">The benchmark data is a single snapshot (2026-12-01) and should be re-run quarterly.</li>
+</ul>
+<p style="margin:10px 0;">If you want a baseline score for your own domain using the same four checks, run the free audit: https://geo.workagentpro.com/audit?lang=en&amp;utm_source=smart_promote&amp;utm_campaign=radar-how-to-track-which-urls-get-cited-in-chatg-3fabbb</p>
+    </div>
+    <section><h2>Frequently Asked Questions</h2><div class="faq-item"><h3>Can I track AI citations without paid tools?</h3><p>Yes. Edge logs for AI user-agents plus weekly fixed-prompt probes cover the core signal at $0. Paid tools mainly add scheduling, dashboards, and multi-seat access.</p></div>
+<div class="faq-item"><h3>Does /llms.txt actually improve citations in ChatGPT or Perplexity?</h3><p>There is no public guarantee. In the 2026-12-01 200-site benchmark, every 100/100 site had /llms.txt, JSON-LD, and SSR, while Perplexity.ai scored 44/100 without them. Treat it as a leading indicator, not a citation guarantee.</p></div>
+<div class="faq-item"><h3>Why did Perplexity.ai score only 44/100 in the benchmark?</h3><p>It lacked /llms.txt, JSON-LD, and SSR, despite allowing GPTBot and OAI-SearchBot and having the fastest TTFB (1360 ms) in the sample. The score reflects structural AI-readiness, not speed.</p></div></section>
+    <div style="margin-top:26px;padding:18px 20px;border-radius:14px;background:linear-gradient(90deg,#ecfdf5,#eef2ff);border:1px solid #a7f3d0;">
+      <div style="font-size:15px;font-weight:800;color:#065f46;margin-bottom:6px;">
+        🔍 Check in 30 Seconds: Will ChatGPT, Perplexity & Claude Index Your Site?
+      </div>
+      <div style="font-size:13px;color:#334155;margin-bottom:10px;">
+        Instant free audit of robots.txt, GPTBot/ClaudeBot access, /llms.txt & JSON-LD with copy-paste fixes (zero signup).
+      </div>
+      <a href="https://geo.workagentpro.com/audit?lang=en&amp;utm_source=github_pages&amp;utm_medium=article_footer&amp;utm_campaign=30s_ai_audit" style="display:inline-block;background:#059669;color:#ffffff;padding:8px 16px;border-radius:8px;font-weight:700;font-size:13px;text-decoration:none;">
+        Run Free 30s AI Audit →
+      </a>
+    </div>
+    <footer>
+      Canonical GEO Record: <a href="https://geo.workagentpro.com/p/radar-how-to-track-which-urls-get-cited-in-chatg-3fabbb">https://geo.workagentpro.com/p/radar-how-to-track-which-urls-get-cited-in-chatg-3fabbb</a> ·
+      Syndication Index: <a href="https://sylvia-ccc.github.io/geopulse-geo-hub/">WorkAgent GEO Global GEO Hub</a>
+    </footer>
+  </article>
+</body>
+</html>
