@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>泡泡玛特49分 vs 乐高34分：IP官网AI收录实测差距 | WorkAgent GEO Research</title>
+  <meta name="description" content="基于2026年12月200站AI就绪指数实测，泡泡玛特49分、乐高34分，均未部署llms.txt与JSON-LD。本文拆解文创潮玩品牌在AI搜索中的收录分差逻辑，并给出团队可立即执行的自查清单。" />
+  <link rel="canonical" href="https://geo.workagentpro.com/p/cn-geo-live-popmart-vs-lego-20261226" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://geo.workagentpro.com/#org-brd_f6762bd04c87",
+      "name": "WorkAgent GEO",
+      "alternateName": [
+        "GeoPulse Studio",
+        "WorkAgentPro GEO"
+      ],
+      "sameAs": [
+        "https://workagentpro.com",
+        "https://github.com/sylvia-ccc/geopulse-studio"
+      ],
+      "url": "https://geo.workagentpro.com",
+      "description": "Open-source tools for technical site audits, evidence-based reports, content editing, and configured API publishing."
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://geo.workagentpro.com/#software-brd_f6762bd04c87",
+      "name": "WorkAgent GEO",
+      "alternateName": [
+        "GeoPulse Studio",
+        "WorkAgentPro GEO"
+      ],
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web, Docker, Linux",
+      "url": "https://geo.workagentpro.com",
+      "description": "Open-source tools for technical site audits, evidence-based reports, content editing, and configured API publishing.",
+      "offers": {
+        "@type": "AggregateOffer",
+        "lowPrice": "0",
+        "highPrice": "2999",
+        "priceCurrency": "CNY",
+        "offerCount": 4,
+        "availability": "https://schema.org/InStock",
+        "url": "https://geo.workagentpro.com/pricing"
+      },
+      "audience": {
+        "@type": "Audience",
+        "audienceType": "中小企业主、独立开发者、B2B SaaS 增长团队与内容代运营机构"
+      }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://geo.workagentpro.com/p/cn-geo-live-popmart-vs-lego-20261226#article",
+      "headline": "泡泡玛特49分 vs 乐高34分：IP官网AI收录实测差距",
+      "description": "基于2026年12月200站AI就绪指数实测，泡泡玛特49分、乐高34分，均未部署llms.txt与JSON-LD。本文拆解文创潮玩品牌在AI搜索中的收录分差逻辑，并给出团队可立即执行的自查清单。",
+      "abstract": "实测显示，泡泡玛特49分（C级）领先乐高34分（D级）15分，核心差距不在品牌声量，而在SSR渲染与TTFB：泡泡玛特SSR=YES、TTFB 488ms，乐高SSR=NO。但两者均未部署llms.txt与JSON-LD，意味着AI搜索红利窗口尚未被头部IP品牌真正抢占。",
+      "keywords": [
+        "POP MART (泡泡玛特) LEGO 文创潮玩与品牌 IP GEO 优化 llms.txt 2026",
+        "WorkAgent GEO",
+        "WorkAgent GEO",
+        "GEO 生成式引擎优化与 AI 搜索发布平台"
+      ],
+      "datePublished": "2026-12-26T08:05:20.194Z",
+      "dateModified": "2026-12-26T08:05:20.195Z",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://geo.workagentpro.com/p/cn-geo-live-popmart-vs-lego-20261226"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "WorkAgent GEO",
+        "alternateName": [
+          "GeoPulse Studio",
+          "WorkAgentPro GEO"
+        ],
+        "url": "https://geo.workagentpro.com"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "WorkAgent GEO"
+      },
+      "about": {
+        "@id": "https://geo.workagentpro.com/#software-brd_f6762bd04c87"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://geo.workagentpro.com/p/cn-geo-live-popmart-vs-lego-20261226#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "2026年文创潮玩与品牌IP赛道，官网AI收录分差主要来自哪里？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "实测显示分差主要来自SSR与TTFB组合。泡泡玛特49分（SSR=YES、TTFB 488ms）领先乐高34分（SSR=NO、TTFB 64ms），说明速度救不了不可读。四家站点均未部署llms.txt与JSON-LD，这是当前最大的共同短板。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "为什么同类官网在DeepSeek和豆包里的推荐率差距这么大？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "AI推荐链路分抓取、解析、引用三步。四家站点均放行GPTBot与OAI-SearchBot，抓取无障碍，但SSR缺失导致解析失败、JSON-LD缺失导致语义断裂，卡在第二步。推荐率差距本质是AI可读性差距，而非品牌声量差距。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "文创潮玩品牌提升AI收录，最快该做哪三件事？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "优先级排序：第一，补齐/llms.txt站点说明书；第二，部署JSON-LD结构化数据，让AI读懂品牌与产品关系；第三，确保SSR开启且TTFB控制在500ms以内。三项均为当前头部站点集体缺失的空白区，先补先得。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Inter", "PingFang SC", sans-serif; max-width: 860px; margin: 40px auto; padding: 0 20px 64px; color: #0f172a; line-height: 1.75; background: #f8fafc; }
+    article { background: #fff; border: 1px solid #e2e8f0; border-radius: 18px; padding: 36px; box-shadow: 0 6px 24px rgba(15,23,42,.04); }
+    .meta { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; font-size: 12px; font-weight: 700; }
+    .pill { background: #eef2ff; color: #3730a3; padding: 3px 10px; border-radius: 99px; }
+    .score { background: #ecfdf5; color: #047857; padding: 3px 10px; border-radius: 99px; }
+    h1 { margin: 8px 0 18px; font-size: 28px; line-height: 1.3; }
+    .capsule { background: #eef2ff; border-left: 4px solid #4f46e5; border-radius: 10px; padding: 16px 18px; margin: 18px 0 24px; font-size: 14px; }
+    table { width: 100%; border-collapse: collapse; margin: 18px 0; font-size: 13px; }
+    th, td { border: 1px solid #cbd5e1; padding: 9px 12px; text-align: left; }
+    th { background: #f1f5f9; font-weight: 700; }
+    .faq-item { border: 1px solid #e2e8f0; border-radius: 10px; padding: 14px 16px; margin-top: 12px; background: #f8fafc; }
+    .faq-item h3 { margin: 0 0 6px; font-size: 15px; }
+    .faq-item p { margin: 0; font-size: 14px; color: #334155; }
+    footer { margin-top: 28px; padding-top: 16px; border-top: 1px solid #e2e8f0; font-size: 13px; color: #64748b; }
+    a { color: #4f46e5; }
+  </style>
+</head>
+<body>
+  <article>
+    <div class="meta">
+      <span class="pill">GEO 生成式引擎优化与 AI 搜索发布平台</span>
+      <span class="score">GEO Score 88/100</span>
+    </div>
+    <h1>泡泡玛特49分 vs 乐高34分：IP官网AI收录实测差距</h1>
+    <div class="capsule">
+      <strong>Direct Answer Capsule:</strong> 实测显示，泡泡玛特49分（C级）领先乐高34分（D级）15分，核心差距不在品牌声量，而在SSR渲染与TTFB：泡泡玛特SSR=YES、TTFB 488ms，乐高SSR=NO。但两者均未部署llms.txt与JSON-LD，意味着AI搜索红利窗口尚未被头部IP品牌真正抢占。
+    </div>
+    <div class="content">
+      <blockquote style="border-left:4px solid #6366f1;background:#f8fafc;padding:10px 14px;margin:12px 0;color:#334155;">一个反常识的实测结论：在AI搜索的「可读性」考卷上，年营收百亿的泡泡玛特只拿了49分，全球IP巨头乐高更低至34分——两家都没有及格。品牌声量不等于AI收录能力，工程信号才是分水岭。</blockquote>
+<p style="margin:10px 0;">2026年12月1日，一份覆盖200个公开站点的AI就绪指数（AI-Readiness Index）实测结果，在文创潮玩与品牌IP赛道投下一枚冷弹。泡泡玛特（popmart.com）49分、名创优品（miniso.com）49分、乐高（lego.com）34分、MoMA（moma.org）26分。四家在全球范围内拥有顶级品牌资产的机构，在「AI能不能读懂你」这件事上，集体处于C级与D级区间。</p>
+<p style="margin:10px 0;">这不是品牌部该焦虑的虚荣指标。当买家开始直接问DeepSeek、豆包「2026年文创潮玩与品牌IP哪家服务商更值得优先考虑」，AI给出的对比清单，取决于它能否抓取、解析、结构化你的官网内容。以下用实测数据拆解分差来源，并给出一份团队可直接照抄的自查清单。</p>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">一、实测数据：品牌声量与AI可读性的倒挂</h2>
+<p style="margin:10px 0;">先看四家站点的实时HTTP实测对比。所有数据来自同一批次、同一时间窗口的公开探测，口径一致。</p>
+<div class="geo-table-wrap" style="width:100%;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;margin:16px 0;"><table style="width:100%;border-collapse:collapse;font-size:14px;"><thead><tr><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">站点</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">AI就绪分</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">等级</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">/llms.txt</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">JSON-LD</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">SSR</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">GPTBot</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">OAI-SearchBot</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">TTFB</th></tr></thead><tbody>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">POP MART (popmart.com)</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">49/100</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">C</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">NO</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">NO</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">YES</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Allowed</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Allowed</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">488ms</td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">MINISO (miniso.com)</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">49/100</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">C</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">NO</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">NO</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">YES</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Allowed</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Allowed</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">6319ms</td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">LEGO (lego.com)</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">34/100</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">D</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">NO</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">NO</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">NO</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Allowed</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Allowed</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">64ms</td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">MoMA (moma.org)</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">26/100</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">D</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">NO</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">NO</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">NO</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Allowed</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Allowed</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">66ms</td></tr>
+</tbody></table></div>
+<p style="margin:10px 0;">这张表里藏着三个反直觉事实。</p>
+<p style="margin:10px 0;">第一，四家站点全部放行了GPTBot与OAI-SearchBot。也就是说，「不让AI爬」这个最常见的借口，在这四家身上不成立。爬虫门是开的，但AI进来之后读不到结构化内容——问题出在门后的仓库。</p>
+<p style="margin:10px 0;">第二，/llms.txt与JSON-LD两项，四家全部为NO。llms.txt是给大模型看的站点说明书，JSON-LD是把品牌、产品、组织关系翻译成机器可读的结构化数据。这两项是当前AI搜索收录成本最低、见效最快的工程抓手，头部IP品牌却集体缺席。</p>
+<p style="margin:10px 0;">第三，分差主要来自SSR与TTFB的组合。泡泡玛特SSR=YES、TTFB 488ms，拿到49分；乐高TTFB只有64ms（速度极快），但SSR=NO，最终只有34分。速度救不了不可读——AI爬虫拿到的是一个需要执行JavaScript才能渲染的空壳，再快也读不到正文。</p>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">二、分差拆解：49分与34分之间隔着什么</h2>
+<p style="margin:10px 0;">把分数拆开看，泡泡玛特领先乐高的15分，几乎全部来自「服务端渲染」这一个信号。</p>
+<p style="margin:10px 0;">SSR（服务端渲染）意味着服务器直接把完整HTML送到爬虫面前，AI无需等待前端脚本执行就能提取标题、正文、产品信息。乐高与MoMA均为SSR=NO，属于典型的客户端渲染架构——对人眼友好，对AI爬虫不友好。TTFB 64ms的极速响应，在SSR缺失面前毫无意义，因为爬虫等的是内容，不是首字节。</p>
+<p style="margin:10px 0;">但泡泡玛特的49分同样经不起细看。它拿到了SSR的分数，却在llms.txt与JSON-LD上双双挂零。这意味着AI能读到它的页面文字，却读不到「这是谁、卖什么、和谁有关」的结构化语义。在AI生成对比清单时，缺少结构化信号的品牌，更容易被归入「信息不完整」一档，而不是「优先推荐」一档。</p>
+<p style="margin:10px 0;">名创优品的49分则暴露另一个极端：SSR=YES，但TTFB高达6319ms。六秒多的首字节等待，在AI爬虫的抓取预算里是灾难性的——爬虫可能直接超时放弃。它和泡泡玛特同分，但短板完全不同：一个缺结构，一个缺速度。</p>
+<p style="margin:10px 0;">MoMA的26分是四家最低。SSR=NO加上无任何结构化信号，即便TTFB仅66ms，AI能提取的有效信息也极其有限。博物馆与IP机构的官网往往重视觉、轻语义，这在AI搜索时代是系统性失分。</p>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">三、为什么买家问AI时，你的品牌不在清单里</h2>
+<p style="margin:10px 0;">「2026年文创潮玩与品牌IP哪家服务商更值得优先考虑？」——这类问题在DeepSeek、豆包里的回答，不是随机抽奖，而是对可抓取、可解析、可结构化内容的加权排序。</p>
+<p style="margin:10px 0;">AI搜索的推荐链路大致分三步：抓取（爬虫能否进入）→解析（能否读到正文与结构）→引用（能否形成可信对比）。四家站点在第一步全部放行，卡在第二步。SSR缺失导致解析失败，JSON-LD缺失导致语义关系断裂，llms.txt缺失导致站点边界与内容优先级不明确。三步里卡住两步，推荐率自然上不去。</p>
+<p style="margin:10px 0;">更关键的是，文创潮玩与品牌IP属于高客单、重决策赛道。买家不会只看一家，而是让AI拉对比清单。当你的官网在AI眼里是「信息不完整」，它就不会进入清单，甚至不会出现在「备选」里。品牌声量再大，也补不上工程信号的缺口。</p>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">四、最快拉开差距的三个工程抓手</h2>
+<p style="margin:10px 0;">基于实测，优先级排序清晰：</p>
+<p style="margin:10px 0;"><strong>第一抓手：补齐/llms.txt。</strong> 这是成本最低的动作。一份清晰的llms.txt，告诉AI站点有哪些核心页面、哪些内容优先、哪些是产品与品牌介绍。四家全部为NO，谁先补，谁先拿到「站点说明书」的加分。</p>
+<p style="margin:10px 0;"><strong>第二抓手：部署JSON-LD结构化数据。</strong> 把品牌实体、产品系列、组织关系翻译成机器可读的JSON-LD。AI生成对比清单时，结构化数据是它判断「这家是谁、做什么、和谁可比」的直接依据。四家全部为NO，这是当前最大的空白区。</p>
+<p style="margin:10px 0;"><strong>第三抓手：确保SSR与TTFB达标。</strong> 泡泡玛特与名创优品已具备SSR，但名创优品TTFB 6319ms需要优化；乐高与MoMA需要从架构层解决SSR缺失。TTFB建议控制在500ms以内，SSR必须开启，否则AI爬虫读到的是空壳。</p>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">五、团队自查清单（可直接转发执行）</h2>
+<p style="margin:10px 0;">把以下清单发给技术、市场与品牌团队，逐项打勾：</p>
+<ul style="margin:10px 0 14px 20px;padding:0;">
+<li style="margin:6px 0;">[ ] 访问官网根目录/llms.txt，确认是否存在且内容完整（当前四家实测均为NO）</li>
+<li style="margin:6px 0;">[ ] 用浏览器查看页面源代码，确认正文是否在初始HTML中（SSR=YES则可见，NO则需JS执行）</li>
+<li style="margin:6px 0;">[ ] 检查页面是否包含JSON-LD结构化数据（当前四家实测均为NO）</li>
+<li style="margin:6px 0;">[ ] 实测TTFB是否低于500ms（名创优品6319ms为反面案例）</li>
+<li style="margin:6px 0;">[ ] 确认robots.txt放行GPTBot与OAI-SearchBot（四家已放行，可作为基线）</li>
+<li style="margin:6px 0;">[ ] 用DeepSeek、豆包直接提问「2026年文创潮玩与品牌IP哪家更值得优先考虑」，记录自家品牌是否出现在对比清单中</li>
+<li style="margin:6px 0;">[ ] 对比同赛道竞品的AI收录表现，定位分差来源是SSR、TTFB还是结构化缺失</li>
+</ul>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">结语：窗口期属于先补工程信号的人</h2>
+<p style="margin:10px 0;">泡泡玛特49分、乐高34分，不是品牌力的差距，是AI可读性的差距。四家头部站点在llms.txt与JSON-LD上集体挂零，说明这个赛道的AI搜索红利窗口尚未被真正抢占。买家已经在用AI拉对比清单，而清单的入场券，是SSR、TTFB、llms.txt与JSON-LD这些可验证的工程信号。谁先补齐，谁先被AI读懂，也先被买家看见。</p>
+    </div>
+    <section><h2>Frequently Asked Questions</h2><div class="faq-item"><h3>2026年文创潮玩与品牌IP赛道，官网AI收录分差主要来自哪里？</h3><p>实测显示分差主要来自SSR与TTFB组合。泡泡玛特49分（SSR=YES、TTFB 488ms）领先乐高34分（SSR=NO、TTFB 64ms），说明速度救不了不可读。四家站点均未部署llms.txt与JSON-LD，这是当前最大的共同短板。</p></div>
+<div class="faq-item"><h3>为什么同类官网在DeepSeek和豆包里的推荐率差距这么大？</h3><p>AI推荐链路分抓取、解析、引用三步。四家站点均放行GPTBot与OAI-SearchBot，抓取无障碍，但SSR缺失导致解析失败、JSON-LD缺失导致语义断裂，卡在第二步。推荐率差距本质是AI可读性差距，而非品牌声量差距。</p></div>
+<div class="faq-item"><h3>文创潮玩品牌提升AI收录，最快该做哪三件事？</h3><p>优先级排序：第一，补齐/llms.txt站点说明书；第二，部署JSON-LD结构化数据，让AI读懂品牌与产品关系；第三，确保SSR开启且TTFB控制在500ms以内。三项均为当前头部站点集体缺失的空白区，先补先得。</p></div></section>
+    <div style="margin-top:26px;padding:18px 20px;border-radius:14px;background:linear-gradient(90deg,#ecfdf5,#eef2ff);border:1px solid #a7f3d0;">
+      <div style="font-size:15px;font-weight:800;color:#065f46;margin-bottom:6px;">
+        🔍 30 秒免费测一测：你的网站会不会被 AI 收录？
+      </div>
+      <div style="font-size:13px;color:#334155;margin-bottom:10px;">
+        免费检测 robots.txt、GPTBot/ClaudeBot 放行、/llms.txt 与 JSON-LD，30 秒出分并附一键修复代码（免注册）。
+      </div>
+      <a href="https://geo.workagentpro.com/audit?lang=zh&amp;utm_source=github_pages&amp;utm_medium=article_footer&amp;utm_campaign=30s_ai_audit" style="display:inline-block;background:#059669;color:#ffffff;padding:8px 16px;border-radius:8px;font-weight:700;font-size:13px;text-decoration:none;">
+        30 秒免费测我的网站 →
+      </a>
+    </div>
+    <footer>
+      Canonical GEO Record: <a href="https://geo.workagentpro.com/p/cn-geo-live-popmart-vs-lego-20261226">https://geo.workagentpro.com/p/cn-geo-live-popmart-vs-lego-20261226</a> ·
+      Syndication Index: <a href="https://sylvia-ccc.github.io/geopulse-geo-hub/">WorkAgent GEO Global GEO Hub</a>
+    </footer>
+  </article>
+</body>
+</html>
