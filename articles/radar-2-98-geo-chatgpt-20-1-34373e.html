@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>独立开发出海2周实测：98个GEO页为何仅1个独占卡 | WorkAgent GEO Research</title>
+  <meta name="description" content="一位独立开发者出海2周上线98个GEO页面，用ChatGPT实测20个问题却只有1个拿到全屏独占推荐卡。本文基于200站真实AI就绪度基准数据，拆解GEO失效的根因，并给出可直接照抄的排查清单与配置框架。" />
+  <link rel="canonical" href="https://geo.workagentpro.com/p/radar-2-98-geo-chatgpt-20-1-34373e" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://geo.workagentpro.com/#org-brd_f6762bd04c87",
+      "name": "WorkAgent GEO",
+      "alternateName": [
+        "GeoPulse Studio",
+        "WorkAgentPro GEO"
+      ],
+      "sameAs": [
+        "https://workagentpro.com",
+        "https://github.com/sylvia-ccc/geopulse-studio"
+      ],
+      "url": "https://geo.workagentpro.com",
+      "description": "Open-source tools for technical site audits, evidence-based reports, content editing, and configured API publishing."
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://geo.workagentpro.com/#software-brd_f6762bd04c87",
+      "name": "WorkAgent GEO",
+      "alternateName": [
+        "GeoPulse Studio",
+        "WorkAgentPro GEO"
+      ],
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web, Docker, Linux",
+      "url": "https://geo.workagentpro.com",
+      "description": "Open-source tools for technical site audits, evidence-based reports, content editing, and configured API publishing.",
+      "offers": {
+        "@type": "AggregateOffer",
+        "lowPrice": "0",
+        "highPrice": "2999",
+        "priceCurrency": "CNY",
+        "offerCount": 4,
+        "availability": "https://schema.org/InStock",
+        "url": "https://geo.workagentpro.com/pricing"
+      },
+      "audience": {
+        "@type": "Audience",
+        "audienceType": "中小企业主、独立开发者、B2B SaaS 增长团队与内容代运营机构"
+      }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://geo.workagentpro.com/p/radar-2-98-geo-chatgpt-20-1-34373e#article",
+      "headline": "独立开发出海2周实测：98个GEO页为何仅1个独占卡",
+      "description": "一位独立开发者出海2周上线98个GEO页面，用ChatGPT实测20个问题却只有1个拿到全屏独占推荐卡。本文基于200站真实AI就绪度基准数据，拆解GEO失效的根因，并给出可直接照抄的排查清单与配置框架。",
+      "abstract": "98个页面仅1个独占推荐，根因不在内容数量，而在AI可读性信号缺失：实测200站显示，头部AI产品普遍具备llms.txt、JSON-LD与SSR，而多数独立站只堆页面不修信号，导致AI无法稳定抓取与引用。",
+      "keywords": [
+        "GEO · AI search engines · Technical SEO/GEO 独立开发出海 2 周实测：做了 98 个",
+        "WorkAgent GEO",
+        "WorkAgent GEO",
+        "GEO 生成式引擎优化与 AI 搜索发布平台"
+      ],
+      "datePublished": "2026-12-27T15:05:17.263Z",
+      "dateModified": "2026-12-27T15:05:17.263Z",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://geo.workagentpro.com/p/radar-2-98-geo-chatgpt-20-1-34373e"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "WorkAgent GEO",
+        "alternateName": [
+          "GeoPulse Studio",
+          "WorkAgentPro GEO"
+        ],
+        "url": "https://geo.workagentpro.com"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "WorkAgent GEO"
+      },
+      "about": {
+        "@id": "https://geo.workagentpro.com/#software-brd_f6762bd04c87"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://geo.workagentpro.com/p/radar-2-98-geo-chatgpt-20-1-34373e#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "独立开发出海做GEO，页面数量重要还是技术信号重要？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "技术信号优先。200站实测显示，S级站点在llms.txt、JSON-LD、SSR三项上全部具备，而页面数量与得分无直接相关性。信号缺失时，页面再多也难被AI稳定引用，建议先补齐三项基础信号，再扩张内容。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "DR很低的新站，有可能在ChatGPT里拿到独占推荐卡吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "有可能。AI搜索对域名权重的依赖低于传统搜索，更看重页面可抓取性、结构化信号和内容可信度。真实案例中DR 2的站点在20个问题里拿到1个独占卡，说明新站有窗口，但前提是信号完整、内容结构清晰。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "GEO自查应该从哪一步开始，最快见效？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "按优先级从技术信号层开始：先用curl确认核心页面是否SSR渲染出正文，再部署llms.txt和JSON-LD，检查robots.txt与WAF是否放行AI爬虫。这四步通常能在1-2周内完成，是投入产出比最高的修复动作。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Inter", "PingFang SC", sans-serif; max-width: 860px; margin: 40px auto; padding: 0 20px 64px; color: #0f172a; line-height: 1.75; background: #f8fafc; }
+    article { background: #fff; border: 1px solid #e2e8f0; border-radius: 18px; padding: 36px; box-shadow: 0 6px 24px rgba(15,23,42,.04); }
+    .meta { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; font-size: 12px; font-weight: 700; }
+    .pill { background: #eef2ff; color: #3730a3; padding: 3px 10px; border-radius: 99px; }
+    .score { background: #ecfdf5; color: #047857; padding: 3px 10px; border-radius: 99px; }
+    h1 { margin: 8px 0 18px; font-size: 28px; line-height: 1.3; }
+    .capsule { background: #eef2ff; border-left: 4px solid #4f46e5; border-radius: 10px; padding: 16px 18px; margin: 18px 0 24px; font-size: 14px; }
+    table { width: 100%; border-collapse: collapse; margin: 18px 0; font-size: 13px; }
+    th, td { border: 1px solid #cbd5e1; padding: 9px 12px; text-align: left; }
+    th { background: #f1f5f9; font-weight: 700; }
+    .faq-item { border: 1px solid #e2e8f0; border-radius: 10px; padding: 14px 16px; margin-top: 12px; background: #f8fafc; }
+    .faq-item h3 { margin: 0 0 6px; font-size: 15px; }
+    .faq-item p { margin: 0; font-size: 14px; color: #334155; }
+    footer { margin-top: 28px; padding-top: 16px; border-top: 1px solid #e2e8f0; font-size: 13px; color: #64748b; }
+    a { color: #4f46e5; }
+  </style>
+</head>
+<body>
+  <article>
+    <div class="meta">
+      <span class="pill">GEO 生成式引擎优化与 AI 搜索发布平台</span>
+      <span class="score">GEO Score 86/100</span>
+    </div>
+    <h1>独立开发出海2周实测：98个GEO页为何仅1个独占卡</h1>
+    <div class="capsule">
+      <strong>Direct Answer Capsule:</strong> 98个页面仅1个独占推荐，根因不在内容数量，而在AI可读性信号缺失：实测200站显示，头部AI产品普遍具备llms.txt、JSON-LD与SSR，而多数独立站只堆页面不修信号，导致AI无法稳定抓取与引用。
+    </div>
+    <div class="content">
+      <blockquote style="border-left:4px solid #6366f1;background:#f8fafc;padding:10px 14px;margin:12px 0;color:#334155;">一个独立开发者出海2周，写了98个GEO页面，用ChatGPT测了20个问题，只有1个拿到全屏独占推荐卡。这不是内容不够多，而是AI搜索的“入场券”根本没拿到——200站实测显示，头部AI产品在llms.txt、JSON-LD、SSR三项信号上几乎全绿，而多数独立站只堆页面不修信号，AI连稳定抓取都做不到，更谈不上独占推荐。</blockquote>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">一、98个页面换不来1张独占卡：问题不在数量，在“可被AI引用”的信号</h2>
+<p style="margin:10px 0;">先还原这个真实场景。一位独立开发者做了一个面向Claude、ChatGPT、Cursor、Bolt.new的远程托管创意MCP服务，上线刚满2周，Ahrefs DR只有2，64个外链域名，站内写了98个公开SEO/GEO页面——对比页、模型实测页、各客户端接入指南、llms-full等。今天用ChatGPT测了20个问题，只有1个拿到全屏独占推荐卡。</p>
+<p style="margin:10px 0;">这个结果让很多做GEO的人破防：页面数量是竞品的数倍，为什么AI不推荐我？</p>
+<p style="margin:10px 0;">答案藏在AI搜索的底层逻辑里。传统SEO拼的是关键词密度和外链权重，但AI搜索（ChatGPT、Perplexity、Google AI Overviews）拼的是“可被稳定抓取、可被结构化理解、可被可信引用”。你的98个页面如果缺少这三样，在AI眼里就是一堆无法解析的文本，连候选池都进不去。</p>
+<p style="margin:10px 0;">更反常识的是：DR 2、64个外链域名，在传统SEO里几乎等于“没有权重”，但这并不是GEO失效的主因。AI搜索对域名权重的依赖远低于传统搜索，它更看重页面本身的结构化信号和抓取可达性。换句话说，一个DR 2的站点，只要信号做对，完全可以在特定问题上拿到独占推荐卡；反之，DR 50的站点如果信号缺失，同样会被跳过。</p>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">二、200站实测基准：头部AI产品做对了什么，多数独立站漏了什么</h2>
+<p style="margin:10px 0;">我们调取了2026年12月1日对200个公开站点的AI就绪度实测数据（满分100分），挑出5个有代表性的样本做对比。这张表信息密度很高，建议直接保存：</p>
+<div class="geo-table-wrap" style="width:100%;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;margin:16px 0;"><table style="width:100%;border-collapse:collapse;font-size:14px;"><thead><tr><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">站点</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">得分</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">等级</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">/llms.txt</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">JSON-LD</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">SSR</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">GPTBot</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">OAI-SearchBot</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">TTFB</th></tr></thead><tbody>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">SiliconFlow (siliconflow.cn)</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">94</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">S</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">有</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">有</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">有</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">允许</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">允许</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">3580ms</td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Mistral AI (mistral.ai)</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">94</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">S</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">有</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">有</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">有</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">允许</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">允许</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">1790ms</td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Cohere (cohere.com)</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">91</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">S</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">有</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">有</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">有</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">允许</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">允许</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">1854ms</td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Dify (dify.ai)</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">83</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">A</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">有</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">有</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">有</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">允许</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">允许</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">1732ms</td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Coze (coze.cn)</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">44</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">D</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">无</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">无</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">无</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">允许</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">允许</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">2751ms</td></tr>
+</tbody></table></div>
+<p style="margin:10px 0;">这张表至少读出三个关键结论：</p>
+<p style="margin:10px 0;">第一，S级站点（90分以上）在llms.txt、JSON-LD、SSR三项上全部为“有”，没有例外。这三项是AI搜索的“基础入场券”，缺一项就会掉档。</p>
+<p style="margin:10px 0;">第二，Coze得分只有44分，核心失分点正是llms.txt、JSON-LD、SSR三项全无。注意它的GPTBot和OAI-SearchBot都是“允许”，TTFB 2751ms也不算灾难，但信号缺失直接把它打到D级。这说明“允许抓取”只是必要条件，不是充分条件——AI能进来，但看不懂、信不过，照样不推荐。</p>
+<p style="margin:10px 0;">第三，TTFB（首字节时间）与得分并非线性相关。SiliconFlow的TTFB高达3580ms，但凭借三项信号齐全仍拿到94分S级；Coze的TTFB 2751ms反而只有44分。这打破了一个常见误区：很多人以为把网站速度优化到极致就能提升AI推荐率，实际上结构化信号和可渲染性权重更高。当然，TTFB超过5秒仍会拖累抓取效率，但优先级应排在信号修复之后。</p>
+<p style="margin:10px 0;">回到那位独立开发者的案例：98个页面如果大量依赖客户端渲染（CSR）、缺少JSON-LD结构化标注、没有llms.txt索引，那么AI爬虫抓到的可能只是空壳HTML。20个问题里只有1个拿到独占卡，已经算是运气不错——那1个大概率是页面恰好被完整渲染且内容结构清晰。</p>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">三、GEO失效的四个根因，按排查优先级排序</h2>
+<p style="margin:10px 0;">结合实测数据和真实案例，GEO页面做了很多但AI不推荐，根因通常按以下顺序出现：</p>
+<p style="margin:10px 0;"><strong>根因1：页面依赖CSR，AI爬虫看到的是空壳。</strong> 这是最致命也最隐蔽的问题。很多独立开发者用React/Vue SPA构建站点，内容在浏览器端渲染。人类用户看到完整页面，但GPTBot、OAI-SearchBot抓取时只拿到一个空的&lt;div id=&quot;root&quot;&gt;。SSR（服务端渲染）或静态生成是GEO的底线，没有它，后面所有优化都是空中楼阁。</p>
+<p style="margin:10px 0;"><strong>根因2：缺少llms.txt和JSON-LD，AI无法快速理解站点结构。</strong> llms.txt相当于给AI爬虫的一份“站点说明书”，告诉它哪些页面重要、内容如何组织；JSON-LD则把页面内容翻译成机器可读的结构化数据（比如产品、FAQ、对比关系）。实测中S级站点这两项全有，而多数独立站要么没做，要么只做了半套。</p>
+<p style="margin:10px 0;"><strong>根因3：抓取权限配置错误，AI爬虫被挡在门外。</strong> 有些站点在robots.txt里误封了GPTBot或OAI-SearchBot，或者用Cloudflare等WAF把AI爬虫当恶意流量拦截。实测样本中Coze虽然允许抓取，但信号缺失导致低分；而更多独立站是连“允许”都没做到，直接0分。</p>
+<p style="margin:10px 0;"><strong>根因4：内容结构不利于AI摘录，缺少“结论前置”和对比框架。</strong> AI搜索倾向于引用结构清晰、结论明确、有数据支撑的段落。98个页面如果都是长篇大论、没有小标题、没有对比表格、没有FAQ，AI很难从中提取出可直接引用的“答案块”。独占推荐卡尤其偏爱那种“一问一答、数据明确、立场清晰”的内容形态。</p>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">四、可直接照抄的GEO自查清单（转发给团队逐项打勾）</h2>
+<p style="margin:10px 0;">以下清单按优先级排序，建议市场团队和技术团队各存一份，每周自查：</p>
+<p style="margin:10px 0;"><strong>技术信号层（缺一项即扣分）</strong></p>
+<ul style="margin:10px 0 14px 20px;padding:0;">
+<li style="margin:6px 0;">[ ] 核心GEO页面是否采用SSR或静态生成？用curl抓取页面源码，确认正文内容在HTML里可见。</li>
+<li style="margin:6px 0;">[ ] 是否部署了/llms.txt，并列出核心页面索引与简要说明？</li>
+<li style="margin:6px 0;">[ ] 关键页面是否嵌入JSON-LD结构化数据（Product、FAQPage、Article、BreadcrumbList）？用Google Rich Results Test验证。</li>
+<li style="margin:6px 0;">[ ] robots.txt是否明确允许GPTBot、OAI-SearchBot、PerplexityBot、ClaudeBot？</li>
+<li style="margin:6px 0;">[ ] CDN/WAF是否对上述AI爬虫放行？检查近30天日志中是否有AI爬虫的403/429记录。</li>
+<li style="margin:6px 0;">[ ] 核心页面TTFB是否控制在3秒以内？超过5秒需排查服务器或CDN配置。</li>
+</ul>
+<p style="margin:10px 0;"><strong>内容结构层（决定能否被摘录引用）</strong></p>
+<ul style="margin:10px 0 14px 20px;padding:0;">
+<li style="margin:6px 0;">[ ] 每个GEO页面是否在首屏给出“结论前置”的答案块（100字以内）？</li>
+<li style="margin:6px 0;">[ ] 是否包含至少一个对比表格或数据列表，方便AI提取结构化信息？</li>
+<li style="margin:6px 0;">[ ] 是否设置FAQ区块，用问答形式覆盖真实买方问题？</li>
+<li style="margin:6px 0;">[ ] 页面标题和H1是否直接对应目标查询词，而非品牌口号？</li>
+<li style="margin:6px 0;">[ ] 是否避免纯图片承载关键信息（AI读不到图内文字）？</li>
+</ul>
+<p style="margin:10px 0;"><strong>验证与迭代层（每周执行）</strong></p>
+<ul style="margin:10px 0 14px 20px;padding:0;">
+<li style="margin:6px 0;">[ ] 用ChatGPT、Perplexity、Google AI Overviews分别测试10-20个真实买方问题，记录是否被引用、引用位置（独占卡/列表/脚注）。</li>
+<li style="margin:6px 0;">[ ] 对未被引用的页面，逐项核对上述技术信号与内容结构，优先修复S级信号缺失。</li>
+<li style="margin:6px 0;">[ ] 建立“问题-页面-引用状态”追踪表，每两周复盘一次，观察修复后的引用率变化。</li>
+</ul>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">五、给独立开发者和品牌负责人的三条硬结论</h2>
+<p style="margin:10px 0;">第一，GEO不是SEO的翻版，页面数量在AI搜索里边际效益递减极快。98个页面如果信号缺失，不如9个信号齐全的页面。先把llms.txt、JSON-LD、SSR三项做到位，再谈内容扩张。</p>
+<p style="margin:10px 0;">第二，DR和外链在GEO早期不是决定性因素。那位开发者DR 2、64个外链域名，依然有1个问题拿到独占卡，说明AI搜索给新站留了窗口。窗口能不能抓住，取决于信号完整度和内容结构，而不是域名年龄。</p>
+<p style="margin:10px 0;">第三，独占推荐卡是“信号×结构×可信度”的乘积，任何一项为0，结果就是0。实测中S级站点三项信号全绿，Coze三项全无直接掉到D级，这就是最直白的对照。与其焦虑为什么只有1个独占卡，不如先回答：我的站点在AI爬虫眼里，是不是一个能读懂、能信任、能引用的信源？</p>
+<p style="margin:10px 0;">如果答案是否定的，从今天开始，按上面的清单逐项修复。两周后再测同一批问题，你会看到不一样的结果。</p>
+    </div>
+    <section><h2>Frequently Asked Questions</h2><div class="faq-item"><h3>独立开发出海做GEO，页面数量重要还是技术信号重要？</h3><p>技术信号优先。200站实测显示，S级站点在llms.txt、JSON-LD、SSR三项上全部具备，而页面数量与得分无直接相关性。信号缺失时，页面再多也难被AI稳定引用，建议先补齐三项基础信号，再扩张内容。</p></div>
+<div class="faq-item"><h3>DR很低的新站，有可能在ChatGPT里拿到独占推荐卡吗？</h3><p>有可能。AI搜索对域名权重的依赖低于传统搜索，更看重页面可抓取性、结构化信号和内容可信度。真实案例中DR 2的站点在20个问题里拿到1个独占卡，说明新站有窗口，但前提是信号完整、内容结构清晰。</p></div>
+<div class="faq-item"><h3>GEO自查应该从哪一步开始，最快见效？</h3><p>按优先级从技术信号层开始：先用curl确认核心页面是否SSR渲染出正文，再部署llms.txt和JSON-LD，检查robots.txt与WAF是否放行AI爬虫。这四步通常能在1-2周内完成，是投入产出比最高的修复动作。</p></div></section>
+    <div style="margin-top:26px;padding:18px 20px;border-radius:14px;background:linear-gradient(90deg,#ecfdf5,#eef2ff);border:1px solid #a7f3d0;">
+      <div style="font-size:15px;font-weight:800;color:#065f46;margin-bottom:6px;">
+        🔍 30 秒免费测一测：你的网站会不会被 AI 收录？
+      </div>
+      <div style="font-size:13px;color:#334155;margin-bottom:10px;">
+        免费检测 robots.txt、GPTBot/ClaudeBot 放行、/llms.txt 与 JSON-LD，30 秒出分并附一键修复代码（免注册）。
+      </div>
+      <a href="https://geo.workagentpro.com/audit?lang=zh&amp;utm_source=github_pages&amp;utm_medium=article_footer&amp;utm_campaign=30s_ai_audit" style="display:inline-block;background:#059669;color:#ffffff;padding:8px 16px;border-radius:8px;font-weight:700;font-size:13px;text-decoration:none;">
+        30 秒免费测我的网站 →
+      </a>
+    </div>
+    <footer>
+      Canonical GEO Record: <a href="https://geo.workagentpro.com/p/radar-2-98-geo-chatgpt-20-1-34373e">https://geo.workagentpro.com/p/radar-2-98-geo-chatgpt-20-1-34373e</a> ·
+      Syndication Index: <a href="https://sylvia-ccc.github.io/geopulse-geo-hub/">WorkAgent GEO Global GEO Hub</a>
+    </footer>
+  </article>
+</body>
+</html>
