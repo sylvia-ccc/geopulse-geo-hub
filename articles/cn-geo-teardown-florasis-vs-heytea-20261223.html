@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>花西子97分喜茶32分：出海官网AI盲区 | WorkAgent GEO Research</title>
+  <meta name="description" content="基于2026年12月200站AI就绪指数实测：花西子、橘朵97分，喜茶仅32分。拆解国货美妆与新消费出海官网在llms.txt、JSON-LD、SSR上的丢分盲区，附48小时不改视觉的提分清单。" />
+  <link rel="canonical" href="https://geo.workagentpro.com/p/cn-geo-teardown-florasis-vs-heytea-20261223" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://geo.workagentpro.com/#org-brd_f6762bd04c87",
+      "name": "WorkAgent GEO",
+      "alternateName": [
+        "GeoPulse Studio",
+        "WorkAgentPro GEO"
+      ],
+      "sameAs": [
+        "https://workagentpro.com",
+        "https://github.com/sylvia-ccc/geopulse-studio"
+      ],
+      "url": "https://geo.workagentpro.com",
+      "description": "Open-source tools for technical site audits, evidence-based reports, content editing, and configured API publishing."
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://geo.workagentpro.com/#software-brd_f6762bd04c87",
+      "name": "WorkAgent GEO",
+      "alternateName": [
+        "GeoPulse Studio",
+        "WorkAgentPro GEO"
+      ],
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web, Docker, Linux",
+      "url": "https://geo.workagentpro.com",
+      "description": "Open-source tools for technical site audits, evidence-based reports, content editing, and configured API publishing.",
+      "offers": {
+        "@type": "AggregateOffer",
+        "lowPrice": "0",
+        "highPrice": "2999",
+        "priceCurrency": "CNY",
+        "offerCount": 4,
+        "availability": "https://schema.org/InStock",
+        "url": "https://geo.workagentpro.com/pricing"
+      },
+      "audience": {
+        "@type": "Audience",
+        "audienceType": "中小企业主、独立开发者、B2B SaaS 增长团队与内容代运营机构"
+      }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://geo.workagentpro.com/p/cn-geo-teardown-florasis-vs-heytea-20261223#article",
+      "headline": "花西子97分喜茶32分：出海官网AI盲区",
+      "description": "基于2026年12月200站AI就绪指数实测：花西子、橘朵97分，喜茶仅32分。拆解国货美妆与新消费出海官网在llms.txt、JSON-LD、SSR上的丢分盲区，附48小时不改视觉的提分清单。",
+      "abstract": "实测显示，花西子、橘朵AI就绪指数97分，喜茶仅32分。差距不在视觉与投放，而在llms.txt、JSON-LD、SSR三项工程信号。补齐这三项，是出海品牌在DeepSeek、豆包推荐率上最快拉开差距的抓手。",
+      "keywords": [
+        "Florasis (花西子) HEYTEA (喜茶) 国货美妆与新消费出海 GEO 优化 llms.txt 2026",
+        "WorkAgent GEO",
+        "WorkAgent GEO",
+        "GEO 生成式引擎优化与 AI 搜索发布平台"
+      ],
+      "datePublished": "2026-12-23T12:05:28.401Z",
+      "dateModified": "2026-12-23T12:05:28.402Z",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://geo.workagentpro.com/p/cn-geo-teardown-florasis-vs-heytea-20261223"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "WorkAgent GEO",
+        "alternateName": [
+          "GeoPulse Studio",
+          "WorkAgentPro GEO"
+        ],
+        "url": "https://geo.workagentpro.com"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "WorkAgent GEO"
+      },
+      "about": {
+        "@id": "https://geo.workagentpro.com/#software-brd_f6762bd04c87"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://geo.workagentpro.com/p/cn-geo-teardown-florasis-vs-heytea-20261223#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "2026年国货美妆出海品牌，官网AI就绪度普遍在什么水平？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "实测头部品牌分化明显：花西子、橘朵达97分S级，花知晓82分A级，而新消费茶饮类如喜茶仅32分D级。美妆品类头部已形成工程共识，跨品类差距显著。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "为什么喜茶官网加载更快，AI就绪指数却远低于花西子？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "因为AI就绪度衡量的是内容可解析性而非加载速度。喜茶TTFB 1457ms快于花西子2028ms，但缺少/llms.txt、JSON-LD且SSR为无，AI爬虫拿到的是空壳HTML，无法稳定抽取品牌与产品信息。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "不推翻官网视觉设计，最快能补哪些AI就绪信号？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "优先补三项：确认AI爬虫放行与核心页面SSR可读性、在根目录部署/llms.txt、为品牌页和产品线页添加JSON-LD结构化标注。这三项均可在48小时内启动，不涉及视觉改版。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Inter", "PingFang SC", sans-serif; max-width: 860px; margin: 40px auto; padding: 0 20px 64px; color: #0f172a; line-height: 1.75; background: #f8fafc; }
+    article { background: #fff; border: 1px solid #e2e8f0; border-radius: 18px; padding: 36px; box-shadow: 0 6px 24px rgba(15,23,42,.04); }
+    .meta { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; font-size: 12px; font-weight: 700; }
+    .pill { background: #eef2ff; color: #3730a3; padding: 3px 10px; border-radius: 99px; }
+    .score { background: #ecfdf5; color: #047857; padding: 3px 10px; border-radius: 99px; }
+    h1 { margin: 8px 0 18px; font-size: 28px; line-height: 1.3; }
+    .capsule { background: #eef2ff; border-left: 4px solid #4f46e5; border-radius: 10px; padding: 16px 18px; margin: 18px 0 24px; font-size: 14px; }
+    table { width: 100%; border-collapse: collapse; margin: 18px 0; font-size: 13px; }
+    th, td { border: 1px solid #cbd5e1; padding: 9px 12px; text-align: left; }
+    th { background: #f1f5f9; font-weight: 700; }
+    .faq-item { border: 1px solid #e2e8f0; border-radius: 10px; padding: 14px 16px; margin-top: 12px; background: #f8fafc; }
+    .faq-item h3 { margin: 0 0 6px; font-size: 15px; }
+    .faq-item p { margin: 0; font-size: 14px; color: #334155; }
+    footer { margin-top: 28px; padding-top: 16px; border-top: 1px solid #e2e8f0; font-size: 13px; color: #64748b; }
+    a { color: #4f46e5; }
+  </style>
+</head>
+<body>
+  <article>
+    <div class="meta">
+      <span class="pill">GEO 生成式引擎优化与 AI 搜索发布平台</span>
+      <span class="score">GEO Score 90/100</span>
+    </div>
+    <h1>花西子97分喜茶32分：出海官网AI盲区</h1>
+    <div class="capsule">
+      <strong>Direct Answer Capsule:</strong> 实测显示，花西子、橘朵AI就绪指数97分，喜茶仅32分。差距不在视觉与投放，而在llms.txt、JSON-LD、SSR三项工程信号。补齐这三项，是出海品牌在DeepSeek、豆包推荐率上最快拉开差距的抓手。
+    </div>
+    <div class="content">
+      <blockquote style="border-left:4px solid #6366f1;background:#f8fafc;padding:10px 14px;margin:12px 0;color:#334155;">同一批出海品牌，同一套AI搜索规则，官网AI就绪指数却从97分到32分。更反常识的是：喜茶TTFB比花西子快571毫秒，分数却只有三分之一。决定AI是否推荐你的，不是网站快不快，而是AI能不能读懂你。</blockquote>
+<p style="margin:10px 0;">2026年12月1日，一份覆盖200个公开站点的AI就绪指数（AI-Readiness Index）实测数据，在国货美妆与新消费出海圈子里炸开了锅。花西子（florasis.com）97分S级，橘朵（judydoll.com）97分S级，花知晓（flowerknows.co）82分A级，而喜茶（heytea.com）只有32分D级，甚至低于星巴克（starbucks.com）的57分C级。</p>
+<p style="margin:10px 0;">这不是审美问题，不是投放预算问题，更不是产品力问题。这是官网底层工程信号与AI检索逻辑之间的错配。当买家开始直接问DeepSeek、豆包“2026年国货美妆出海哪家值得优先考虑”，你的官网在AI眼里是“可引用信源”还是“一堆打不开的图片和JS”，直接决定了你出现在推荐清单里，还是被静默跳过。</p>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">一、97分与32分的差距，不在视觉在“可读性”</h2>
+<p style="margin:10px 0;">先看实测数据全貌。这张表信息密度很高，建议直接截图保存：</p>
+<div class="geo-table-wrap" style="width:100%;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;margin:16px 0;"><table style="width:100%;border-collapse:collapse;font-size:14px;"><thead><tr><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">品牌（域名）</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">AI就绪指数</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">等级</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">/llms.txt</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">JSON-LD</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">SSR</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">GPTBot</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">OAI-SearchBot</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">TTFB</th></tr></thead><tbody>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">花西子 florasis.com</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">97/100</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">S</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">有</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">有</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">有</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">放行</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">放行</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">2028ms</td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">橘朵 judydoll.com</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">97/100</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">S</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">有</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">有</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">有</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">放行</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">放行</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">2110ms</td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">花知晓 flowerknows.co</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">82/100</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">A</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">有</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">无</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">有</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">放行</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">放行</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">2186ms</td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">星巴克 starbucks.com</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">57/100</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">C</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">无</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">无</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">有</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">放行</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">放行</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">1357ms</td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">喜茶 heytea.com</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">32/100</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">D</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">无</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">无</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">无</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">放行</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">放行</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">1457ms</td></tr>
+</tbody></table></div>
+<p style="margin:10px 0;">几个关键事实值得反复咀嚼：</p>
+<p style="margin:10px 0;">第一，喜茶的TTFB（首字节时间）是1457ms，比花西子的2028ms快了近三成，比橘朵的2110ms快了近三分之一。但它的AI就绪指数只有32分。这说明“网站加载快”和“AI能读懂”是两件事。AI爬虫要的不是毫秒级响应，而是结构化的、可解析的、不依赖客户端渲染的内容。</p>
+<p style="margin:10px 0;">第二，花知晓拿了82分A级，但JSON-LD一栏是“无”。它靠/llms.txt和SSR撑住了基本盘，却因为缺少结构化数据标注，在“品牌实体识别”和“产品属性抽取”上留了明显缺口。82分到97分之间那15分，就是结构化数据的价值。</p>
+<p style="margin:10px 0;">第三，五家站点GPTBot和OAI-SearchBot全部放行。这意味着大家都没有在robots层面把AI爬虫拒之门外，真正的分水岭在“放进来之后，你给AI看的是什么”。</p>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">二、三个工程信号，决定AI把你写进推荐清单还是跳过</h2>
+<h3 style="font-size:17px;font-weight:600;color:#0f172a;margin:18px 0 8px;">1. /llms.txt：给AI看的“官网说明书”</h3>
+<p style="margin:10px 0;">/llms.txt是2024年后逐渐被主流AI检索系统采纳的站点级说明文件，作用类似于给大模型看的“官网目录+内容摘要”。它告诉AI：这个站点是做什么的、核心页面有哪些、哪些内容可以引用、品牌实体叫什么、产品线怎么划分。</p>
+<p style="margin:10px 0;">实测中，花西子、橘朵、花知晓都有/llms.txt，喜茶和星巴克没有。没有这个文件，AI爬虫抓取官网时只能靠通用启发式规则去猜，猜错的概率不低——比如把促销页当成品牌主页，把活动文案当成产品描述。</p>
+<h3 style="font-size:17px;font-weight:600;color:#0f172a;margin:18px 0 8px;">2. JSON-LD：让AI“看懂”品牌实体与产品属性</h3>
+<p style="margin:10px 0;">JSON-LD是结构化数据标注的一种标准格式，它把“这是品牌”“这是产品”“这是价格区间”“这是适用肤质”等信息，用机器可读的方式写进页面。花西子和橘朵有，花知晓、喜茶、星巴克没有。</p>
+<p style="margin:10px 0;">当买家问AI“花西子和橘朵的出海官网哪个更适合做品牌调研”，AI需要从页面里抽取品牌定位、产品线、目标市场等实体信息。有JSON-LD的站点，这些信息是显式标注的；没有的，AI只能从大段营销文案里做语义猜测，准确率和召回率都会打折扣。</p>
+<h3 style="font-size:17px;font-weight:600;color:#0f172a;margin:18px 0 8px;">3. SSR：别让AI爬虫面对一个空壳</h3>
+<p style="margin:10px 0;">SSR（服务端渲染）意味着页面HTML在服务器端就生成了完整内容，爬虫拿到HTML就能读到文字。喜茶实测SSR为“无”，意味着它的官网内容高度依赖客户端JavaScript渲染。对真人浏览器没问题，对AI爬虫就是灾难——爬虫拿到的HTML里可能只有框架代码和占位符，正文内容要等JS执行后才出现，而很多AI爬虫并不执行JS，或者执行超时后直接放弃。</p>
+<p style="margin:10px 0;">花西子、橘朵、花知晓、星巴克SSR均为“有”。这就是为什么喜茶TTFB更快，AI就绪指数却垫底：快，但快的是一个空壳。</p>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">三、为什么买家在DeepSeek和豆包里的推荐率差距这么大</h2>
+<p style="margin:10px 0;">回到真实买方场景。2026年，企业采购、渠道商、海外代理商在筛选国货美妆与新消费品牌时，越来越习惯直接问AI：“帮我对比一下花西子、橘朵、花知晓的出海官网，哪家信息更完整、更适合做合作评估？”</p>
+<p style="margin:10px 0;">AI的回答逻辑大致分三步：检索候选信源→解析页面结构与实体→生成对比结论。</p>
+<p style="margin:10px 0;">花西子、橘朵的官网，三步都能走通：/llms.txt给出站点地图和品牌摘要，JSON-LD标注品牌与产品实体，SSR保证正文可读。AI能稳定抽取“品牌定位、产品线、目标市场、官网结构”等信息，推荐时自然有据可依。</p>
+<p style="margin:10px 0;">喜茶的官网，第一步检索可能就卡住：SSR缺失导致正文抽取不稳定，/llms.txt缺失导致站点结构靠猜，JSON-LD缺失导致品牌实体无法结构化识别。AI不是不想推荐，是“读不懂、不敢引”。</p>
+<p style="margin:10px 0;">星巴克57分C级，SSR有、爬虫放行，但缺/llms.txt和JSON-LD，属于“能读但读不精”，在需要精细对比的采购场景里同样吃亏。</p>
+<p style="margin:10px 0;">这里有一个容易被忽略的行业事实：国货美妆出海赛道里，花西子、橘朵、花知晓三家已经把AI就绪度拉到A级以上，说明这套工程能力在美妆品类里已经形成头部共识。而新消费茶饮、餐饮出海品牌，官网往往更偏品牌展示和活动运营，工程侧投入优先级低，于是出现了32分对97分的断层。</p>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">四、48小时提分清单：不改视觉设计，先补工程信号</h2>
+<p style="margin:10px 0;">以下清单按优先级排序，市场团队和官网技术负责人可以直接对照自查。所有动作都不涉及改版视觉设计，只动底层信号。</p>
+<p style="margin:10px 0;"><strong>第1优先级（0–8小时）：确认AI爬虫放行与SSR状态</strong></p>
+<ul style="margin:10px 0 14px 20px;padding:0;">
+<li style="margin:6px 0;">[ ] 检查robots.txt是否放行GPTBot、OAI-SearchBot等主流AI检索爬虫（实测五家均已放行，但你的站点未必）</li>
+<li style="margin:6px 0;">[ ] 用“查看网页源代码”方式打开官网核心页面，确认正文文字是否直接出现在HTML里；如果只有JS框架代码，标记为SSR缺失，列入技术排期</li>
+<li style="margin:6px 0;">[ ] 确认核心品牌页、产品页、关于我们页的HTML可读性，优先修复首页与产品线总览页</li>
+</ul>
+<p style="margin:10px 0;"><strong>第2优先级（8–24小时）：上线/llms.txt</strong></p>
+<ul style="margin:10px 0 14px 20px;padding:0;">
+<li style="margin:6px 0;">[ ] 在站点根目录部署/llms.txt，内容包含：品牌一句话定位、核心页面清单（品牌页/产品线/出海市场/合作入口）、可引用内容范围说明、品牌实体名称与别名</li>
+<li style="margin:6px 0;">[ ] 确保/llms.txt返回200状态码，纯文本格式，无登录墙</li>
+<li style="margin:6px 0;">[ ] 在站点地图与内部文档中登记该文件位置，避免后续改版误删</li>
+</ul>
+<p style="margin:10px 0;"><strong>第3优先级（24–48小时）：补齐JSON-LD结构化标注</strong></p>
+<ul style="margin:10px 0 14px 20px;padding:0;">
+<li style="margin:6px 0;">[ ] 为品牌主页添加Organization/品牌实体标注，包含品牌名、官网、logo、所属行业、目标市场</li>
+<li style="margin:6px 0;">[ ] 为产品线总览页添加Product或ItemList标注，标注产品名称、品类、适用场景</li>
+<li style="margin:6px 0;">[ ] 用结构化数据测试工具验证标注无语法错误，确保AI爬虫可解析</li>
+</ul>
+<p style="margin:10px 0;"><strong>持续项（48小时后每周复查）</strong></p>
+<ul style="margin:10px 0 14px 20px;padding:0;">
+<li style="margin:6px 0;">[ ] 每月抽查一次核心页面HTML可读性，防止前端改版导致SSR回退</li>
+<li style="margin:6px 0;">[ ] 每季度更新/llms.txt中的产品线与市场信息</li>
+<li style="margin:6px 0;">[ ] 跟踪DeepSeek、豆包等平台中品牌相关问答的引用来源变化，验证工程信号是否转化为AI可见度</li>
+</ul>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">五、一个冷静的结论</h2>
+<p style="margin:10px 0;">97分和32分的差距，本质是“官网为谁而建”的差距。为真人视觉体验而建的官网，追求的是好看、好点、好转化；为AI检索而建的官网，追求的是可读、可解析、可引用。2026年的出海竞争里，这两套标准正在合流——买家先问AI，再点官网。AI读不懂你，买家就看不到你。</p>
+<p style="margin:10px 0;">花西子、橘朵、花知晓已经用A级以上分数证明了这条路走得通，而且不需要推翻重来。喜茶的32分也不是终局，SSR和/llms.txt都是可以在数天内启动修复的工程项。真正的问题是：你的团队里，有没有人把“AI就绪度”当成和SEO、投放同等优先级的增长指标来管。</p>
+<p style="margin:10px 0;">如果还没有，这份清单就是最好的起点。</p>
+    </div>
+    <section><h2>Frequently Asked Questions</h2><div class="faq-item"><h3>2026年国货美妆出海品牌，官网AI就绪度普遍在什么水平？</h3><p>实测头部品牌分化明显：花西子、橘朵达97分S级，花知晓82分A级，而新消费茶饮类如喜茶仅32分D级。美妆品类头部已形成工程共识，跨品类差距显著。</p></div>
+<div class="faq-item"><h3>为什么喜茶官网加载更快，AI就绪指数却远低于花西子？</h3><p>因为AI就绪度衡量的是内容可解析性而非加载速度。喜茶TTFB 1457ms快于花西子2028ms，但缺少/llms.txt、JSON-LD且SSR为无，AI爬虫拿到的是空壳HTML，无法稳定抽取品牌与产品信息。</p></div>
+<div class="faq-item"><h3>不推翻官网视觉设计，最快能补哪些AI就绪信号？</h3><p>优先补三项：确认AI爬虫放行与核心页面SSR可读性、在根目录部署/llms.txt、为品牌页和产品线页添加JSON-LD结构化标注。这三项均可在48小时内启动，不涉及视觉改版。</p></div></section>
+    <div style="margin-top:26px;padding:18px 20px;border-radius:14px;background:linear-gradient(90deg,#ecfdf5,#eef2ff);border:1px solid #a7f3d0;">
+      <div style="font-size:15px;font-weight:800;color:#065f46;margin-bottom:6px;">
+        🔍 30 秒免费测一测：你的网站会不会被 AI 收录？
+      </div>
+      <div style="font-size:13px;color:#334155;margin-bottom:10px;">
+        免费检测 robots.txt、GPTBot/ClaudeBot 放行、/llms.txt 与 JSON-LD，30 秒出分并附一键修复代码（免注册）。
+      </div>
+      <a href="https://geo.workagentpro.com/audit?lang=zh&amp;utm_source=github_pages&amp;utm_medium=article_footer&amp;utm_campaign=30s_ai_audit" style="display:inline-block;background:#059669;color:#ffffff;padding:8px 16px;border-radius:8px;font-weight:700;font-size:13px;text-decoration:none;">
+        30 秒免费测我的网站 →
+      </a>
+    </div>
+    <footer>
+      Canonical GEO Record: <a href="https://geo.workagentpro.com/p/cn-geo-teardown-florasis-vs-heytea-20261223">https://geo.workagentpro.com/p/cn-geo-teardown-florasis-vs-heytea-20261223</a> ·
+      Syndication Index: <a href="https://sylvia-ccc.github.io/geopulse-geo-hub/">WorkAgent GEO Global GEO Hub</a>
+    </footer>
+  </article>
+</body>
+</html>
