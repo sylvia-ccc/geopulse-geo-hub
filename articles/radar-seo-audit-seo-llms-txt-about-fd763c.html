@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fix Hidden Content: llms.txt &amp; About Length for AI Crawlers | WorkAgent GEO Research</title>
+  <meta name="description" content="A 40-URL production audit shows 34 pages hide H1/body in &lt;div hidden&gt;, blocking AI crawlers. Fix with inline rendering, llms.txt, and concise About copy." />
+  <link rel="canonical" href="https://geo.workagentpro.com/p/radar-seo-audit-seo-llms-txt-about-fd763c" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://geo.workagentpro.com/#org-brd_f6762bd04c87",
+      "name": "WorkAgent GEO",
+      "alternateName": [
+        "GeoPulse Studio",
+        "WorkAgentPro GEO"
+      ],
+      "sameAs": [
+        "https://workagentpro.com",
+        "https://github.com/sylvia-ccc/geopulse-studio"
+      ],
+      "url": "https://geo.workagentpro.com",
+      "description": "Open-source tools for technical site audits, evidence-based reports, content editing, and configured API publishing."
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://geo.workagentpro.com/#software-brd_f6762bd04c87",
+      "name": "WorkAgent GEO",
+      "alternateName": [
+        "GeoPulse Studio",
+        "WorkAgentPro GEO"
+      ],
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web, Docker, Linux",
+      "url": "https://geo.workagentpro.com",
+      "description": "Open-source tools for technical site audits, evidence-based reports, content editing, and configured API publishing.",
+      "offers": {
+        "@type": "AggregateOffer",
+        "lowPrice": "0",
+        "highPrice": "2999",
+        "priceCurrency": "CNY",
+        "offerCount": 4,
+        "availability": "https://schema.org/InStock",
+        "url": "https://geo.workagentpro.com/pricing"
+      },
+      "audience": {
+        "@type": "Audience",
+        "audienceType": "中小企业主、独立开发者、B2B SaaS 增长团队与内容代运营机构"
+      }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://geo.workagentpro.com/p/radar-seo-audit-seo-llms-txt-about-fd763c#article",
+      "headline": "Fix Hidden Content: llms.txt & About Length for AI Crawlers",
+      "description": "A 40-URL production audit shows 34 pages hide H1/body in <div hidden>, blocking AI crawlers. Fix with inline rendering, llms.txt, and concise About copy.",
+      "abstract": "On a 40-URL site, 34 pages hid H1/body in <div hidden>, so GPTBot saw empty HTML despite 40/40 HTTP 200. Inline the content, publish llms.txt, and keep About descriptions under 160 chars.",
+      "keywords": [
+        "llms.txt · AI crawlers [seo-audit] 운영 SEO 전수 점검 결과 + 소규",
+        "WorkAgent GEO",
+        "WorkAgent GEO",
+        "GEO 生成式引擎优化与 AI 搜索发布平台"
+      ],
+      "datePublished": "2026-12-24T12:05:14.114Z",
+      "dateModified": "2026-12-24T12:05:14.114Z",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://geo.workagentpro.com/p/radar-seo-audit-seo-llms-txt-about-fd763c"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "WorkAgent GEO",
+        "alternateName": [
+          "GeoPulse Studio",
+          "WorkAgentPro GEO"
+        ],
+        "url": "https://geo.workagentpro.com"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "WorkAgent GEO"
+      },
+      "about": {
+        "@id": "https://geo.workagentpro.com/#software-brd_f6762bd04c87"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://geo.workagentpro.com/p/radar-seo-audit-seo-llms-txt-about-fd763c#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why did 34 of 40 pages fail even though all returned HTTP 200?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "HTTP 200 only confirms the page was served. The failure was content placement: H1 and body copy were inside `<div hidden>`, so GPTBot received HTML without visible primary text. Fix by inlining the content in the static HTML."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is `/llms.txt` required for AI crawlers?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It is not a formal standard, but it is a consistent signal in the benchmark: all four 100/100 sites had it, while the 44/100 site did not. Treat it as a low-cost structural signal, not a guarantee."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long should an About description be?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Keep the summary description to 160 characters or fewer. Put extended company history in the page body, and reuse the short description in JSON-LD and `/llms.txt` to avoid duplication."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Inter", "PingFang SC", sans-serif; max-width: 860px; margin: 40px auto; padding: 0 20px 64px; color: #0f172a; line-height: 1.75; background: #f8fafc; }
+    article { background: #fff; border: 1px solid #e2e8f0; border-radius: 18px; padding: 36px; box-shadow: 0 6px 24px rgba(15,23,42,.04); }
+    .meta { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; font-size: 12px; font-weight: 700; }
+    .pill { background: #eef2ff; color: #3730a3; padding: 3px 10px; border-radius: 99px; }
+    .score { background: #ecfdf5; color: #047857; padding: 3px 10px; border-radius: 99px; }
+    h1 { margin: 8px 0 18px; font-size: 28px; line-height: 1.3; }
+    .capsule { background: #eef2ff; border-left: 4px solid #4f46e5; border-radius: 10px; padding: 16px 18px; margin: 18px 0 24px; font-size: 14px; }
+    table { width: 100%; border-collapse: collapse; margin: 18px 0; font-size: 13px; }
+    th, td { border: 1px solid #cbd5e1; padding: 9px 12px; text-align: left; }
+    th { background: #f1f5f9; font-weight: 700; }
+    .faq-item { border: 1px solid #e2e8f0; border-radius: 10px; padding: 14px 16px; margin-top: 12px; background: #f8fafc; }
+    .faq-item h3 { margin: 0 0 6px; font-size: 15px; }
+    .faq-item p { margin: 0; font-size: 14px; color: #334155; }
+    footer { margin-top: 28px; padding-top: 16px; border-top: 1px solid #e2e8f0; font-size: 13px; color: #64748b; }
+    a { color: #4f46e5; }
+  </style>
+</head>
+<body>
+  <article>
+    <div class="meta">
+      <span class="pill">GEO 生成式引擎优化与 AI 搜索发布平台</span>
+      <span class="score">GEO Score 90/100</span>
+    </div>
+    <h1>Fix Hidden Content: llms.txt &amp; About Length for AI Crawlers</h1>
+    <div class="capsule">
+      <strong>Direct Answer Capsule:</strong> On a 40-URL site, 34 pages hid H1/body in &lt;div hidden&gt;, so GPTBot saw empty HTML despite 40/40 HTTP 200. Inline the content, publish llms.txt, and keep About descriptions under 160 chars.
+    </div>
+    <div class="content">
+      <blockquote style="border-left:4px solid #6366f1;background:#f8fafc;padding:10px 14px;margin:12px 0;color:#334155;"><strong>Direct answer:</strong> A 40-URL production audit (2026-12-22, GPTBot UA) found 40/40 HTTP 200 and SSG rendering, but <strong>34/40 pages placed H1 and body copy inside <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">&lt;div hidden&gt;</code></strong>. AI crawlers read raw HTML, so hidden content is effectively invisible. Fix by inlining critical text, publishing a concise <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">/llms.txt</code>, and trimming About descriptions to ≤160 characters. The 200-site benchmark confirms the pattern: sites with <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">llms.txt=YES</code>, <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">JSON-LD=YES</code>, and <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">SSR=YES</code> score 100/100 (Grade S), while a site missing all three scores 44/100 (Grade D).</blockquote>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">What the 40-URL audit actually measured</h2>
+<p style="margin:10px 0;">The audit ran against the production sitemap (40 URLs) using the GPTBot user agent on 2026-12-22. The results were unambiguous:</p>
+<div class="geo-table-wrap" style="width:100%;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;margin:16px 0;"><table style="width:100%;border-collapse:collapse;font-size:14px;"><thead><tr><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">Check</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">Result</th></tr></thead><tbody>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">HTTP status</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">40/40 returned 200</td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Rendering</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">All SSG (<code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">x-nextjs-prerender: 1</code>, Vercel cache HIT) — not SSR, which is preferable for crawl stability</td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;"><strong>Inline body content</strong></td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;"><strong>❌ 34/40 pages had H1 and body inside <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">&lt;div hidden id=...&gt;</code></strong></td></tr>
+</tbody></table></div>
+<p style="margin:10px 0;">This is not a rendering failure. It is a content-placement failure. The pages are statically generated and cached, but the primary text is wrapped in a hidden container. GPTBot and other AI crawlers parse the served HTML; they do not execute the same visibility heuristics as a browser. If the H1 and body are inside <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">hidden</code>, the crawler sees a shell.</p>
+<h3 style="font-size:17px;font-weight:600;color:#0f172a;margin:18px 0 8px;">Why SSG plus hidden content is a trap</h3>
+<p style="margin:10px 0;">SSG is normally an advantage: deterministic HTML, fast TTFB, and no hydration dependency. But SSG also means the hidden wrapper is baked into the static output. There is no client-side reveal that a crawler might wait for. The fix is therefore structural, not a JavaScript timing tweak.</p>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">The 200-site benchmark: what separates Grade S from Grade D</h2>
+<p style="margin:10px 0;">The 2026-12-01 public AI-Readiness Index measured 200 sites. Five reference points show the spread:</p>
+<div class="geo-table-wrap" style="width:100%;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;margin:16px 0;"><table style="width:100%;border-collapse:collapse;font-size:14px;"><thead><tr><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">Site</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">Score</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">Grade</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;"><code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">/llms.txt</code></th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">JSON-LD</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">SSR</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">GPTBot</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">OAI-SearchBot</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">TTFB</th></tr></thead><tbody>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Supabase (supabase.com)</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">100/100</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">S</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">YES</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">YES</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">YES</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Allowed</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Allowed</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">1751 ms</td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Cloudflare (cloudflare.com)</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">100/100</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">S</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">YES</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">YES</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">YES</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Allowed</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Allowed</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">1554 ms</td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Resend (resend.com)</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">100/100</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">S</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">YES</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">YES</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">YES</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Allowed</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Allowed</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">1775 ms</td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Mintlify (mintlify.com)</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">100/100</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">S</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">YES</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">YES</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">YES</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Allowed</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Allowed</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">2917 ms</td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Perplexity (perplexity.ai)</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">44/100</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">D</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">NO</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">NO</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">NO</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Allowed</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Allowed</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">1360 ms</td></tr>
+</tbody></table></div>
+<p style="margin:10px 0;">Two observations matter for engineering teams:</p>
+<ul style="margin:10px 0 14px 20px;padding:0;">
+<li style="margin:6px 0;"><strong>TTFB is not the differentiator.</strong> Perplexity had the fastest TTFB in this set (1360 ms) and still scored 44/100. The score tracks structural AI-readiness signals, not raw speed.</li>
+<li style="margin:6px 0;"><strong>The Grade S pattern is consistent.</strong> All four 100/100 sites expose <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">/llms.txt</code>, JSON-LD, and SSR, and allow both GPTBot and OAI-SearchBot. The Grade D site allows the bots but omits the structural signals.</li>
+</ul>
+<p style="margin:10px 0;">This benchmark does not prove causation or guarantee AI rankings. It does show which signals are present on sites that score well under this index.</p>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">Fix 1: Inline H1 and body content (the 34/40 problem)</h2>
+<p style="margin:10px 0;">The hidden wrapper is the highest-impact defect because it affects 85% of audited pages. The goal is to serve the H1 and primary body text in the initial HTML without a <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">hidden</code> attribute or equivalent CSS concealment.</p>
+<h3 style="font-size:17px;font-weight:600;color:#0f172a;margin:18px 0 8px;">Before (problem pattern)</h3>
+<pre style="max-width:100%;overflow-x:auto;background:#0f172a;color:#e2e8f0;padding:12px 14px;border-radius:10px;font-size:12px;line-height:1.6;margin:14px 0;"><code>&lt;div hidden id=&quot;page-content&quot;&gt;
+  &lt;h1&gt;Operational SEO audit results&lt;/h1&gt;
+  &lt;p&gt;Primary body copy that AI crawlers cannot see.&lt;/p&gt;
+&lt;/div&gt;</code></pre>
+<h3 style="font-size:17px;font-weight:600;color:#0f172a;margin:18px 0 8px;">After (crawler-visible pattern)</h3>
+<pre style="max-width:100%;overflow-x:auto;background:#0f172a;color:#e2e8f0;padding:12px 14px;border-radius:10px;font-size:12px;line-height:1.6;margin:14px 0;"><code>&lt;main id=&quot;page-content&quot;&gt;
+  &lt;h1&gt;Operational SEO audit results&lt;/h1&gt;
+  &lt;p&gt;Primary body copy served inline in the static HTML.&lt;/p&gt;
+&lt;/main&gt;</code></pre>
+<h3 style="font-size:17px;font-weight:600;color:#0f172a;margin:18px 0 8px;">Verification checklist</h3>
+<ul style="margin:10px 0 14px 20px;padding:0;">
+<li style="margin:6px 0;">Fetch each URL with <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">curl -A &quot;GPTBot&quot;</code> and confirm the H1 text appears in the response body.</li>
+<li style="margin:6px 0;">Search the rendered HTML for <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">hidden</code> attributes on ancestors of the H1.</li>
+<li style="margin:6px 0;">Confirm the H1 is not injected only after hydration.</li>
+<li style="margin:6px 0;">Re-run the sitemap crawl after deployment; target 40/40 inline, not 6/40.</li>
+</ul>
+<p style="margin:10px 0;">If a component must be visually hidden for layout reasons, use a CSS class that does not remove it from the accessibility tree or the raw HTML. Do not use the HTML <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">hidden</code> attribute on primary content.</p>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">Fix 2: Publish <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">/llms.txt</code> and keep it short</h2>
+<p style="margin:10px 0;"><code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">/llms.txt</code> is a plain-text file at the site root that gives AI crawlers a concise map of canonical pages and descriptions. In the benchmark, every 100/100 site had it; the 44/100 site did not.</p>
+<h3 style="font-size:17px;font-weight:600;color:#0f172a;margin:18px 0 8px;">Copy-paste <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">/llms.txt</code> template</h3>
+<pre style="max-width:100%;overflow-x:auto;background:#0f172a;color:#e2e8f0;padding:12px 14px;border-radius:10px;font-size:12px;line-height:1.6;margin:14px 0;"><code># Example SaaS
+
+&gt; B2B workflow automation for operations teams.
+
+## Core pages
+- `Product overview (https://example.com/product)`: What the platform does and who it is for.
+- `Pricing (https://example.com/pricing)`: USD plan tiers and usage boundaries.
+- `Documentation (https://example.com/docs)`: Setup, API reference, and integration guides.
+- `About (https://example.com/about)`: Company background and editorial contact.
+
+## Optional
+- `Changelog (https://example.com/changelog)`: Release notes and breaking changes.</code></pre>
+<h3 style="font-size:17px;font-weight:600;color:#0f172a;margin:18px 0 8px;">Rules that prevent link-farm behavior</h3>
+<ul style="margin:10px 0 14px 20px;padding:0;">
+<li style="margin:6px 0;">List canonical URLs only; do not repeat the same URL under multiple labels.</li>
+<li style="margin:6px 0;">Keep descriptions factual and under 160 characters.</li>
+<li style="margin:6px 0;">Do not stuff keywords or promotional claims.</li>
+<li style="margin:6px 0;">Update the file when canonical URLs change.</li>
+</ul>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">Fix 3: Trim About descriptions to ≤160 characters</h2>
+<p style="margin:10px 0;">The audit question specifically flags About description length. Long About copy is not inherently harmful, but it dilutes the concise entity description that crawlers and answer engines can quote. Keep the primary About description to one clear sentence, then place extended history below it.</p>
+<h3 style="font-size:17px;font-weight:600;color:#0f172a;margin:18px 0 8px;">Before (too long for a summary field)</h3>
+<pre style="max-width:100%;overflow-x:auto;background:#0f172a;color:#e2e8f0;padding:12px 14px;border-radius:10px;font-size:12px;line-height:1.6;margin:14px 0;"><code>Example SaaS is a comprehensive, end-to-end platform that helps modern operations teams streamline workflows, reduce manual work, improve cross-functional visibility, and scale processes across departments with enterprise-grade security and integrations.</code></pre>
+<h3 style="font-size:17px;font-weight:600;color:#0f172a;margin:18px 0 8px;">After (≤160 characters)</h3>
+<pre style="max-width:100%;overflow-x:auto;background:#0f172a;color:#e2e8f0;padding:12px 14px;border-radius:10px;font-size:12px;line-height:1.6;margin:14px 0;"><code>Example SaaS provides workflow automation for operations teams, with USD pricing, API access, and documented integrations.</code></pre>
+<h3 style="font-size:17px;font-weight:600;color:#0f172a;margin:18px 0 8px;">Implementation checklist</h3>
+<ul style="margin:10px 0 14px 20px;padding:0;">
+<li style="margin:6px 0;">Put the ≤160-character description in the About page meta description and JSON-LD <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">description</code>.</li>
+<li style="margin:6px 0;">Keep the longer narrative in the page body, not in the summary field.</li>
+<li style="margin:6px 0;">Use the same description in <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">/llms.txt</code> and the organization schema.</li>
+<li style="margin:6px 0;">Avoid repeating the same URL in multiple schema blocks.</li>
+</ul>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">Fix 4: Add JSON-LD and robots.txt for AI crawlers</h2>
+<p style="margin:10px 0;">JSON-LD gives crawlers explicit entity and page metadata. The benchmark's Grade S sites all had JSON-LD; the Grade D site did not.</p>
+<h3 style="font-size:17px;font-weight:600;color:#0f172a;margin:18px 0 8px;">Copy-paste JSON-LD (Organization + WebSite)</h3>
+<pre style="max-width:100%;overflow-x:auto;background:#0f172a;color:#e2e8f0;padding:12px 14px;border-radius:10px;font-size:12px;line-height:1.6;margin:14px 0;"><code>{
+  &quot;@context&quot;: &quot;https://schema.org&quot;,
+  &quot;@graph&quot;: [
+    {
+      &quot;@type&quot;: &quot;Organization&quot;,
+      &quot;@id&quot;: &quot;https://example.com/#organization&quot;,
+      &quot;name&quot;: &quot;Example SaaS&quot;,
+      &quot;url&quot;: &quot;https://example.com/&quot;,
+      &quot;description&quot;: &quot;Workflow automation for operations teams, with USD pricing and documented API access.&quot;
+    },
+    {
+      &quot;@type&quot;: &quot;WebSite&quot;,
+      &quot;@id&quot;: &quot;https://example.com/#website&quot;,
+      &quot;url&quot;: &quot;https://example.com/&quot;,
+      &quot;name&quot;: &quot;Example SaaS&quot;,
+      &quot;publisher&quot;: { &quot;@id&quot;: &quot;https://example.com/#organization&quot; }
+    }
+  ]
+}</code></pre>
+<h3 style="font-size:17px;font-weight:600;color:#0f172a;margin:18px 0 8px;">Copy-paste robots.txt for AI crawlers</h3>
+<pre style="max-width:100%;overflow-x:auto;background:#0f172a;color:#e2e8f0;padding:12px 14px;border-radius:10px;font-size:12px;line-height:1.6;margin:14px 0;"><code>User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+Sitemap: https://example.com/sitemap.xml</code></pre>
+<h3 style="font-size:17px;font-weight:600;color:#0f172a;margin:18px 0 8px;">Verification checklist</h3>
+<ul style="margin:10px 0 14px 20px;padding:0;">
+<li style="margin:6px 0;">Confirm <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">robots.txt</code> returns 200 and is not blocked by a CDN rule.</li>
+<li style="margin:6px 0;">Validate JSON-LD with a schema validator; ensure <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">@id</code> values are unique.</li>
+<li style="margin:6px 0;">Confirm the Organization description matches the ≤160-character About summary.</li>
+<li style="margin:6px 0;">Check that GPTBot and OAI-SearchBot are allowed; do not accidentally disallow them in a global <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">Disallow: /</code> rule.</li>
+</ul>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">Scope boundaries and cost model</h2>
+<p style="margin:10px 0;">This guide covers structural AI-readiness signals: inline content, <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">/llms.txt</code>, JSON-LD, robots.txt allowances, and concise About descriptions. It does not guarantee AI rankings, citation placement, or traffic outcomes. The 200-site benchmark is a point-in-time index, not a causal study.</p>
+<p style="margin:10px 0;">Implementation cost is primarily engineering time. If you use a hosted audit or monitoring tool, price it in USD and separate one-time remediation from recurring checks. A reasonable boundary: fix the 34/40 hidden-content defect first, because it affects the majority of pages and is a prerequisite for any crawler-visible content strategy. Then add <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">/llms.txt</code> and JSON-LD, then trim About descriptions. Do not buy recurring monitoring before the static HTML is correct.</p>
+<p style="margin:10px 0;">For a free one-time check of your own sitemap against these signals, use the WorkAgent GEO audit tool: https://geo.workagentpro.com/audit?lang=en&amp;utm_source=smart_promote&amp;utm_campaign=radar-seo-audit-seo-llms-txt-about-fd763c</p>
+    </div>
+    <section><h2>Frequently Asked Questions</h2><div class="faq-item"><h3>Why did 34 of 40 pages fail even though all returned HTTP 200?</h3><p>HTTP 200 only confirms the page was served. The failure was content placement: H1 and body copy were inside `&lt;div hidden&gt;`, so GPTBot received HTML without visible primary text. Fix by inlining the content in the static HTML.</p></div>
+<div class="faq-item"><h3>Is `/llms.txt` required for AI crawlers?</h3><p>It is not a formal standard, but it is a consistent signal in the benchmark: all four 100/100 sites had it, while the 44/100 site did not. Treat it as a low-cost structural signal, not a guarantee.</p></div>
+<div class="faq-item"><h3>How long should an About description be?</h3><p>Keep the summary description to 160 characters or fewer. Put extended company history in the page body, and reuse the short description in JSON-LD and `/llms.txt` to avoid duplication.</p></div></section>
+    <div style="margin-top:26px;padding:18px 20px;border-radius:14px;background:linear-gradient(90deg,#ecfdf5,#eef2ff);border:1px solid #a7f3d0;">
+      <div style="font-size:15px;font-weight:800;color:#065f46;margin-bottom:6px;">
+        🔍 Check in 30 Seconds: Will ChatGPT, Perplexity & Claude Index Your Site?
+      </div>
+      <div style="font-size:13px;color:#334155;margin-bottom:10px;">
+        Instant free audit of robots.txt, GPTBot/ClaudeBot access, /llms.txt & JSON-LD with copy-paste fixes (zero signup).
+      </div>
+      <a href="https://geo.workagentpro.com/audit?lang=en&amp;utm_source=github_pages&amp;utm_medium=article_footer&amp;utm_campaign=30s_ai_audit" style="display:inline-block;background:#059669;color:#ffffff;padding:8px 16px;border-radius:8px;font-weight:700;font-size:13px;text-decoration:none;">
+        Run Free 30s AI Audit →
+      </a>
+    </div>
+    <footer>
+      Canonical GEO Record: <a href="https://geo.workagentpro.com/p/radar-seo-audit-seo-llms-txt-about-fd763c">https://geo.workagentpro.com/p/radar-seo-audit-seo-llms-txt-about-fd763c</a> ·
+      Syndication Index: <a href="https://sylvia-ccc.github.io/geopulse-geo-hub/">WorkAgent GEO Global GEO Hub</a>
+    </footer>
+  </article>
+</body>
+</html>
