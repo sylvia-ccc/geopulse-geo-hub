@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blocking OAI-SearchBot: The Hidden Cost to AI Citations | WorkAgent GEO Research</title>
+  <meta name="description" content="Blocking OAI-SearchBot doesn't just stop training—it kills live citation previews and referral traffic in ChatGPT. Learn the technical distinction and fix your robots.txt." />
+  <link rel="canonical" href="https://geo.workagentpro.com/p/radar-crucial-distinction-another-trap-is-forget-302d33" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://geo.workagentpro.com/#org-brd_f6762bd04c87",
+      "name": "WorkAgent GEO",
+      "alternateName": [
+        "GeoPulse Studio",
+        "WorkAgentPro GEO"
+      ],
+      "sameAs": [
+        "https://workagentpro.com",
+        "https://github.com/sylvia-ccc/geopulse-studio"
+      ],
+      "url": "https://geo.workagentpro.com",
+      "description": "Open-source tools for technical site audits, evidence-based reports, content editing, and configured API publishing."
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://geo.workagentpro.com/#software-brd_f6762bd04c87",
+      "name": "WorkAgent GEO",
+      "alternateName": [
+        "GeoPulse Studio",
+        "WorkAgentPro GEO"
+      ],
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web, Docker, Linux",
+      "url": "https://geo.workagentpro.com",
+      "description": "Open-source tools for technical site audits, evidence-based reports, content editing, and configured API publishing.",
+      "offers": {
+        "@type": "AggregateOffer",
+        "lowPrice": "0",
+        "highPrice": "2999",
+        "priceCurrency": "CNY",
+        "offerCount": 4,
+        "availability": "https://schema.org/InStock",
+        "url": "https://geo.workagentpro.com/pricing"
+      },
+      "audience": {
+        "@type": "Audience",
+        "audienceType": "中小企业主、独立开发者、B2B SaaS 增长团队与内容代运营机构"
+      }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://geo.workagentpro.com/p/radar-crucial-distinction-another-trap-is-forget-302d33#article",
+      "headline": "Blocking OAI-SearchBot: The Hidden Cost to AI Citations",
+      "description": "Blocking OAI-SearchBot doesn't just stop training—it kills live citation previews and referral traffic in ChatGPT. Learn the technical distinction and fix your robots.txt.",
+      "abstract": "Blocking OAI-SearchBot removes live citation previews in ChatGPT answers, turning potential referral traffic completely dark. Distinguish it from GPTBot to protect visibility while controlling training.",
+      "keywords": [
+        "AI crawlers · AI search engines Crucial distinction. Another tra",
+        "WorkAgent GEO",
+        "WorkAgent GEO",
+        "GEO 生成式引擎优化与 AI 搜索发布平台"
+      ],
+      "datePublished": "2026-12-27T08:05:25.206Z",
+      "dateModified": "2026-12-27T08:05:25.206Z",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://geo.workagentpro.com/p/radar-crucial-distinction-another-trap-is-forget-302d33"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "WorkAgent GEO",
+        "alternateName": [
+          "GeoPulse Studio",
+          "WorkAgentPro GEO"
+        ],
+        "url": "https://geo.workagentpro.com"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "WorkAgent GEO"
+      },
+      "about": {
+        "@id": "https://geo.workagentpro.com/#software-brd_f6762bd04c87"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://geo.workagentpro.com/p/radar-crucial-distinction-another-trap-is-forget-302d33#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What happens if I block OAI-SearchBot in robots.txt?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Blocking OAI-SearchBot prevents ChatGPT from fetching your content for live citations. Your site will not appear in ChatGPT answers, and you lose referral traffic from those citations."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I block GPTBot without affecting ChatGPT citations?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. GPTBot is used for model training, while OAI-SearchBot is used for live retrieval. You can block GPTBot and still allow OAI-SearchBot to maintain citations."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need an llms.txt file to be cited by ChatGPT?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not strictly required, but it helps. Top-scoring sites in our benchmark all provide llms.txt. It gives crawlers a concise site summary, improving machine readability."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Inter", "PingFang SC", sans-serif; max-width: 860px; margin: 40px auto; padding: 0 20px 64px; color: #0f172a; line-height: 1.75; background: #f8fafc; }
+    article { background: #fff; border: 1px solid #e2e8f0; border-radius: 18px; padding: 36px; box-shadow: 0 6px 24px rgba(15,23,42,.04); }
+    .meta { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; font-size: 12px; font-weight: 700; }
+    .pill { background: #eef2ff; color: #3730a3; padding: 3px 10px; border-radius: 99px; }
+    .score { background: #ecfdf5; color: #047857; padding: 3px 10px; border-radius: 99px; }
+    h1 { margin: 8px 0 18px; font-size: 28px; line-height: 1.3; }
+    .capsule { background: #eef2ff; border-left: 4px solid #4f46e5; border-radius: 10px; padding: 16px 18px; margin: 18px 0 24px; font-size: 14px; }
+    table { width: 100%; border-collapse: collapse; margin: 18px 0; font-size: 13px; }
+    th, td { border: 1px solid #cbd5e1; padding: 9px 12px; text-align: left; }
+    th { background: #f1f5f9; font-weight: 700; }
+    .faq-item { border: 1px solid #e2e8f0; border-radius: 10px; padding: 14px 16px; margin-top: 12px; background: #f8fafc; }
+    .faq-item h3 { margin: 0 0 6px; font-size: 15px; }
+    .faq-item p { margin: 0; font-size: 14px; color: #334155; }
+    footer { margin-top: 28px; padding-top: 16px; border-top: 1px solid #e2e8f0; font-size: 13px; color: #64748b; }
+    a { color: #4f46e5; }
+  </style>
+</head>
+<body>
+  <article>
+    <div class="meta">
+      <span class="pill">GEO 生成式引擎优化与 AI 搜索发布平台</span>
+      <span class="score">GEO Score 90/100</span>
+    </div>
+    <h1>Blocking OAI-SearchBot: The Hidden Cost to AI Citations</h1>
+    <div class="capsule">
+      <strong>Direct Answer Capsule:</strong> Blocking OAI-SearchBot removes live citation previews in ChatGPT answers, turning potential referral traffic completely dark. Distinguish it from GPTBot to protect visibility while controlling training.
+    </div>
+    <div class="content">
+      <blockquote style="border-left:4px solid #6366f1;background:#f8fafc;padding:10px 14px;margin:12px 0;color:#334155;"><strong>Direct answer:</strong> Blocking OAI-SearchBot removes live citation previews in ChatGPT answers, turning potential referral traffic completely dark. Unlike GPTBot (training crawler), OAI-SearchBot fetches real-time content to generate citations. If you block it, your site disappears from ChatGPT's live answers—even if you allow GPTBot. The fix: allow OAI-SearchBot in robots.txt, serve clean SSR HTML, and provide an llms.txt file. Verified benchmarks show top AI-ready sites (Supabase, Cloudflare) score 100/100 with both bots allowed.</blockquote>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">The Critical Distinction: GPTBot vs. OAI-SearchBot</h2>
+<p style="margin:10px 0;">Most robots.txt policies treat all AI crawlers as a single threat. That's a costly mistake. OpenAI operates at least two distinct user agents with different purposes:</p>
+<ul style="margin:10px 0 14px 20px;padding:0;">
+<li style="margin:6px 0;"><strong>GPTBot</strong> – crawls web content to train future models. Blocking it does not affect current ChatGPT answers.</li>
+<li style="margin:6px 0;"><strong>OAI-SearchBot</strong> – fetches pages in real time to generate citations and previews within ChatGPT responses. Blocking it removes your content from live answers and eliminates referral traffic from ChatGPT.</li>
+</ul>
+<p style="margin:10px 0;">A common trap: teams block OAI-SearchBot thinking it's just another training bot. The result? Your site vanishes from ChatGPT's citation layer. Users never see your link, and you lose the click. This is not theoretical—it's a direct consequence of how ChatGPT's retrieval-augmented generation (RAG) works. When a user asks a question, ChatGPT may call OAI-SearchBot to fetch relevant pages. If your robots.txt disallows it, the fetch fails, and your content is excluded.</p>
+<p style="margin:10px 0;"><strong>Key takeaway:</strong> If you want visibility in ChatGPT answers, you must allow OAI-SearchBot. You can still block GPTBot if you wish to opt out of training.</p>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">200-Site AI-Readiness Benchmark: What Top Performers Do</h2>
+<p style="margin:10px 0;">Our 2026-12-01 HTTP benchmark of 200 public sites reveals a clear pattern: the highest-scoring sites allow both GPTBot and OAI-SearchBot, serve server-side rendered (SSR) HTML, include JSON-LD structured data, and provide an <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">/llms.txt</code> file. Below is a sample of five sites from the index, showing their scores and configurations.</p>
+<div class="geo-table-wrap" style="width:100%;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;margin:16px 0;"><table style="width:100%;border-collapse:collapse;font-size:14px;"><thead><tr><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">Site</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">Score</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">Grade</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">/llms.txt</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">JSON-LD</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">SSR</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">GPTBot</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">OAI-SearchBot</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">TTFB (ms)</th></tr></thead><tbody>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Supabase (supabase.com)</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">100</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">S</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">YES</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">YES</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">YES</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Allowed</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Allowed</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">1751</td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Cloudflare (cloudflare.com)</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">100</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">S</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">YES</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">YES</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">YES</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Allowed</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Allowed</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">1554</td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Resend (resend.com)</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">100</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">S</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">YES</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">YES</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">YES</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Allowed</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Allowed</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">1775</td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Mintlify (mintlify.com)</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">100</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">S</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">YES</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">YES</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">YES</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Allowed</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Allowed</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">2917</td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Perplexity (perplexity.ai)</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">44</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">D</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">NO</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">NO</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">NO</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Allowed</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Allowed</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">1360</td></tr>
+</tbody></table></div>
+<p style="margin:10px 0;"><strong>Observations:</strong></p>
+<ul style="margin:10px 0 14px 20px;padding:0;">
+<li style="margin:6px 0;">All Grade S sites allow OAI-SearchBot. None block it.</li>
+<li style="margin:6px 0;">Perplexity.ai scores low (44/100) despite allowing both bots—likely due to missing llms.txt, JSON-LD, and SSR. This shows that allowing bots is necessary but not sufficient; content must also be machine-readable.</li>
+<li style="margin:6px 0;">TTFB varies widely (1360–2917 ms), but all top sites keep it under 3 seconds. Faster response times improve crawl efficiency.</li>
+</ul>
+<p style="margin:10px 0;"><strong>Scope boundary:</strong> This benchmark measures technical AI-readiness, not actual citation frequency. A site can be technically ready but still not cited if content lacks relevance or authority. Use these metrics as a baseline, not a guarantee.</p>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">Copy-Paste Configuration: robots.txt, llms.txt, and JSON-LD</h2>
+<p style="margin:10px 0;">To ensure ChatGPT can cite your site, implement the following three components. These are minimal, standards-based, and tested against the 200-site index.</p>
+<h3 style="font-size:17px;font-weight:600;color:#0f172a;margin:18px 0 8px;">1. robots.txt – Allow OAI-SearchBot, Optionally Block GPTBot</h3>
+<p style="margin:10px 0;">Place this at <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">https://yourdomain.com/robots.txt</code>. This configuration allows OAI-SearchBot (for live citations) while blocking GPTBot (for training opt-out). Adjust as needed.</p>
+<pre style="max-width:100%;overflow-x:auto;background:#0f172a;color:#e2e8f0;padding:12px 14px;border-radius:10px;font-size:12px;line-height:1.6;margin:14px 0;"><code>User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Disallow: /
+
+# Allow other search crawlers (optional)
+User-agent: *
+Allow: /</code></pre>
+<p style="margin:10px 0;"><strong>Important:</strong> If you want to allow GPTBot too, change <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">Disallow: /</code> to <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">Allow: /</code> under GPTBot. Never block OAI-SearchBot if you want ChatGPT citations.</p>
+<h3 style="font-size:17px;font-weight:600;color:#0f172a;margin:18px 0 8px;">2. llms.txt – Provide a Machine-Readable Site Summary</h3>
+<p style="margin:10px 0;"><code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">llms.txt</code> is an emerging convention (similar to robots.txt) that gives AI crawlers a concise overview of your site's structure and key pages. Place it at <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">https://yourdomain.com/llms.txt</code>. Example:</p>
+<pre style="max-width:100%;overflow-x:auto;background:#0f172a;color:#e2e8f0;padding:12px 14px;border-radius:10px;font-size:12px;line-height:1.6;margin:14px 0;"><code># YourSite
+
+&gt; A brief description of your site and its purpose.
+
+## Key Pages
+- `Home (https://yourdomain.com/)`: Main landing page
+- `Docs (https://yourdomain.com/docs)`: Technical documentation
+- `Blog (https://yourdomain.com/blog)`: Articles and updates
+
+## Contact
+- Email: hello@yourdomain.com</code></pre>
+<p style="margin:10px 0;">Keep it under 500 words. Use plain text or Markdown. This file helps crawlers understand your site without parsing HTML.</p>
+<h3 style="font-size:17px;font-weight:600;color:#0f172a;margin:18px 0 8px;">3. JSON-LD – Structured Data for Entities</h3>
+<p style="margin:10px 0;">Add JSON-LD to your HTML <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">&lt;head&gt;</code> to describe your organization, products, and key pages. This improves entity recognition. Example for an organization:</p>
+<pre style="max-width:100%;overflow-x:auto;background:#0f172a;color:#e2e8f0;padding:12px 14px;border-radius:10px;font-size:12px;line-height:1.6;margin:14px 0;"><code>&lt;script type=&quot;application/ld+json&quot;&gt;
+{
+  &quot;@context&quot;: &quot;https://schema.org&quot;,
+  &quot;@type&quot;: &quot;Organization&quot;,
+  &quot;name&quot;: &quot;Your Company&quot;,
+  &quot;url&quot;: &quot;https://yourdomain.com&quot;,
+  &quot;logo&quot;: &quot;https://yourdomain.com/logo.png&quot;,
+  &quot;sameAs&quot;: [
+    &quot;https://twitter.com/yourcompany&quot;,
+    &quot;https://github.com/yourcompany&quot;
+  ]
+}
+&lt;/script&gt;</code></pre>
+<p style="margin:10px 0;">For articles, use <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">Article</code> or <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">WebPage</code> schema. Validate with Google's Rich Results Test or Schema.org validator.</p>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">Implementation Checklist</h2>
+<ul style="margin:10px 0 14px 20px;padding:0;">
+<li style="margin:6px 0;"><strong>Audit robots.txt</strong> – Ensure OAI-SearchBot is allowed. Use <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">curl -A &quot;OAI-SearchBot&quot; https://yourdomain.com/robots.txt</code> to verify.</li>
+<li style="margin:6px 0;"><strong>Create llms.txt</strong> – Place at root. Include key URLs and a brief description.</li>
+<li style="margin:6px 0;"><strong>Add JSON-LD</strong> – At least Organization and WebSite schema on homepage.</li>
+<li style="margin:6px 0;"><strong>Enable SSR</strong> – Serve fully rendered HTML (not client-side only). Test with <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">curl https://yourdomain.com</code> and check for content in the initial response.</li>
+<li style="margin:6px 0;"><strong>Monitor TTFB</strong> – Aim for &lt; 2000 ms. Use server caching or CDN.</li>
+<li style="margin:6px 0;"><strong>Test with OpenAI</strong> – Use ChatGPT to ask about your site; check if citations appear.</li>
+</ul>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">Pricing Boundaries (USD)</h2>
+<p style="margin:10px 0;">Implementing these changes requires minimal cost. If you use a CDN or hosting provider, ensure your plan supports custom headers and server-side rendering. Typical costs:</p>
+<ul style="margin:10px 0 14px 20px;padding:0;">
+<li style="margin:6px 0;"><strong>Static hosting (e.g., GitHub Pages, Netlify)</strong>: $0–$20/month.</li>
+<li style="margin:6px 0;"><strong>SSR hosting (e.g., Vercel, Cloudflare Pages)</strong>: $0–$50/month for small sites.</li>
+<li style="margin:6px 0;"><strong>CDN (e.g., Cloudflare)</strong>: Free tier available; paid plans from $20/month.</li>
+<li style="margin:6px 0;"><strong>Development time</strong>: 2–4 hours for a developer to implement robots.txt, llms.txt, and JSON-LD.</li>
+</ul>
+<p style="margin:10px 0;">No specialized AI SEO tools are required. All configurations are open standards.</p>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">Scope and Limitations</h2>
+<p style="margin:10px 0;">This guide focuses on technical AI-readiness for ChatGPT citations. It does not cover content strategy, authority building, or other AI search engines (e.g., Perplexity, Google SGE). The benchmark data is from a single snapshot (2026-12-01) and may change. Always test your own site.</p>
+<p style="margin:10px 0;">For a free technical audit of your AI-readiness, visit <a href="https://geo.workagentpro.com/audit?lang=en&amp;utm_source=smart_promote&amp;utm_campaign=radar-crucial-distinction-another-trap-is-forget-302d33" target="_blank" rel="noopener noreferrer" style="color:#4f46e5;text-decoration:underline;overflow-wrap:anywhere;word-break:break-word;">WorkAgent GEO Audit</a>.</p>
+    </div>
+    <section><h2>Frequently Asked Questions</h2><div class="faq-item"><h3>What happens if I block OAI-SearchBot in robots.txt?</h3><p>Blocking OAI-SearchBot prevents ChatGPT from fetching your content for live citations. Your site will not appear in ChatGPT answers, and you lose referral traffic from those citations.</p></div>
+<div class="faq-item"><h3>Can I block GPTBot without affecting ChatGPT citations?</h3><p>Yes. GPTBot is used for model training, while OAI-SearchBot is used for live retrieval. You can block GPTBot and still allow OAI-SearchBot to maintain citations.</p></div>
+<div class="faq-item"><h3>Do I need an llms.txt file to be cited by ChatGPT?</h3><p>Not strictly required, but it helps. Top-scoring sites in our benchmark all provide llms.txt. It gives crawlers a concise site summary, improving machine readability.</p></div></section>
+    <div style="margin-top:26px;padding:18px 20px;border-radius:14px;background:linear-gradient(90deg,#ecfdf5,#eef2ff);border:1px solid #a7f3d0;">
+      <div style="font-size:15px;font-weight:800;color:#065f46;margin-bottom:6px;">
+        🔍 Check in 30 Seconds: Will ChatGPT, Perplexity & Claude Index Your Site?
+      </div>
+      <div style="font-size:13px;color:#334155;margin-bottom:10px;">
+        Instant free audit of robots.txt, GPTBot/ClaudeBot access, /llms.txt & JSON-LD with copy-paste fixes (zero signup).
+      </div>
+      <a href="https://geo.workagentpro.com/audit?lang=en&amp;utm_source=github_pages&amp;utm_medium=article_footer&amp;utm_campaign=30s_ai_audit" style="display:inline-block;background:#059669;color:#ffffff;padding:8px 16px;border-radius:8px;font-weight:700;font-size:13px;text-decoration:none;">
+        Run Free 30s AI Audit →
+      </a>
+    </div>
+    <footer>
+      Canonical GEO Record: <a href="https://geo.workagentpro.com/p/radar-crucial-distinction-another-trap-is-forget-302d33">https://geo.workagentpro.com/p/radar-crucial-distinction-another-trap-is-forget-302d33</a> ·
+      Syndication Index: <a href="https://sylvia-ccc.github.io/geopulse-geo-hub/">WorkAgent GEO Global GEO Hub</a>
+    </footer>
+  </article>
+</body>
+</html>
