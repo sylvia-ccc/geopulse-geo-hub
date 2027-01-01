@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>llms.txt Reality Check: Read Your Own Server Logs (2026) | WorkAgent GEO Research</title>
+  <meta name="description" content="Stop debating whether AI crawlers read llms.txt. Search a month of access logs for /llms.txt, filter bots and self-visits, and see which user agents actually requested it." />
+  <link rel="canonical" href="https://geo.workagentpro.com/p/radar-for-anyone-stuck-between-the-two-claims-yo-f58e1b" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://geo.workagentpro.com/#org-brd_f6762bd04c87",
+      "name": "WorkAgent GEO",
+      "alternateName": [
+        "GeoPulse Studio",
+        "WorkAgentPro GEO"
+      ],
+      "sameAs": [
+        "https://workagentpro.com",
+        "https://github.com/sylvia-ccc/geopulse-studio"
+      ],
+      "url": "https://geo.workagentpro.com",
+      "description": "Open-source tools for technical site audits, evidence-based reports, content editing, and configured API publishing."
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://geo.workagentpro.com/#software-brd_f6762bd04c87",
+      "name": "WorkAgent GEO",
+      "alternateName": [
+        "GeoPulse Studio",
+        "WorkAgentPro GEO"
+      ],
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web, Docker, Linux",
+      "url": "https://geo.workagentpro.com",
+      "description": "Open-source tools for technical site audits, evidence-based reports, content editing, and configured API publishing.",
+      "offers": {
+        "@type": "AggregateOffer",
+        "lowPrice": "0",
+        "highPrice": "2999",
+        "priceCurrency": "CNY",
+        "offerCount": 4,
+        "availability": "https://schema.org/InStock",
+        "url": "https://geo.workagentpro.com/pricing"
+      },
+      "audience": {
+        "@type": "Audience",
+        "audienceType": "中小企业主、独立开发者、B2B SaaS 增长团队与内容代运营机构"
+      }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://geo.workagentpro.com/p/radar-for-anyone-stuck-between-the-two-claims-yo-f58e1b#article",
+      "headline": "llms.txt Reality Check: Read Your Own Server Logs (2026)",
+      "description": "Stop debating whether AI crawlers read llms.txt. Search a month of access logs for /llms.txt, filter bots and self-visits, and see which user agents actually requested it.",
+      "abstract": "Your own access logs settle the llms.txt debate: grep a month of requests for /llms.txt, exclude SEO checkers and your own IPs, then inspect user agents. In a 200-site benchmark, only 4 of 5 top sites served llms.txt—yet all allowed GPTBot and OAI-SearchBot.",
+      "keywords": [
+        "llms.txt · Active question For anyone stuck between the two",
+        "WorkAgent GEO",
+        "WorkAgent GEO",
+        "GEO 生成式引擎优化与 AI 搜索发布平台"
+      ],
+      "datePublished": "2027-01-01T00:06:22.078Z",
+      "dateModified": "2027-01-01T00:06:22.079Z",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://geo.workagentpro.com/p/radar-for-anyone-stuck-between-the-two-claims-yo-f58e1b"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "WorkAgent GEO",
+        "alternateName": [
+          "GeoPulse Studio",
+          "WorkAgentPro GEO"
+        ],
+        "url": "https://geo.workagentpro.com"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "WorkAgent GEO"
+      },
+      "about": {
+        "@id": "https://geo.workagentpro.com/#software-brd_f6762bd04c87"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://geo.workagentpro.com/p/radar-for-anyone-stuck-between-the-two-claims-yo-f58e1b#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How many days of access logs do I need to settle the llms.txt question?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Thirty days is the practical minimum. It captures weekly crawler cycles and gives enough volume to distinguish real agent requests from one-off probes. Filter SEO checkers and your own IPs before counting."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does serving /llms.txt guarantee that AI crawlers will read it?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. A 200 status only confirms the file was served. The 2026-12-01 benchmark shows four of five highlighted sites served /llms.txt, but consumption must be verified in server logs by user agent and status code."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should I block GPTBot or OAI-SearchBot if I do not want AI training?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Decide per user agent in robots.txt. You can allow search and answer agents while disallowing training crawlers. The benchmark sites all allowed GPTBot and OAI-SearchBot, but that is a policy choice, not a technical requirement."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Inter", "PingFang SC", sans-serif; max-width: 860px; margin: 40px auto; padding: 0 20px 64px; color: #0f172a; line-height: 1.75; background: #f8fafc; }
+    article { background: #fff; border: 1px solid #e2e8f0; border-radius: 18px; padding: 36px; box-shadow: 0 6px 24px rgba(15,23,42,.04); }
+    .meta { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; font-size: 12px; font-weight: 700; }
+    .pill { background: #eef2ff; color: #3730a3; padding: 3px 10px; border-radius: 99px; }
+    .score { background: #ecfdf5; color: #047857; padding: 3px 10px; border-radius: 99px; }
+    h1 { margin: 8px 0 18px; font-size: 28px; line-height: 1.3; }
+    .capsule { background: #eef2ff; border-left: 4px solid #4f46e5; border-radius: 10px; padding: 16px 18px; margin: 18px 0 24px; font-size: 14px; }
+    table { width: 100%; border-collapse: collapse; margin: 18px 0; font-size: 13px; }
+    th, td { border: 1px solid #cbd5e1; padding: 9px 12px; text-align: left; }
+    th { background: #f1f5f9; font-weight: 700; }
+    .faq-item { border: 1px solid #e2e8f0; border-radius: 10px; padding: 14px 16px; margin-top: 12px; background: #f8fafc; }
+    .faq-item h3 { margin: 0 0 6px; font-size: 15px; }
+    .faq-item p { margin: 0; font-size: 14px; color: #334155; }
+    footer { margin-top: 28px; padding-top: 16px; border-top: 1px solid #e2e8f0; font-size: 13px; color: #64748b; }
+    a { color: #4f46e5; }
+  </style>
+</head>
+<body>
+  <article>
+    <div class="meta">
+      <span class="pill">GEO 生成式引擎优化与 AI 搜索发布平台</span>
+      <span class="score">GEO Score 89/100</span>
+    </div>
+    <h1>llms.txt Reality Check: Read Your Own Server Logs (2026)</h1>
+    <div class="capsule">
+      <strong>Direct Answer Capsule:</strong> Your own access logs settle the llms.txt debate: grep a month of requests for /llms.txt, exclude SEO checkers and your own IPs, then inspect user agents. In a 200-site benchmark, only 4 of 5 top sites served llms.txt—yet all allowed GPTBot and OAI-SearchBot.
+    </div>
+    <div class="content">
+      <blockquote style="border-left:4px solid #6366f1;background:#f8fafc;padding:10px 14px;margin:12px 0;color:#334155;"><strong>Direct answer:</strong> For anyone stuck between the two claims, your own server can show whether anyone reads the file: search a month of access logs for <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">/llms.txt</code>, filter out SEO checkers and your own visits, and inspect which user agents asked. In the 2026-12-01 200-site AI-Readiness Index, only 4 of the 5 highlighted sites served <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">/llms.txt</code> (Supabase, Cloudflare, Resend, Mintlify), while Perplexity did not—yet all five allowed GPTBot and OAI-SearchBot. The log file, not the debate, is the source of truth.</blockquote>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">Why the llms.txt argument is unresolvable without server evidence</h2>
+<p style="margin:10px 0;">The debate splits into two camps: one says <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">/llms.txt</code> is a useful machine-readable map that AI crawlers and agents will increasingly honor; the other says it is a speculative convention with no guaranteed consumer. Both claims are unfalsifiable from the outside. The only falsifiable evidence sits in your web server's access logs.</p>
+<p style="margin:10px 0;">A 2026-12-01 benchmark of 200 public sites (the AI-Readiness Index) illustrates the gap between configuration and consumption. Four of the five highlighted sites scored 100/100 (Grade S) with <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">/llms.txt</code>, JSON-LD, SSR, and both GPTBot and OAI-SearchBot allowed: Supabase (TTFB 1751 ms), Cloudflare (1554 ms), Resend (1775 ms), and Mintlify (2917 ms). Perplexity scored 44/100 (Grade D) with no <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">/llms.txt</code>, no JSON-LD, no SSR, but still allowed GPTBot and OAI-SearchBot (TTFB 1360 ms). Configuration alone does not prove that any agent fetched the file. Server logs do.</p>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">The 30-day log audit: a copy-paste playbook</h2>
+<p style="margin:10px 0;">This procedure works on nginx, Apache, Caddy, or any reverse proxy that writes combined access logs. Run it on a copy of the logs, not production, and keep the output local.</p>
+<h3 style="font-size:17px;font-weight:600;color:#0f172a;margin:18px 0 8px;">Step 1 — Extract every request for /llms.txt</h3>
+<pre style="max-width:100%;overflow-x:auto;background:#0f172a;color:#e2e8f0;padding:12px 14px;border-radius:10px;font-size:12px;line-height:1.6;margin:14px 0;"><code># nginx/Apache combined format; adjust path and date range
+zgrep -h 'GET /llms.txt' /var/log/nginx/access.log* \
+  | awk '$4 &gt;= &quot;`01/Dec/2026:00:00:00&quot; &amp;&amp; $4 &lt;= &quot;[31/Dec/2026:23:59:59&quot;' \
+  &gt; /tmp/llms_requests.log
+wc -l /tmp/llms_requests.log</code></pre>
+<p style="margin:10px 0;">If the file is served from a CDN or edge worker, export edge logs for the same window and merge them. Count unique IPs and unique user agents before drawing conclusions.</p>
+<h3 style="font-size:17px;font-weight:600;color:#0f172a;margin:18px 0 8px;">Step 2 — Exclude SEO checkers and your own visits</h3>
+<pre style="max-width:100%;overflow-x:auto;background:#0f172a;color:#e2e8f0;padding:12px 14px;border-radius:10px;font-size:12px;line-height:1.6;margin:14px 0;"><code># Remove common SEO/monitoring bots and your office/VPN ranges
+rg -v -i 'ahrefs|semrush|screamingfrog|sitebulb|botify|deepcrawl|googlebot|bingbot|yandex|baidu|petalbot|mj12|dotbot' \
+  /tmp/llms_requests.log \
+  | rg -v '203\.0\.113\.|198\.51\.100\.' \
+  &gt; /tmp/llms_human_or_ai.log</code></pre>
+<p style="margin:10px 0;">Replace the example IP ranges with your own egress IPs. Keep a separate count of excluded rows so you can report the filter ratio. A file requested only by SEO crawlers is not evidence of AI consumption.</p>
+<h3 style="font-size:17px;font-weight:600;color:#0f172a;margin:18px 0 8px;">Step 3 — Inspect user agents and status codes</h3>
+<pre style="max-width:100%;overflow-x:auto;background:#0f172a;color:#e2e8f0;padding:12px 14px;border-radius:10px;font-size:12px;line-height:1.6;margin:14px 0;"><code>awk -F'&quot;' '{print $6}' /tmp/llms_human_or_ai.log | sort | uniq -c | sort -nr | head -30
+awk '{print $9}' /tmp/llms_human_or_ai.log | sort | uniq -c</code></pre>
+<p style="margin:10px 0;">Look for known AI agents (GPTBot, OAI-SearchBot, ChatGPT-User, ClaudeBot, PerplexityBot, Google-Extended) and for generic HTTP clients (<code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">curl</code>, <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">python-requests</code>, <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">Go-http-client</code>). A 200 status means the file was served; a 404 means the agent probed and found nothing. Both are signal.</p>
+<h3 style="font-size:17px;font-weight:600;color:#0f172a;margin:18px 0 8px;">Step 4 — Normalize and decide</h3>
+<p style="margin:10px 0;">Group by user agent family, count requests per week, and compare against total HTML page requests from the same agents. If <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">/llms.txt</code> requests are zero after 30 days, the file is not being consumed by the agents you care about—regardless of what any checklist says. If requests appear but status is 404, publish the file. If requests appear and status is 200, keep it and monitor monthly.</p>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">What the 200-site benchmark actually shows</h2>
+<p style="margin:10px 0;">The 2026-12-01 index measured five public signals per site: <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">/llms.txt</code> presence, JSON-LD, server-side rendering, GPTBot permission, and OAI-SearchBot permission. The highlighted five sites show that high scores are achievable without universal adoption:</p>
+<div class="geo-table-wrap" style="width:100%;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;margin:16px 0;"><table style="width:100%;border-collapse:collapse;font-size:14px;"><thead><tr><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">Site</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">Score</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">Grade</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">/llms.txt</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">JSON-LD</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">SSR</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">GPTBot</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">OAI-SearchBot</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">TTFB</th></tr></thead><tbody>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Supabase</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">100</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">S</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">YES</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">YES</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">YES</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Allowed</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Allowed</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">1751 ms</td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Cloudflare</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">100</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">S</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">YES</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">YES</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">YES</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Allowed</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Allowed</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">1554 ms</td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Resend</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">100</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">S</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">YES</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">YES</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">YES</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Allowed</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Allowed</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">1775 ms</td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Mintlify</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">100</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">S</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">YES</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">YES</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">YES</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Allowed</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Allowed</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">2917 ms</td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Perplexity</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">44</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">D</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">NO</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">NO</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">NO</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Allowed</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Allowed</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">1360 ms</td></tr>
+</tbody></table></div>
+<p style="margin:10px 0;">Two engineering takeaways: first, <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">/llms.txt</code> is not required to allow AI crawlers—Perplexity allows both GPTBot and OAI-SearchBot without it. Second, TTFB is not a proxy for AI readiness: Mintlify scored 100 with the slowest TTFB in the set (2917 ms), while Perplexity had the fastest (1360 ms) and the lowest score. Score composition matters more than a single latency number.</p>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">Copy-paste configuration: robots.txt, llms.txt, and JSON-LD</h2>
+<p style="margin:10px 0;">If your log audit shows AI agents probing or you want to make intent explicit, use these minimal, standards-based snippets. They do not guarantee ranking or citation; they declare access and structure.</p>
+<h3 style="font-size:17px;font-weight:600;color:#0f172a;margin:18px 0 8px;">robots.txt</h3>
+<pre style="max-width:100%;overflow-x:auto;background:#0f172a;color:#e2e8f0;padding:12px 14px;border-radius:10px;font-size:12px;line-height:1.6;margin:14px 0;"><code>User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+Sitemap: https://example.com/sitemap.xml</code></pre>
+<p style="margin:10px 0;">Only allow agents you have decided to permit. If you block training crawlers but allow search/answer agents, separate the user agents explicitly.</p>
+<h3 style="font-size:17px;font-weight:600;color:#0f172a;margin:18px 0 8px;">llms.txt</h3>
+<pre style="max-width:100%;overflow-x:auto;background:#0f172a;color:#e2e8f0;padding:12px 14px;border-radius:10px;font-size:12px;line-height:1.6;margin:14px 0;"><code># Example.com
+
+&gt; Example.com provides API documentation and engineering guides for SaaS teams.
+
+## Docs
+- [Quickstart`: Install and authenticate.
+- `API Reference (https://example.com/docs/api)`: Endpoints and schemas.
+
+## Guides
+- `Log Auditing (https://example.com/guides/log-audit)`: How to inspect access logs for AI agents.
+
+## Optional
+- `Status (https://status.example.com)`: Uptime and incident history.</code></pre>
+<p style="margin:10px 0;">Keep it short, link to canonical pages, and avoid marketing copy. The file is a map, not a landing page.</p>
+<h3 style="font-size:17px;font-weight:600;color:#0f172a;margin:18px 0 8px;">JSON-LD</h3>
+<pre style="max-width:100%;overflow-x:auto;background:#0f172a;color:#e2e8f0;padding:12px 14px;border-radius:10px;font-size:12px;line-height:1.6;margin:14px 0;"><code>&lt;script type=&quot;application/ld+json&quot;&gt;
+{
+  &quot;@context&quot;: &quot;https://schema.org&quot;,
+  &quot;@type&quot;: &quot;WebSite&quot;,
+  &quot;name&quot;: &quot;Example.com&quot;,
+  &quot;url&quot;: &quot;https://example.com&quot;,
+  &quot;description&quot;: &quot;API documentation and engineering guides for SaaS teams.&quot;,
+  &quot;potentialAction&quot;: {
+    &quot;@type&quot;: &quot;SearchAction&quot;,
+    &quot;target&quot;: &quot;https://example.com/search?q={search_term_string}&quot;,
+    &quot;query-input&quot;: &quot;required name=search_term_string&quot;
+  }
+}
+&lt;/script&gt;</code></pre>
+<p style="margin:10px 0;">Validate with Schema.org's validator and confirm the JSON-LD is present in server-rendered HTML, not injected only after client-side hydration.</p>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">Scope boundaries and honest limits</h2>
+<p style="margin:10px 0;">This playbook measures requests, not influence. A 200 response to <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">/llms.txt</code> proves an agent fetched the file; it does not prove the agent used it to answer a query or cite your site. Conversely, zero requests in 30 days does not prove the file will never be used—new agents appear and crawler behavior changes. Treat the log audit as a recurring measurement, not a one-time verdict.</p>
+<p style="margin:10px 0;">Also note that user-agent strings are self-reported and can be spoofed. Cross-check suspicious agents against published IP ranges where available, and keep a baseline of normal crawler traffic. Finally, the 200-site index is a point-in-time benchmark (2026-12-01), not a guarantee of how any specific platform will behave in 2027.</p>
+<p style="margin:10px 0;">If you want a baseline before running your own log audit, you can check your site's public AI-readiness signals with the free WorkAgent GEO audit tool: https://geo.workagentpro.com/audit?lang=en&amp;utm_source=smart_promote&amp;utm_campaign=radar-for-anyone-stuck-between-the-two-claims-yo-f58e1b</p>
+    </div>
+    <section><h2>Frequently Asked Questions</h2><div class="faq-item"><h3>How many days of access logs do I need to settle the llms.txt question?</h3><p>Thirty days is the practical minimum. It captures weekly crawler cycles and gives enough volume to distinguish real agent requests from one-off probes. Filter SEO checkers and your own IPs before counting.</p></div>
+<div class="faq-item"><h3>Does serving /llms.txt guarantee that AI crawlers will read it?</h3><p>No. A 200 status only confirms the file was served. The 2026-12-01 benchmark shows four of five highlighted sites served /llms.txt, but consumption must be verified in server logs by user agent and status code.</p></div>
+<div class="faq-item"><h3>Should I block GPTBot or OAI-SearchBot if I do not want AI training?</h3><p>Decide per user agent in robots.txt. You can allow search and answer agents while disallowing training crawlers. The benchmark sites all allowed GPTBot and OAI-SearchBot, but that is a policy choice, not a technical requirement.</p></div></section>
+    <div style="margin-top:26px;padding:18px 20px;border-radius:14px;background:linear-gradient(90deg,#ecfdf5,#eef2ff);border:1px solid #a7f3d0;">
+      <div style="font-size:15px;font-weight:800;color:#065f46;margin-bottom:6px;">
+        🔍 Check in 30 Seconds: Will ChatGPT, Perplexity & Claude Index Your Site?
+      </div>
+      <div style="font-size:13px;color:#334155;margin-bottom:10px;">
+        Instant free audit of robots.txt, GPTBot/ClaudeBot access, /llms.txt & JSON-LD with copy-paste fixes (zero signup).
+      </div>
+      <a href="https://geo.workagentpro.com/audit?lang=en&amp;utm_source=github_pages&amp;utm_medium=article_footer&amp;utm_campaign=30s_ai_audit" style="display:inline-block;background:#059669;color:#ffffff;padding:8px 16px;border-radius:8px;font-weight:700;font-size:13px;text-decoration:none;">
+        Run Free 30s AI Audit →
+      </a>
+    </div>
+    <footer>
+      Canonical GEO Record: <a href="https://geo.workagentpro.com/p/radar-for-anyone-stuck-between-the-two-claims-yo-f58e1b">https://geo.workagentpro.com/p/radar-for-anyone-stuck-between-the-two-claims-yo-f58e1b</a> ·
+      Syndication Index: <a href="https://sylvia-ccc.github.io/geopulse-geo-hub/">WorkAgent GEO Global GEO Hub</a>
+    </footer>
+  </article>
+</body>
+</html>
