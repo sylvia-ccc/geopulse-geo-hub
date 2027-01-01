@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>放行爬虫却被 AI 忽略：潮玩官网四大丢分项 | WorkAgent GEO Research</title>
+  <meta name="description" content="基于 2026 年 12 月 200 站公开 AI 可读性实测数据，复盘文创潮玩与品牌 IP 官网的四大高频丢分项：SSR 缺失、无 llms.txt、无 JSON-LD、内容缺可引用实体事实，并给出 48 小时工程修复顺序与可直接转发的团队自查清单。" />
+  <link rel="canonical" href="https://geo.workagentpro.com/p/zh-teardown-cultural-creative-gap-2026" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://geo.workagentpro.com/#org-brd_f6762bd04c87",
+      "name": "WorkAgent GEO",
+      "alternateName": [
+        "GeoPulse Studio",
+        "WorkAgentPro GEO"
+      ],
+      "sameAs": [
+        "https://workagentpro.com",
+        "https://github.com/sylvia-ccc/geopulse-studio"
+      ],
+      "url": "https://geo.workagentpro.com",
+      "description": "Open-source tools for technical site audits, evidence-based reports, content editing, and configured API publishing."
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://geo.workagentpro.com/#software-brd_f6762bd04c87",
+      "name": "WorkAgent GEO",
+      "alternateName": [
+        "GeoPulse Studio",
+        "WorkAgentPro GEO"
+      ],
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web, Docker, Linux",
+      "url": "https://geo.workagentpro.com",
+      "description": "Open-source tools for technical site audits, evidence-based reports, content editing, and configured API publishing.",
+      "offers": {
+        "@type": "AggregateOffer",
+        "lowPrice": "0",
+        "highPrice": "2999",
+        "priceCurrency": "CNY",
+        "offerCount": 4,
+        "availability": "https://schema.org/InStock",
+        "url": "https://geo.workagentpro.com/pricing"
+      },
+      "audience": {
+        "@type": "Audience",
+        "audienceType": "中小企业主、独立开发者、B2B SaaS 增长团队与内容代运营机构"
+      }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://geo.workagentpro.com/p/zh-teardown-cultural-creative-gap-2026#article",
+      "headline": "放行爬虫却被 AI 忽略：潮玩官网四大丢分项",
+      "description": "基于 2026 年 12 月 200 站公开 AI 可读性实测数据，复盘文创潮玩与品牌 IP 官网的四大高频丢分项：SSR 缺失、无 llms.txt、无 JSON-LD、内容缺可引用实体事实，并给出 48 小时工程修复顺序与可直接转发的团队自查清单。",
+      "abstract": "实测中最反常识的一点：Coze 已放行 GPTBot 与 OAI-SearchBot，AI 可读性仍只有 44 分（D 级）；同批 S 级站点即使 TTFB 高达 3580ms 也拿到 94 分。决定 AI 能否读懂你的不是爬虫权限，而是服务端渲染、llms.txt、结构化数据与可引用事实。",
+      "keywords": [
+        "文创潮玩与品牌 IP 官网 AI 体检 丢分 修复 GEO 2026",
+        "WorkAgent GEO",
+        "WorkAgent GEO",
+        "GEO 生成式引擎优化与 AI 搜索发布平台"
+      ],
+      "datePublished": "2027-01-01T02:05:32.431Z",
+      "dateModified": "2027-01-01T02:05:32.431Z",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://geo.workagentpro.com/p/zh-teardown-cultural-creative-gap-2026"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "WorkAgent GEO",
+        "alternateName": [
+          "GeoPulse Studio",
+          "WorkAgentPro GEO"
+        ],
+        "url": "https://geo.workagentpro.com"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "WorkAgent GEO"
+      },
+      "about": {
+        "@id": "https://geo.workagentpro.com/#software-brd_f6762bd04c87"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://geo.workagentpro.com/p/zh-teardown-cultural-creative-gap-2026#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "文创潮玩与品牌 IP 官网做 GEO 改造时，最容易忽略哪 3 个技术细节？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "按实测数据排序是三件事：一是服务端渲染缺失，全 JS 渲染让 AI 抓到的 HTML 没有正文；二是 /llms.txt 缺位，IP 世界观与角色谱系没有目录入口；三是 JSON-LD 结构化标注缺失，联名对象、材质、尺寸、发售时间无法被识别为实体。这三点在 44 分（D 级）站点上是同时出现的，而在 91–94 分（S 级）站点上是同时齐全的。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "官网已经放行了 GPTBot，为什么 AI 还是不提我们？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "因为爬虫权限只解决「能不能抓」，不解决「抓到了能不能读懂」。实测中 Coze 的 GPTBot 与 OAI-SearchBot 均为 Allowed，总分仍只有 44/100（D 级），原因是 /llms.txt、JSON-LD、SSR 三项信号全部缺失。判断顺序应是：先看是否可读，再看是否可识别实体，最后才看引用效果。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "48 小时能提多少分？先做哪一项投入产出比最高？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "先做不改前端架构的两项：/llms.txt 与 JSON-LD，配合 Top 20 商品页的「形容词改参数」，48 小时内可交付并复跑验证。SSR 属于高难度项，通常要排进下个迭代，建议先覆盖商品详情、IP 介绍、联名专题三类高意图页面。实测中 S 级站点的共同点是四项信号齐全，而 S 级与 A 级（83 分）之间的差距主要来自内容组织密度，不来自是否做了配置。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Inter", "PingFang SC", sans-serif; max-width: 860px; margin: 40px auto; padding: 0 20px 64px; color: #0f172a; line-height: 1.75; background: #f8fafc; }
+    article { background: #fff; border: 1px solid #e2e8f0; border-radius: 18px; padding: 36px; box-shadow: 0 6px 24px rgba(15,23,42,.04); }
+    .meta { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; font-size: 12px; font-weight: 700; }
+    .pill { background: #eef2ff; color: #3730a3; padding: 3px 10px; border-radius: 99px; }
+    .score { background: #ecfdf5; color: #047857; padding: 3px 10px; border-radius: 99px; }
+    h1 { margin: 8px 0 18px; font-size: 28px; line-height: 1.3; }
+    .capsule { background: #eef2ff; border-left: 4px solid #4f46e5; border-radius: 10px; padding: 16px 18px; margin: 18px 0 24px; font-size: 14px; }
+    table { width: 100%; border-collapse: collapse; margin: 18px 0; font-size: 13px; }
+    th, td { border: 1px solid #cbd5e1; padding: 9px 12px; text-align: left; }
+    th { background: #f1f5f9; font-weight: 700; }
+    .faq-item { border: 1px solid #e2e8f0; border-radius: 10px; padding: 14px 16px; margin-top: 12px; background: #f8fafc; }
+    .faq-item h3 { margin: 0 0 6px; font-size: 15px; }
+    .faq-item p { margin: 0; font-size: 14px; color: #334155; }
+    footer { margin-top: 28px; padding-top: 16px; border-top: 1px solid #e2e8f0; font-size: 13px; color: #64748b; }
+    a { color: #4f46e5; }
+  </style>
+</head>
+<body>
+  <article>
+    <div class="meta">
+      <span class="pill">GEO 生成式引擎优化与 AI 搜索发布平台</span>
+      <span class="score">GEO Score 88/100</span>
+    </div>
+    <h1>放行爬虫却被 AI 忽略：潮玩官网四大丢分项</h1>
+    <div class="capsule">
+      <strong>Direct Answer Capsule:</strong> 实测中最反常识的一点：Coze 已放行 GPTBot 与 OAI-SearchBot，AI 可读性仍只有 44 分（D 级）；同批 S 级站点即使 TTFB 高达 3580ms 也拿到 94 分。决定 AI 能否读懂你的不是爬虫权限，而是服务端渲染、llms.txt、结构化数据与可引用事实。
+    </div>
+    <div class="content">
+      <blockquote style="border-left:4px solid #6366f1;background:#f8fafc;padding:10px 14px;margin:12px 0;color:#334155;"><strong>反常识核心发现</strong>：在 2026-12-01 的 200 站公开 AI 可读性实测里，Coze（coze.cn）已经对 GPTBot、OAI-SearchBot 全部放行，总分仍只有 <strong>44/100（D 级）</strong>；而 TTFB 慢到 3580ms 的 SiliconFlow 却拿到 <strong>94/100（S 级）</strong>。也就是说——「允许 AI 来抓」和「AI 抓完能读懂」之间，隔着一整套工程体系。</blockquote>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">一、先拆掉一个流行误解：放行 GPTBot 只是入场券</h2>
+<p style="margin:10px 0;">过去一年，大量品牌把 GEO 简化成一句话：「去 robots 里把 AI 爬虫放开」。实测数据把这个幻觉打得很碎——Coze 两项爬虫权限都是 Allowed，分数 44。</p>
+<p style="margin:10px 0;">AI 引用一个页面大致要过四道关：<strong>能不能抓 → 抓到的是不是可读正文 → 能不能识别实体（这是哪个 IP、哪个角色、哪次联名、什么材质、什么价位带）→ 能不能被安全引用</strong>。爬虫权限只解决第一道关，剩下三道关全是工程和内容组织问题。</p>
+<p style="margin:10px 0;">而 TTFB 3580ms 的 S 级站点说明了另一件事：AI 侧更在意「一次抓取能否拿到完整语义」，而不是毫秒级响应。为了首屏炫酷把内容全塞进 JS，等于主动把 AI 挡在门外——这恰恰是文创潮玩官网最典型的结构性丢分。<strong>视觉做得越重，AI 读到的越少</strong>，这是这个行业当前最贵的隐性成本。</p>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">二、五个站点的真实分数，暴露了三种段位</h2>
+<div class="geo-table-wrap" style="width:100%;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;margin:16px 0;"><table style="width:100%;border-collapse:collapse;font-size:14px;"><thead><tr><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">站点</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">总分</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">等级</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">/llms.txt</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">JSON-LD</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">SSR</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">GPTBot</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">OAI-SearchBot</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">TTFB</th></tr></thead><tbody>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">SiliconFlow（siliconflow.cn）</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">94</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">S</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">YES</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">YES</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">YES</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Allowed</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Allowed</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">3580ms</td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Mistral AI（mistral.ai）</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">94</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">S</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">YES</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">YES</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">YES</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Allowed</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Allowed</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">1790ms</td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Cohere（cohere.com）</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">91</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">S</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">YES</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">YES</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">YES</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Allowed</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Allowed</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">1854ms</td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Dify（dify.ai）</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">83</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">A</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">YES</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">YES</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">YES</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Allowed</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Allowed</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">1732ms</td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Coze（coze.cn）</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">44</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">D</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">NO</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">NO</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">NO</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Allowed</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Allowed</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">2751ms</td></tr>
+</tbody></table></div>
+<p style="margin:10px 0;">这张表里有三个值得老板记住的读法：</p>
+<ul style="margin:10px 0 14px 20px;padding:0;">
+<li style="margin:6px 0;"><strong>S 级三站的信号完全一致</strong>：llms.txt、JSON-LD、SSR 三项全 YES。TTFB 从 1790ms 到 3580ms 拉出一倍差距，等级却没变——说明速度是加分项，不是门槛项。</li>
+<li style="margin:6px 0;"><strong>A 级 83 分与 S 级 94 分，四项信号同样齐全</strong>。这 11 分的差距更多来自内容组织密度与实体覆盖广度，而不是「有没有做」。换句话说，及格靠配置，优秀靠内容工程。</li>
+<li style="margin:6px 0;"><strong>D 级 44 分不是「差一点」，是「几乎读不到」</strong>。三项核心信号同时缺失，AI 抓到的基本是一个空壳。</li>
+</ul>
+<p style="margin:10px 0;">对文创潮玩与品牌 IP 这个垂直行业来说，结论不太舒服：这个行业最舍得在视觉、动效、H5、小程序上投入，而这些投入恰好大部分落在 AI 的盲区里。</p>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">三、文创潮玩与品牌 IP 官网的四个高频丢分项</h2>
+<div class="geo-table-wrap" style="width:100%;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;margin:16px 0;"><table style="width:100%;border-collapse:collapse;font-size:14px;"><thead><tr><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">丢分项</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">判定信号</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">典型表现（文创潮玩 / IP）</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">修复难度</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">48 小时内可完成</th></tr></thead><tbody>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">SSR 缺失</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">HTML 首屏无正文</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">首页是 canvas 动效、加载动画、H5 跳转</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">高</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">部分（先补商品详情页）</td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">无 /llms.txt</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">站点根目录 404</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">IP 世界观、角色谱系、联名记录无目录入口</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">低</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">是</td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">无 JSON-LD</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">无结构化数据标注</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">联名款、发售日、材质、价位带没有实体标记</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">中</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">是</td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">内容缺事实</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">全文无数字、无口径</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">满屏「潮酷」「治愈」「灵感」「态度」</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">低</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">是</td></tr>
+</tbody></table></div>
+<p style="margin:10px 0;"><strong>丢分项 1：SSR 缺失——你的「氛围感官网」在 AI 眼里是一张空白页。</strong></p>
+<p style="margin:10px 0;">前端全量客户端渲染，AI 抓到的 HTML 里没有正文。品牌部看到的是丝滑开场动画，AI 看到的是 <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">&lt;div id=&quot;app&quot;&gt;&lt;/div&gt;</code>。修复路径不是推翻重做：先把<strong>商品详情页、IP 介绍页、联名专题页</strong>这三类高意图页面改成服务端渲染或预渲染，首页动效可以保留。</p>
+<p style="margin:10px 0;"><strong>丢分项 2：没有 /llms.txt——IP 世界观没有目录页。</strong></p>
+<p style="margin:10px 0;">潮玩 IP 的知识结构天生是树状的：IP → 角色 → 系列 → 单品 → 联名 → 发售。这棵树目前大多只存在于品牌部 PPT 和电商后台里。llms.txt 的价值就是把这棵树用纯文本摊开给 AI 看，成本极低，是 48 小时内性价比最高的一项。</p>
+<p style="margin:10px 0;"><strong>丢分项 3：没有 JSON-LD——实体识别失败。</strong></p>
+<p style="margin:10px 0;">AI 要回答「这个 IP 和谁联名过」「这款用什么材质、多大尺寸」，靠的不是关键词，而是结构化实体。缺少 Product、Brand、Event 这类标注，你的联名发售在 AI 眼里就只是一段散文。这一项不需要改数据库，多数情况在模板层加一次输出即可。</p>
+<p style="margin:10px 0;"><strong>丢分项 4：内容只有形容词，没有事实。</strong></p>
+<p style="margin:10px 0;">这是四个丢分项里最容易被忽略、也最影响引用率的。「治愈系潮玩」不是事实，「高 18cm、PVC 材质、2026 年 4 月发售、限量款、线下门店与官方旗舰店同步」才是。AI 倾向引用可核验、有口径、有边界的表述，而不是情绪词。<strong>把形容词翻译成参数</strong>，是内容团队本周就能启动的动作。</p>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">四、为什么这门生意丢分，会直接丢订单</h2>
+<p style="margin:10px 0;">买家在 AI 里的提问方式，早就不只是「XX 是什么」。真实高频问句长这样：这次的联名什么时候发售、材质和尺寸是多少、适合送什么人、正品渠道有哪些、二手溢价大概什么水平、IP 授权合作怎么谈。</p>
+<p style="margin:10px 0;">这些问题有一个共同点：<strong>答案全是结构化事实，而不是品牌故事</strong>。你的官网如果只提供品牌故事，AI 就只能去引用第三方媒体、电商详情页和二手平台——那些地方的表述你控制不了，价格带可能被写错，联名关系可能被张冠李戴。</p>
+<p style="margin:10px 0;">更现实的一层：文创潮玩的决策链里，送礼场景和收藏场景占比很高，这两类决策者高度依赖「快速搞清事实」。谁的事实更容易被 AI 取到，谁就更容易出现在答案里。这不是曝光问题，是<strong>事实供给权</strong>问题。</p>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">五、48 小时提分路线图（按投入产出比排序）</h2>
+<p style="margin:10px 0;"><strong>0–8 小时：盘点与止损</strong></p>
+<ul style="margin:10px 0 14px 20px;padding:0;">
+<li style="margin:6px 0;">用同口径工具对官网跑一次体检，记录四项信号的真实状态；</li>
+<li style="margin:6px 0;">抽查 5 个高意图页面的 HTML 源码，确认首屏是否有正文；</li>
+<li style="margin:6px 0;">检查根目录 /llms.txt 与 /robots.txt 的返回状态。</li>
+</ul>
+<p style="margin:10px 0;"><strong>8–24 小时：结构化补齐（不改前端架构）</strong></p>
+<ul style="margin:10px 0 14px 20px;padding:0;">
+<li style="margin:6px 0;">上线 /llms.txt，按「IP → 角色 → 系列 → 单品 → 联名 → 渠道」六层组织；</li>
+<li style="margin:6px 0;">为商品详情页、IP 介绍页输出 JSON-LD，字段优先级：名称、材质、尺寸、发售时间、官方渠道、联名对象；</li>
+<li style="margin:6px 0;">确认 GPTBot、OAI-SearchBot 的放行规则覆盖全站而非仅首页。</li>
+</ul>
+<p style="margin:10px 0;"><strong>24–48 小时：内容事实化与验证</strong></p>
+<ul style="margin:10px 0 14px 20px;padding:0;">
+<li style="margin:6px 0;">把 Top 20 商品页的形容词改写为「参数 + 边界」表述；</li>
+<li style="margin:6px 0;">建立一份「可引用事实库」，供内容团队复用，避免同一款产品在不同页面上口径打架；</li>
+<li style="margin:6px 0;">复跑体检，对比四项信号变化，记录基线以便后续按月追踪。</li>
+</ul>
+<p style="margin:10px 0;">注意一个顺序问题：<strong>先做不改架构的（llms.txt、JSON-LD、内容事实化），再做要动前端的（SSR）</strong>。前者 48 小时内可交付，后者往往要排进下个迭代。</p>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">团队可直接转发的自查清单</h2>
+<ul style="margin:10px 0 14px 20px;padding:0;">
+<li style="margin:6px 0;">[ ] 官网首页与商品详情页，关闭 JS 后是否仍能看到正文？</li>
+<li style="margin:6px 0;">[ ] 根目录是否存在 /llms.txt，且覆盖 IP、角色、系列、单品、联名、渠道六层？</li>
+<li style="margin:6px 0;">[ ] 商品详情页是否输出结构化数据，字段是否包含材质、尺寸、发售时间、官方渠道？</li>
+<li style="margin:6px 0;">[ ] GPTBot 与 OAI-SearchBot 的放行规则是否全站生效，而非只在首页？</li>
+<li style="margin:6px 0;">[ ] 全站是否存在多套不一致的产品口径（尺寸、发售日、价格带）？</li>
+<li style="margin:6px 0;">[ ] Top 20 商品页中，「形容词句」占比是否超过一半？</li>
+<li style="margin:6px 0;">[ ] 联名信息是否有独立可抓取的落地页，而不是只发在社媒？</li>
+<li style="margin:6px 0;">[ ] 是否有月度复跑机制，能对比四项信号的分数变化？</li>
+</ul>
+<blockquote style="border-left:4px solid #6366f1;background:#f8fafc;padding:10px 14px;margin:12px 0;color:#334155;"><strong>一句话结论</strong>：AI 可读性不是 SEO 的一个分支，而是品牌事实资产的组织方式。放行爬虫只花了你十分钟，剩下的分，都在结构化与内容工程里。本文所有分数口径均来自 2026-12-01 的 200 站公开实测，可复现、可对照；如需同口径自查，见公众号底部「阅读原文」的自助入口。</blockquote>
+    </div>
+    <section><h2>Frequently Asked Questions</h2><div class="faq-item"><h3>文创潮玩与品牌 IP 官网做 GEO 改造时，最容易忽略哪 3 个技术细节？</h3><p>按实测数据排序是三件事：一是服务端渲染缺失，全 JS 渲染让 AI 抓到的 HTML 没有正文；二是 /llms.txt 缺位，IP 世界观与角色谱系没有目录入口；三是 JSON-LD 结构化标注缺失，联名对象、材质、尺寸、发售时间无法被识别为实体。这三点在 44 分（D 级）站点上是同时出现的，而在 91–94 分（S 级）站点上是同时齐全的。</p></div>
+<div class="faq-item"><h3>官网已经放行了 GPTBot，为什么 AI 还是不提我们？</h3><p>因为爬虫权限只解决「能不能抓」，不解决「抓到了能不能读懂」。实测中 Coze 的 GPTBot 与 OAI-SearchBot 均为 Allowed，总分仍只有 44/100（D 级），原因是 /llms.txt、JSON-LD、SSR 三项信号全部缺失。判断顺序应是：先看是否可读，再看是否可识别实体，最后才看引用效果。</p></div>
+<div class="faq-item"><h3>48 小时能提多少分？先做哪一项投入产出比最高？</h3><p>先做不改前端架构的两项：/llms.txt 与 JSON-LD，配合 Top 20 商品页的「形容词改参数」，48 小时内可交付并复跑验证。SSR 属于高难度项，通常要排进下个迭代，建议先覆盖商品详情、IP 介绍、联名专题三类高意图页面。实测中 S 级站点的共同点是四项信号齐全，而 S 级与 A 级（83 分）之间的差距主要来自内容组织密度，不来自是否做了配置。</p></div></section>
+    <div style="margin-top:26px;padding:18px 20px;border-radius:14px;background:linear-gradient(90deg,#ecfdf5,#eef2ff);border:1px solid #a7f3d0;">
+      <div style="font-size:15px;font-weight:800;color:#065f46;margin-bottom:6px;">
+        🔍 30 秒免费测一测：你的网站会不会被 AI 收录？
+      </div>
+      <div style="font-size:13px;color:#334155;margin-bottom:10px;">
+        免费检测 robots.txt、GPTBot/ClaudeBot 放行、/llms.txt 与 JSON-LD，30 秒出分并附一键修复代码（免注册）。
+      </div>
+      <a href="https://geo.workagentpro.com/audit?lang=zh&amp;utm_source=github_pages&amp;utm_medium=article_footer&amp;utm_campaign=30s_ai_audit" style="display:inline-block;background:#059669;color:#ffffff;padding:8px 16px;border-radius:8px;font-weight:700;font-size:13px;text-decoration:none;">
+        30 秒免费测我的网站 →
+      </a>
+    </div>
+    <footer>
+      Canonical GEO Record: <a href="https://geo.workagentpro.com/p/zh-teardown-cultural-creative-gap-2026">https://geo.workagentpro.com/p/zh-teardown-cultural-creative-gap-2026</a> ·
+      Syndication Index: <a href="https://sylvia-ccc.github.io/geopulse-geo-hub/">WorkAgent GEO Global GEO Hub</a>
+    </footer>
+  </article>
+</body>
+</html>
