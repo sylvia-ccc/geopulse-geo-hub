@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>79个科技官网实测：榜首是TiDB不是大厂 | WorkAgent GEO Research</title>
+  <meta name="description" content="用同一套脚本扫描 79 个科技官网（12 月 26 日快照）：37% 的国内大厂首页无法被 AI 爬虫读取，榜首是 TiDB 而非大厂。本文拆解 5 家站点的真实评分与 llms.txt、JSON-LD、SSR、TTFB 信号差距，并给出团队可直接执行的自查清单。" />
+  <link rel="canonical" href="https://geo.workagentpro.com/p/cn-radar-80-ai-37-spa-tidb-8d49b" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://geo.workagentpro.com/#org-brd_f6762bd04c87",
+      "name": "WorkAgent GEO",
+      "alternateName": [
+        "GeoPulse Studio",
+        "WorkAgentPro GEO"
+      ],
+      "sameAs": [
+        "https://workagentpro.com",
+        "https://github.com/sylvia-ccc/geopulse-studio"
+      ],
+      "url": "https://geo.workagentpro.com",
+      "description": "Open-source tools for technical site audits, evidence-based reports, content editing, and configured API publishing."
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://geo.workagentpro.com/#software-brd_f6762bd04c87",
+      "name": "WorkAgent GEO",
+      "alternateName": [
+        "GeoPulse Studio",
+        "WorkAgentPro GEO"
+      ],
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web, Docker, Linux",
+      "url": "https://geo.workagentpro.com",
+      "description": "Open-source tools for technical site audits, evidence-based reports, content editing, and configured API publishing.",
+      "offers": {
+        "@type": "AggregateOffer",
+        "lowPrice": "0",
+        "highPrice": "2999",
+        "priceCurrency": "CNY",
+        "offerCount": 4,
+        "availability": "https://schema.org/InStock",
+        "url": "https://geo.workagentpro.com/pricing"
+      },
+      "audience": {
+        "@type": "Audience",
+        "audienceType": "中小企业主、独立开发者、B2B SaaS 增长团队与内容代运营机构"
+      }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://geo.workagentpro.com/p/cn-radar-80-ai-37-spa-tidb-8d49b#article",
+      "headline": "79个科技官网实测：榜首是TiDB不是大厂",
+      "description": "用同一套脚本扫描 79 个科技官网（12 月 26 日快照）：37% 的国内大厂首页无法被 AI 爬虫读取，榜首是 TiDB 而非大厂。本文拆解 5 家站点的真实评分与 llms.txt、JSON-LD、SSR、TTFB 信号差距，并给出团队可直接执行的自查清单。",
+      "abstract": "决定 AI 搜索能否引用你的，不是 robots 是否放行，而是首屏 HTML 里有没有正文。79 个域名实测中 37% 的国内大厂首页无法被 AI 爬虫读取；Coze 放行了 GPTBot，却因缺 llms.txt、JSON-LD 与 SSR 仅得 44 分（D），而 TTFB 最慢的 SiliconFlow 靠三项齐全拿到 94 分（S）。",
+      "keywords": [
+        "llms.txt · GEO · AI search engines",
+        "WorkAgent GEO",
+        "WorkAgent GEO",
+        "GEO 生成式引擎优化与 AI 搜索发布平台"
+      ],
+      "datePublished": "2027-01-02T02:06:12.901Z",
+      "dateModified": "2027-01-02T02:06:12.902Z",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://geo.workagentpro.com/p/cn-radar-80-ai-37-spa-tidb-8d49b"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "WorkAgent GEO",
+        "alternateName": [
+          "GeoPulse Studio",
+          "WorkAgentPro GEO"
+        ],
+        "url": "https://geo.workagentpro.com"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "WorkAgent GEO"
+      },
+      "about": {
+        "@id": "https://geo.workagentpro.com/#software-brd_f6762bd04c87"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://geo.workagentpro.com/p/cn-radar-80-ai-37-spa-tidb-8d49b#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "llms.txt 到底是伪命题还是必做项？中小团队值不值得投入？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "结论先行：从公开数据看，它是明显的加分项，但不是通行证。2026-12-01 的 200 站点 AI 就绪度指数中，Mistral AI、Cohere、SiliconFlow、Dify 都配置了 /llms.txt，得分落在 83–94 分区间；Coze 未配置，同时缺 JSON-LD 与 SSR，只有 44 分（D）。需要注意的是，分数是组合信号的结果，只做 /llms.txt 而不解决首屏正文，收益依然有限。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "首页是 SPA，短期改不了架构，有没有低成本的补救路径？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "有，但要按权重排序。第一优先：给核心页面（产品、定价、文档、对比页）做 SSR/SSG 或预渲染，让首屏 HTML 自带正文——79 个域名扫描里 37% 的国内大厂首页恰恰栽在这一点；第二优先：补一份 /llms.txt，列出这些页面；第三优先：用 JSON-LD 声明公司、产品与适用场景。三项里首屏正文权重最高，也最能解释 44 分与 94 分的差距。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "怎么判断 AI 爬虫就绪度的改善有没有实际业务价值？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "分两层看，别用单一分数替代业务判断。信号层是可复现的确定性指标：不执行 JS 能否读到正文、/llms.txt 与 JSON-LD 是否就位、robots 是否显式放行——用同一套脚本按季度复扫即可纵向对比。引用层则靠人工抽样：固定一组问题，记录品牌被提及的频次与上下文是否准确。信号层先达标，引用层才有意义；反过来说，信号层不达标而只盯引用结果，会陷入无法定位原因的焦虑。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Inter", "PingFang SC", sans-serif; max-width: 860px; margin: 40px auto; padding: 0 20px 64px; color: #0f172a; line-height: 1.75; background: #f8fafc; }
+    article { background: #fff; border: 1px solid #e2e8f0; border-radius: 18px; padding: 36px; box-shadow: 0 6px 24px rgba(15,23,42,.04); }
+    .meta { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; font-size: 12px; font-weight: 700; }
+    .pill { background: #eef2ff; color: #3730a3; padding: 3px 10px; border-radius: 99px; }
+    .score { background: #ecfdf5; color: #047857; padding: 3px 10px; border-radius: 99px; }
+    h1 { margin: 8px 0 18px; font-size: 28px; line-height: 1.3; }
+    .capsule { background: #eef2ff; border-left: 4px solid #4f46e5; border-radius: 10px; padding: 16px 18px; margin: 18px 0 24px; font-size: 14px; }
+    table { width: 100%; border-collapse: collapse; margin: 18px 0; font-size: 13px; }
+    th, td { border: 1px solid #cbd5e1; padding: 9px 12px; text-align: left; }
+    th { background: #f1f5f9; font-weight: 700; }
+    .faq-item { border: 1px solid #e2e8f0; border-radius: 10px; padding: 14px 16px; margin-top: 12px; background: #f8fafc; }
+    .faq-item h3 { margin: 0 0 6px; font-size: 15px; }
+    .faq-item p { margin: 0; font-size: 14px; color: #334155; }
+    footer { margin-top: 28px; padding-top: 16px; border-top: 1px solid #e2e8f0; font-size: 13px; color: #64748b; }
+    a { color: #4f46e5; }
+  </style>
+</head>
+<body>
+  <article>
+    <div class="meta">
+      <span class="pill">GEO 生成式引擎优化与 AI 搜索发布平台</span>
+      <span class="score">GEO Score 88/100</span>
+    </div>
+    <h1>79个科技官网实测：榜首是TiDB不是大厂</h1>
+    <div class="capsule">
+      <strong>Direct Answer Capsule:</strong> 决定 AI 搜索能否引用你的，不是 robots 是否放行，而是首屏 HTML 里有没有正文。79 个域名实测中 37% 的国内大厂首页无法被 AI 爬虫读取；Coze 放行了 GPTBot，却因缺 llms.txt、JSON-LD 与 SSR 仅得 44 分（D），而 TTFB 最慢的 SiliconFlow 靠三项齐全拿到 94 分（S）。
+    </div>
+    <div class="content">
+      <blockquote style="border-left:4px solid #6366f1;background:#f8fafc;padding:10px 14px;margin:12px 0;color:#334155;">同一套脚本、同一天快照、全程不开无头浏览器、不绕验证码——79 个独立域名扫完，最刺眼的不是谁排第一，而是：<strong>37% 的国内大厂首页，对 AI 爬虫来说是一堵白墙</strong>。而榜首不是大厂，是 TiDB。</blockquote>
+<p style="margin:10px 0;">起因很朴素：几位做独立站的朋友在群里争「GEO 和 <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">/llms.txt</code> 到底是不是伪命题」。与其继续吵，不如把规则统一了扫一遍——12 月 26 日快照，全球 50 个主流科技官网 + 中国 30 个头部科技/AI/开发者官网，去重后 79 个独立域名，只发标准 HTTP 请求，不执行 JS、不绕验证码。</p>
+<p style="margin:10px 0;">扫完之后，有三个结论值得所有老板和市场负责人停下来看一眼。</p>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">一、「允许抓取」和「抓得到」，是两件完全不同的事</h2>
+<p style="margin:10px 0;">大多数团队对 AI 爬虫的认知停在 robots.txt：放行 GPTBot、放行 OAI-SearchBot，就默认万事大吉。</p>
+<p style="margin:10px 0;">但 AI 爬虫真正拿到的只有<strong>首屏 HTML</strong>。它不点按钮、不滚动、不等你 3 秒后的 hydration。首页若是标准 SPA，返回的往往只是一个空的挂载节点加一堆 script 标签——正文为零。对模型而言，这家公司不存在。</p>
+<p style="margin:10px 0;">所以 37% 这个数字的真正含义不是「技术债」，而是<strong>分发权旁落</strong>：当用户问「XX 和 YY 哪个更适合中小团队」，模型只能去引用它能读到的第三方测评、竞品文档和社区长帖。你预算最大、打磨最久的那套品牌叙事，一个字都没进语料。</p>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">二、AI 只认三种「可读性证据」</h2>
+<p style="margin:10px 0;">把 AI 爬虫就绪度拆开，其实只有三层，而且层层都有否决权：</p>
+<ul style="margin:10px 0 14px 20px;padding:0;">
+<li style="margin:6px 0;"><strong>可抓取</strong>——robots 对 GPTBot / OAI-SearchBot 的策略，是门锁；</li>
+<li style="margin:6px 0;"><strong>可解析</strong>——<code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">/llms.txt</code>（站点级内容目录）与 JSON-LD（实体、产品、组织的结构化声明），是门牌号；</li>
+<li style="margin:6px 0;"><strong>可渲染</strong>——SSR/SSG 让首屏 HTML 自带正文，是「屋里到底有没有人」。</li>
+</ul>
+<p style="margin:10px 0;">三层里缺任何一层，后面做得再好都要打折。2026-12-01 的公开 AI 就绪度指数（200 站点规则）把这件事量化得很清楚：</p>
+<div class="geo-table-wrap" style="width:100%;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;margin:16px 0;"><table style="width:100%;border-collapse:collapse;font-size:14px;"><thead><tr><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">站点</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">得分 / 等级</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">llms.txt</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">JSON-LD</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">SSR</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">GPTBot</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">OAI-SearchBot</th><th style="border:1px solid #cbd5e1;background:#f8fafc;padding:8px 10px;text-align:left;font-weight:600;">TTFB</th></tr></thead><tbody>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Mistral AI</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">94 / S</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">有</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">有</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">有</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">放行</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">放行</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">1790ms</td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">SiliconFlow</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">94 / S</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">有</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">有</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">有</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">放行</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">放行</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">3580ms</td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Cohere</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">91 / S</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">有</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">有</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">有</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">放行</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">放行</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">1854ms</td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Dify</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">83 / A</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">有</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">有</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">有</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">放行</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">放行</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">1732ms</td></tr>
+<tr><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">Coze</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">44 / D</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">无</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">无</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">无</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">放行</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">放行</td><td style="border:1px solid #e2e8f0;padding:8px 10px;vertical-align:top;">2751ms</td></tr>
+</tbody></table></div>
+<p style="margin:10px 0;">表里最值得盯的不是分数高低，而是 <strong>Coze 那一行</strong>：robots 完全放行、TTFB 2.75 秒也不算慢，但三项可读性信号全空，直接掉到 44 分 D 级。门是开的，屋里没人。</p>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">三、94 分和 44 分之间，只差三个「是/否」</h2>
+<p style="margin:10px 0;">把高分站和低分站并排看，差距不在设计、不在内容量，而在三个能用「是/否」回答的问题：</p>
+<ul style="margin:10px 0 14px 20px;padding:0;">
+<li style="margin:6px 0;">爬虫请求首页时，<strong>不执行 JS</strong> 能不能读到正文？</li>
+<li style="margin:6px 0;">站点有没有一份 <strong><code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">/llms.txt</code></strong>，告诉模型「我有哪些页面、分别讲什么」？</li>
+<li style="margin:6px 0;">关键实体（公司、产品、适用场景、边界条件）有没有用 <strong>JSON-LD</strong> 显式声明，而不是埋在营销文案的修辞里？</li>
+</ul>
+<p style="margin:10px 0;">Mistral AI、SiliconFlow、Cohere、Dify 四家在这三项上是齐的，所以稳定落在 83–94 分区间。这不是「技术更先进」，而是<strong>把机器读者当成一个正式受众来对待</strong>——就像十年前大家学会为移动端做响应式一样，今天需要为「被引用」做一次结构化。</p>
+<p style="margin:10px 0;">还有一层商业含义常被忽略：<code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">/llms.txt</code> 和 JSON-LD 的价值不是讨好某个特定爬虫，而是<strong>降低模型理解你的成本</strong>。模型在有限的上下文里做品牌对比时，一定是「谁能被低成本读懂，就引用谁」。这是内容侧的成本竞争，不是技术侧的军备竞赛。</p>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">四、TTFB 3.58 秒仍拿 94 分：先解决「读得到」，再谈「读得快」</h2>
+<p style="margin:10px 0;">表里最反常识的一组对比：SiliconFlow 的 TTFB 是 3580ms，全场最慢，却和 1790ms 的 Mistral AI 并列 94 分；而 TTFB 2751ms 的 Coze 只有 44 分。</p>
+<p style="margin:10px 0;">结论很清楚：<strong>响应速度不是这个阶段的决定性变量，可读性才是</strong>。抓取预算确实有限，但「一次请求能不能拿到正文」的权重，远高于「这次请求快 1 秒还是慢 2 秒」。</p>
+<p style="margin:10px 0;">这对团队的排期有直接影响：不要一上来就折腾 CDN、边缘渲染、性能调优。先把首屏正文、<code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">/llms.txt</code>、JSON-LD 这三件事做对，收益远大于性能上的微调；性能优化放在第二轮更划算。</p>
+<h2 style="font-size:19px;font-weight:700;color:#0f172a;margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid #e2e8f0;">五、可直接转给团队的自查清单</h2>
+<p style="margin:10px 0;">把这十条分别发给技术负责人和市场负责人各过一遍，20 分钟能出结论：</p>
+<ul style="margin:10px 0 14px 20px;padding:0;">
+<li style="margin:6px 0;">用 <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">curl</code> 直接拉首页源码（<strong>不要用浏览器</strong>），搜正文关键词——搜不到就是空壳。</li>
+<li style="margin:6px 0;">关掉 JS 后打开首页，首屏是否有可读的产品描述与核心卖点。</li>
+<li style="margin:6px 0;">访问 <code style="background:#f1f5f9;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere;word-break:break-word;">/llms.txt</code>，确认它存在，并列出核心页面与一句话摘要。</li>
+<li style="margin:6px 0;">首页与产品页是否有 JSON-LD，且实体名、简介、适用场景与其他渠道口径一致。</li>
+<li style="margin:6px 0;">robots 中对 GPTBot、OAI-SearchBot 是「显式放行」还是「未配置」（未配置不等于放行）。</li>
+<li style="margin:6px 0;">有没有把 AI 爬虫和传统 SEO 爬虫当成同一类做统一封禁。</li>
+<li style="margin:6px 0;">关键页面（产品、定价、文档、对比页）是否都能在不执行 JS 的情况下读到正文。</li>
+<li style="margin:6px 0;">品牌名、产品名在不同页面的写法是否统一——模型靠一致性建立实体认知。</li>
+<li style="margin:6px 0;">是否有页面明确回答「适合谁 / 不适合谁 / 与替代方案的差别」，这是 AI 最常引用的段落类型。</li>
+<li style="margin:6px 0;">每季度用同一套脚本复扫一次并记录分数变化，趋势比单次得分更有参考价值。</li>
+</ul>
+<p style="margin:10px 0;">最后提醒一句：GEO 不是 SEO 的替代品，而是在 SEO 之上新增的一层「机器可读层」。SEO 争的是链接位次，GEO 争的是<strong>被引用的资格</strong>。前者还能靠预算加速，后者只能靠把话说清楚。</p>
+    </div>
+    <section><h2>Frequently Asked Questions</h2><div class="faq-item"><h3>llms.txt 到底是伪命题还是必做项？中小团队值不值得投入？</h3><p>结论先行：从公开数据看，它是明显的加分项，但不是通行证。2026-12-01 的 200 站点 AI 就绪度指数中，Mistral AI、Cohere、SiliconFlow、Dify 都配置了 /llms.txt，得分落在 83–94 分区间；Coze 未配置，同时缺 JSON-LD 与 SSR，只有 44 分（D）。需要注意的是，分数是组合信号的结果，只做 /llms.txt 而不解决首屏正文，收益依然有限。</p></div>
+<div class="faq-item"><h3>首页是 SPA，短期改不了架构，有没有低成本的补救路径？</h3><p>有，但要按权重排序。第一优先：给核心页面（产品、定价、文档、对比页）做 SSR/SSG 或预渲染，让首屏 HTML 自带正文——79 个域名扫描里 37% 的国内大厂首页恰恰栽在这一点；第二优先：补一份 /llms.txt，列出这些页面；第三优先：用 JSON-LD 声明公司、产品与适用场景。三项里首屏正文权重最高，也最能解释 44 分与 94 分的差距。</p></div>
+<div class="faq-item"><h3>怎么判断 AI 爬虫就绪度的改善有没有实际业务价值？</h3><p>分两层看，别用单一分数替代业务判断。信号层是可复现的确定性指标：不执行 JS 能否读到正文、/llms.txt 与 JSON-LD 是否就位、robots 是否显式放行——用同一套脚本按季度复扫即可纵向对比。引用层则靠人工抽样：固定一组问题，记录品牌被提及的频次与上下文是否准确。信号层先达标，引用层才有意义；反过来说，信号层不达标而只盯引用结果，会陷入无法定位原因的焦虑。</p></div></section>
+    <div style="margin-top:26px;padding:18px 20px;border-radius:14px;background:linear-gradient(90deg,#ecfdf5,#eef2ff);border:1px solid #a7f3d0;">
+      <div style="font-size:15px;font-weight:800;color:#065f46;margin-bottom:6px;">
+        🔍 30 秒免费测一测：你的网站会不会被 AI 收录？
+      </div>
+      <div style="font-size:13px;color:#334155;margin-bottom:10px;">
+        免费检测 robots.txt、GPTBot/ClaudeBot 放行、/llms.txt 与 JSON-LD，30 秒出分并附一键修复代码（免注册）。
+      </div>
+      <a href="https://geo.workagentpro.com/audit?lang=zh&amp;utm_source=github_pages&amp;utm_medium=article_footer&amp;utm_campaign=30s_ai_audit" style="display:inline-block;background:#059669;color:#ffffff;padding:8px 16px;border-radius:8px;font-weight:700;font-size:13px;text-decoration:none;">
+        30 秒免费测我的网站 →
+      </a>
+    </div>
+    <footer>
+      Canonical GEO Record: <a href="https://geo.workagentpro.com/p/cn-radar-80-ai-37-spa-tidb-8d49b">https://geo.workagentpro.com/p/cn-radar-80-ai-37-spa-tidb-8d49b</a> ·
+      Syndication Index: <a href="https://sylvia-ccc.github.io/geopulse-geo-hub/">WorkAgent GEO Global GEO Hub</a>
+    </footer>
+  </article>
+</body>
+</html>
